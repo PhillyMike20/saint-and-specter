@@ -1,0 +1,82 @@
+import { Link } from "react-router-dom";
+
+const columns = [
+  {
+    heading: "Cinema",
+    links: [
+      { label: "Films", to: "/films" },
+      { label: "Portfolio", to: "/portfolio" },
+    ],
+  },
+  {
+    heading: "The Archive",
+    links: [
+      { label: "Exhibitions", to: "/exhibitions" },
+      { label: "Marginalia", to: "/marginalia" },
+      { label: "Old Masters AI", to: "/old-masters-ai" },
+      { label: "Archive", to: "/archive" },
+    ],
+  },
+];
+
+export function SiteFooter() {
+  return (
+    <footer className="border-t border-gold/15 px-6 py-16 text-center">
+      <div className="mx-auto grid max-w-3xl justify-items-center gap-12 sm:grid-cols-3">
+        {columns.map((column) => (
+          <div key={column.heading}>
+            <p className="tracked text-[0.55rem] text-gold/70">{column.heading}</p>
+            <ul className="mt-5 space-y-3">
+              {column.links.map((link) => (
+                <li key={link.to}>
+                  <Link
+                    to={link.to}
+                    className="font-body text-sm text-muted transition-colors duration-300 hover:text-gold"
+                  >
+                    {link.label}
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </div>
+        ))}
+        <div>
+          <p className="tracked text-[0.55rem] text-gold/70">Elsewhere</p>
+          <ul className="mt-5 space-y-3">
+            <li>
+              <a
+                href="https://x.com/saintandspecter"
+                target="_blank"
+                rel="noreferrer noopener"
+                className="font-body text-sm text-muted transition-colors duration-300 hover:text-gold"
+              >
+                X / Social
+              </a>
+            </li>
+            <li>
+              <a
+                href="https://ko-fi.com/saintandspecter"
+                target="_blank"
+                rel="noreferrer noopener"
+                className="font-body text-sm text-muted transition-colors duration-300 hover:text-gold"
+              >
+                Support
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div className="mt-16 text-center">
+        <img
+          src="/media/brand/profile-logo.jpg"
+          alt="Saint & Specter medallion"
+          className="mx-auto h-16 w-16 rounded-full border border-gold/25 object-cover"
+        />
+        <p className="tracked mt-5 text-[0.55rem] text-muted">
+          Saint &amp; Specter — Myth · Literature · Faith · Fantasy · The Supernatural
+        </p>
+      </div>
+    </footer>
+  );
+}
