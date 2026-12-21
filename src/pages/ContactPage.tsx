@@ -1,12 +1,11 @@
-import { useId, useMemo, useState, type FormEvent, type ReactNode } from "react";
+import { useId, useState, type FormEvent, type ReactNode } from "react";
 import { DocumentTitle } from "../components/DocumentTitle";
 import { Divider } from "../components/Ornament";
 import { PageHeader } from "../components/PageHeader";
 
-const CONTACT_EMAIL = "michaelstirmii@gmail.com";
+const FORMSUBMIT_URL = "https://formsubmit.co/ajax/michaelstirmii@gmail.com";
 const CONTACT_X_HANDLE = "@SaintandSpecter";
 const CONTACT_X_URL = "https://x.com/SaintandSpecter";
-const FORMSUBMIT_URL = `https://formsubmit.co/ajax/${CONTACT_EMAIL}`;
 
 const inquiryTypes = [
   "General Inquiry",
@@ -54,21 +53,6 @@ function inquiryLabel(values: FormValues) {
   return values.subject.trim() || values.inquiryType || "General Inquiry";
 }
 
-function buildMailtoHref(values: FormValues) {
-  const subject = `[Saint & Specter] ${inquiryLabel(values)}`;
-  const details = [
-    values.name.trim() ? `Name: ${values.name.trim()}` : "",
-    values.email.trim() ? `Email: ${values.email.trim()}` : "",
-    values.inquiryType ? `Inquiry type: ${values.inquiryType}` : "",
-    values.subject.trim() ? `Subject: ${values.subject.trim()}` : "",
-  ].filter(Boolean);
-  const body = [details.join("\n"), values.message.trim()]
-    .filter(Boolean)
-    .join("\n\n");
-
-  return `mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
-}
-
 function validate(values: FormValues): FormErrors {
   const errors: FormErrors = {};
 
@@ -94,7 +78,6 @@ export function ContactPage() {
   const [values, setValues] = useState<FormValues>(emptyValues);
   const [errors, setErrors] = useState<FormErrors>({});
   const [status, setStatus] = useState<FormStatus>("idle");
-  const mailtoHref = useMemo(() => buildMailtoHref(values), [values]);
   const isSending = status === "sending";
 
   function updateField<K extends keyof FormValues>(key: K, value: FormValues[K]) {
@@ -178,7 +161,7 @@ export function ContactPage() {
         intro="Inquiries are welcome for film collaborations, commissions, licensing, speaking, or general correspondence with Michael Stirm II and Saint & Specter."
       />
 
-      <section className="mx-auto mt-12 grid max-w-6xl gap-10 px-6 lg:grid-cols-[minmax(0,1.4fr)_minmax(16rem,0.8fr)] lg:items-start">
+      <section className="mx-auto mt-12 max-w-2xl px-6">
         <div className="plate bg-obsidian-raised px-5 py-8 sm:px-8 sm:py-10">
           {status === "success" ? (
             <div className="py-6 text-center" role="status">
@@ -329,20 +312,22 @@ export function ContactPage() {
                   role="alert"
                 >
                   <p className="font-body text-base leading-relaxed text-ivory">
-                    The message could not be sent just now. You may write directly
-                    to{" "}
+                    The message could not be sent just now. Please try submitting
+                    again, or reach out via{" "}
                     <a
-                      href={mailtoHref}
+                      href={CONTACT_X_URL}
+                      target="_blank"
+                      rel="noreferrer noopener"
                       className="text-gold-bright underline decoration-line underline-offset-4 hover:text-gold"
                     >
-                      {CONTACT_EMAIL}
-                    </a>
-                    , or copy the address and try again shortly.
+                      {CONTACT_X_HANDLE}
+                    </a>{" "}
+                    on X.
                   </p>
                 </div>
               )}
 
-              <div className="mt-8 flex flex-wrap items-center gap-4">
+              <div className="mt-8 flex flex-col items-center gap-4 text-center">
                 <button
                   type="submit"
                   disabled={isSending}
@@ -358,39 +343,21 @@ export function ContactPage() {
           )}
         </div>
 
-        <aside className="border border-line bg-charcoal px-6 py-8">
-          <p className="tracked text-xs text-gold">Direct Correspondence</p>
-          <Divider className="mt-5" />
-          <p className="mt-6 font-body text-base leading-relaxed text-muted">
-            Prefer to write without the form? Correspondence may be sent
-            directly, and a reply will follow in due course.
+        <aside className="mt-10 text-center">
+          <Divider />
+          <p className="tracked mt-8 text-xs text-gold">Elsewhere</p>
+          <p className="mx-auto mt-4 max-w-md font-body text-base leading-relaxed text-muted">
+            You may also write on X at{" "}
+            <a
+              href={CONTACT_X_URL}
+              target="_blank"
+              rel="noreferrer noopener"
+              className="text-ivory transition-colors duration-300 hover:text-gold-bright"
+            >
+              {CONTACT_X_HANDLE}
+            </a>
+            .
           </p>
-          <dl className="mt-8 space-y-6">
-            <div>
-              <dt className="tracked text-xs text-gold">Email</dt>
-              <dd className="mt-2">
-                <a
-                  href={`mailto:${CONTACT_EMAIL}`}
-                  className="font-body text-lg text-ivory transition-colors duration-300 hover:text-gold-bright"
-                >
-                  {CONTACT_EMAIL}
-                </a>
-              </dd>
-            </div>
-            <div>
-              <dt className="tracked text-xs text-gold">X</dt>
-              <dd className="mt-2">
-                <a
-                  href={CONTACT_X_URL}
-                  target="_blank"
-                  rel="noreferrer noopener"
-                  className="font-body text-lg text-ivory transition-colors duration-300 hover:text-gold-bright"
-                >
-                  {CONTACT_X_HANDLE}
-                </a>
-              </dd>
-            </div>
-          </dl>
         </aside>
       </section>
     </main>
