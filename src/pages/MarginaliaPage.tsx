@@ -47,13 +47,12 @@ export function MarginaliaPage() {
             <li key={essay.slug}>
               <Link
                 to={`/marginalia/${essay.slug}`}
-                className="group grid grid-cols-1 gap-4 py-6 sm:grid-cols-[8rem_minmax(0,1fr)_10rem] sm:items-center sm:gap-6"
+                className="group grid grid-cols-1 gap-4 py-6 sm:grid-cols-[6.5rem_minmax(0,1fr)_10rem] sm:items-center sm:gap-6"
               >
                 <div className="sm:pt-1">
                   <p className="tracked text-xs text-gold">
                     Leaf {romanNumeral(essay.essayNumber)}
                   </p>
-                  <p className="tracked mt-2 text-xs text-muted">{essay.thematicTag}</p>
                 </div>
                 <div>
                   <h2 className="font-display text-xl tracking-[0.1em] text-ivory uppercase transition-colors group-hover:text-gold-bright sm:text-[1.5rem]">
@@ -62,6 +61,7 @@ export function MarginaliaPage() {
                   <p className="mt-3 max-w-2xl font-body text-sm leading-relaxed text-muted">
                     {essay.subtitle}
                   </p>
+                  <p className="tracked mt-3 text-xs text-silver">{essay.thematicTag}</p>
                   <div className="mt-4 flex flex-wrap items-center gap-3 text-gold">
                     <span className="tracked text-xs">
                       {formatEssayDate(essay.publicationDate)}
