@@ -97,20 +97,19 @@ export function ImageLightbox({
           minScale={0.5}
           maxScale={6}
           centerOnInit
-          limitToBounds={false}
-          wheel={{ step: 0.12 }}
+          wheel={{ step: 0.08 }}
           pinch={{ step: 5 }}
           doubleClick={{ mode: "toggle", step: 1.4 }}
         >
           <TransformComponent
             wrapperClass="!h-full !w-full"
-            contentClass="!flex !min-h-full !w-full !items-start !justify-center"
+            contentClass="!flex !h-full !w-full !items-center !justify-center"
           >
             <img
               src={src}
               alt={alt}
               draggable={false}
-              className="mx-auto block h-auto w-[min(92vw,46rem)] object-contain"
+              className="mx-auto block h-auto max-h-[calc(100dvh-8.5rem)] w-auto max-w-[min(92vw,46rem)] object-contain"
             />
           </TransformComponent>
         </TransformWrapper>
