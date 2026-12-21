@@ -1,13 +1,10 @@
 import { Link } from "react-router-dom";
+import { DirectorialPrinciples } from "../components/DirectorialPrinciples";
 import { DocumentTitle } from "../components/DocumentTitle";
 import { Divider } from "../components/Ornament";
 import { PageHeader } from "../components/PageHeader";
-import {
-  craftPillars,
-  directingShortlist,
-  howItsMade,
-  readingList,
-} from "../data/craft";
+import { directingShortlist, readingList } from "../data/craft";
+import { cinematicStatement, influenceGroups } from "../data/influences";
 import {
   filmSynopsis,
   filmYear,
@@ -69,31 +66,15 @@ export function PortfolioPage() {
         <header className="text-center">
           <p className="tracked text-sm text-gold">Directorial Approach</p>
           <h2 className="silver-text mt-4 font-display text-3xl tracking-[0.1em] uppercase">
-            Craft Pillars
+            Directorial Principles
           </h2>
+          <p className="mx-auto mt-5 max-w-2xl font-body text-lg leading-relaxed text-muted">
+            Five pillars of the studio’s craft. Open a principle for the full
+            depth, then follow the matching Marginalia leaf for the essay.
+          </p>
         </header>
-        <div className="mt-12 grid gap-8 md:grid-cols-3">
-          {craftPillars.map((pillar) => (
-            <article key={pillar.title} className="border border-line bg-obsidian-raised p-7">
-              <h3 className="font-display text-xl tracking-[0.08em] text-ivory uppercase">
-                {pillar.title}
-              </h3>
-              <p className="mt-4 font-body text-base leading-relaxed text-ivory">
-                {pillar.body}
-              </p>
-            </article>
-          ))}
-        </div>
-        <div className="mt-12 grid gap-8 md:grid-cols-2">
-          {howItsMade.map((stage) => (
-            <article key={stage.step} className="border border-line bg-obsidian-raised p-7">
-              <p className="tracked text-xs text-gold">Stage {stage.step}</p>
-              <h3 className="mt-3 font-display text-xl tracking-[0.08em] text-ivory uppercase">
-                {stage.title}
-              </h3>
-              <p className="mt-4 font-body text-base leading-relaxed text-ivory">{stage.body}</p>
-            </article>
-          ))}
+        <div className="mt-12">
+          <DirectorialPrinciples />
         </div>
       </section>
 
@@ -194,6 +175,77 @@ export function PortfolioPage() {
           >
             Open Old Masters AI →
           </Link>
+        </div>
+      </section>
+
+      <Divider className="mx-auto max-w-3xl px-6" />
+
+      <section
+        id="cinematic-influences"
+        className="mx-auto max-w-6xl scroll-mt-24 px-6 py-16"
+      >
+        <header className="text-center">
+          <p className="tracked text-sm text-gold">Cinematic Lineage</p>
+          <h2 className="silver-text mt-4 font-display text-3xl tracking-[0.1em] uppercase">
+            Cinematic &amp; Horror Influences
+          </h2>
+          <p className="mx-auto mt-5 max-w-3xl font-body text-lg leading-relaxed text-ivory">
+            {cinematicStatement}
+          </p>
+          <p className="mx-auto mt-5 max-w-2xl font-body text-base leading-relaxed text-muted">
+            The order below is thematic, not a ranking. Mike Flanagan is
+            Michael’s explicitly named favorite horror director. The other works
+            are specific films and craft touchstones he has studied.
+          </p>
+          <p className="mt-6 flex flex-wrap items-center justify-center gap-4">
+            <Link
+              to="/marginalia/making-the-haunting-matter"
+              className="tracked text-sm text-gold-bright hover:text-gold"
+            >
+              Leaf VI — Making the Haunting Matter →
+            </Link>
+            <Link
+              to="/marginalia/what-moves-when-you-look-away"
+              className="tracked text-sm text-gold-bright hover:text-gold"
+            >
+              Leaf VII — What Moves When You Look Away →
+            </Link>
+          </p>
+        </header>
+        <div className="mt-12 grid gap-6 md:grid-cols-2">
+          {influenceGroups.map((group) => (
+            <article
+              key={group.id}
+              className="border border-line bg-obsidian-raised p-7"
+            >
+              <h3 className="font-display text-xl tracking-[0.06em] text-ivory uppercase">
+                {group.title}
+              </h3>
+              <p className="mt-4 font-body text-base leading-relaxed text-muted">
+                {group.note}
+              </p>
+              <ul className="mt-5 flex flex-wrap gap-2">
+                {group.works.map((work) => (
+                  <li
+                    key={work}
+                    className="border border-line px-3 py-2 font-body text-sm text-ivory"
+                  >
+                    {work}
+                  </li>
+                ))}
+              </ul>
+              {group.leafSlug && group.leafLabel && (
+                <p className="mt-6">
+                  <Link
+                    to={`/marginalia/${group.leafSlug}`}
+                    className="tracked text-sm text-gold-bright hover:text-gold"
+                  >
+                    {group.leafLabel} →
+                  </Link>
+                </p>
+              )}
+            </article>
+          ))}
         </div>
       </section>
 
