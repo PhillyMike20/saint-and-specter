@@ -44,12 +44,19 @@ export function HomePage() {
         <p className="mt-3 font-serif text-xl text-ivory italic sm:text-2xl">
           Mythic Gothic Cinema
         </p>
-        <p className="mx-auto mt-6 max-w-2xl font-body text-lg leading-relaxed text-ivory sm:text-xl">
-          Beauty is not merely decorative. Darkness is not merely
-          frightening—both are languages through which deeper truths may be
-          expressed. Saint &amp; Specter seeks to awaken the extraordinary
-          within the imagination.
-        </p>
+        <div className="mx-auto mt-8 w-full max-w-3xl">
+          <div className="plate overflow-hidden bg-charcoal shadow-[0_0_40px_rgba(212,162,76,0.18)]">
+            <iframe
+              src="https://www.youtube.com/embed/-roV3A2jI1U"
+              title="The Librarian Welcomes You to Saint & Specter"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              referrerPolicy="strict-origin-when-cross-origin"
+              allowFullScreen
+              loading="lazy"
+              className="aspect-video h-auto w-full"
+            />
+          </div>
+        </div>
         <div className="mt-10 flex flex-wrap items-center justify-center gap-4">
           <Link
             to="/films"
