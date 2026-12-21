@@ -1,4 +1,5 @@
 import { Link, useParams } from "react-router-dom";
+import { ArchivalArtifacts } from "../components/ArchivalArtifacts";
 import { DocumentTitle } from "../components/DocumentTitle";
 import { FanTreatmentBadge } from "../components/FanTreatmentBadge";
 import { Divider, Star } from "../components/Ornament";
@@ -33,6 +34,7 @@ export function FilmDetailPage() {
   const craft = getCraftNote(film.id);
   const related = getRelatedCraft(film.id);
   const fanTreatment = isFanTreatment(film);
+  const archivalArtifacts = film.archivalArtifacts ?? [];
 
   return (
     <main className="pb-24">
@@ -148,6 +150,15 @@ export function FilmDetailPage() {
               <CraftItem label="Sound Design" body={craft.sound} />
               <CraftItem label="Editing" body={craft.editing} />
             </dl>
+          </section>
+        </>
+      )}
+
+      {archivalArtifacts.length > 0 && (
+        <>
+          <Divider className="mx-auto mt-14 max-w-3xl px-6" />
+          <section className="mx-auto mt-12 max-w-3xl px-6">
+            <ArchivalArtifacts artifacts={archivalArtifacts} />
           </section>
         </>
       )}
