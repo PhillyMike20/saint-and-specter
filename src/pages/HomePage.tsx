@@ -41,9 +41,6 @@ export function HomePage() {
         <p className="mt-6 font-display text-xl tracking-[0.12em] text-gold-bright uppercase sm:text-2xl">
           Where the sacred meets the strange
         </p>
-        <p className="mt-3 font-serif text-xl text-ivory italic sm:text-2xl">
-          Mythic Gothic Cinema
-        </p>
         <div className="mx-auto mt-8 w-full max-w-3xl">
           <div className="plate overflow-hidden bg-charcoal shadow-[0_0_40px_rgba(212,162,76,0.18)]">
             <iframe
@@ -65,10 +62,10 @@ export function HomePage() {
             Watch the Films
           </Link>
           <Link
-            to="/series"
+            to="/gallery"
             className="tracked border border-line px-8 py-4 text-sm text-silver transition hover:border-gold hover:text-gold-bright"
           >
-            Flagship Series
+            View the Plates
           </Link>
         </div>
       </section>
