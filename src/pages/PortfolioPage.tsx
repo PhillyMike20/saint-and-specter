@@ -11,6 +11,7 @@ import {
   films,
   formatRuntime,
   getFilm,
+  isFanTreatment,
   thematicFocus,
 } from "../data/films";
 import { mastersInLineageOrder } from "../data/masters";
@@ -105,10 +106,14 @@ export function PortfolioPage() {
                 <div className="px-6 py-6">
                   <p className="tracked text-xs text-gold">
                     {index === 0 ? "Lead piece" : `Shortlist ${index + 1}`}
+                    {isFanTreatment(film) ? " · Fan Treatment" : ""}
                   </p>
                   <h3 className="mt-3 font-display text-2xl tracking-[0.06em] text-ivory uppercase group-hover:text-gold-bright">
                     {film.title}
                   </h3>
+                  {isFanTreatment(film) && film.identification && (
+                    <p className="mt-3 font-body text-sm text-muted">{film.identification}</p>
+                  )}
                   <p className="mt-3 font-body text-base leading-relaxed text-muted">
                     {item.reason}
                   </p>
@@ -271,12 +276,15 @@ export function PortfolioPage() {
               >
                 {film.title}
               </Link>
+              {isFanTreatment(film) && (
+                <p className="tracked mt-2 text-xs text-gold">Fan Treatment</p>
+              )}
               <p className="mt-3 font-body text-base leading-relaxed text-muted">
                 {filmSynopsis(film)}
               </p>
               <p className="mt-3 font-body text-base text-ivory">
                 <span className="tracked mr-2 text-xs text-gold">Series</span>
-                {film.series ?? "Standalone"}
+                {isFanTreatment(film) ? "Fan Treatment" : (film.series ?? "Standalone")}
               </p>
               <p className="mt-2 font-body text-base text-ivory">
                 <span className="tracked mr-2 text-xs text-gold">Role</span>
@@ -314,6 +322,9 @@ export function PortfolioPage() {
                     >
                       {film.title}
                     </Link>
+                    {isFanTreatment(film) && (
+                      <p className="tracked mt-2 text-xs text-gold">Fan Treatment</p>
+                    )}
                     <p className="mt-2 max-w-xs font-body text-sm leading-relaxed text-muted">
                       {filmSynopsis(film)}
                     </p>
@@ -322,7 +333,7 @@ export function PortfolioPage() {
                     {formatRuntime(film.duration_seconds)}
                   </td>
                   <td className="px-3 py-4 font-body text-base text-ivory">
-                    {film.series ?? "Standalone"}
+                    {isFanTreatment(film) ? "Fan Treatment" : (film.series ?? "Standalone")}
                   </td>
                   <td className="px-3 py-4 font-body text-base text-ivory">
                     Director, Writer, AI Cinematography, Sound, Edit

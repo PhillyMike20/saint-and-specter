@@ -29,11 +29,15 @@ export interface Film {
   status: string;
   note?: string;
   identification?: string;
+  fanTreatment?: boolean;
 }
 
 export const films = filmsJson as Film[];
 
 export const LAST_REMNANT_ID = "2134718061714522405";
+
+export const FAN_TREATMENT_NOTICE =
+  "This is a non-commercial fan treatment. Saint & Specter does not own or claim rights to J.R.R. Tolkien’s legendarium, Middle-earth, or the characters, places, and stories drawn from that work. The film is presented here as a craft study.";
 
 export const flagshipFilms = films.filter((film) => film.kind === "flagship");
 
@@ -42,7 +46,7 @@ export const homepageFilms = [
   "2126543295140503657",
   "2128297704686281001",
   "2133591086480183674",
-  "2128590294073667894",
+  "2127792703970680858",
   "2131133743381516782",
 ]
   .map((id) => films.find((film) => film.id === id))
@@ -54,6 +58,10 @@ export const filmSeries = Array.from(
 
 export function getFilm(id: string): Film | undefined {
   return films.find((film) => film.id === id);
+}
+
+export function isFanTreatment(film: Film): boolean {
+  return film.fanTreatment === true;
 }
 
 export function formatRuntime(seconds: number): string {
@@ -79,8 +87,8 @@ export function thematicFocus(film: Film): string {
   if (film.series === "Codex Draconis") {
     return "Dragons as sacred imagination: gods, tyrants, and the myths that outlive empires.";
   }
-  if (film.series === "Middle-earth") {
-    return "Secondary-world wonder, courage in darkness, and the memory of light.";
+  if (isFanTreatment(film)) {
+    return "A non-commercial fan treatment of secondary-world wonder, courage in darkness, and the memory of light. Saint & Specter claims no rights to the underlying legendarium.";
   }
   if (film.title.includes("Black Sun") || film.title.includes("BLACK SUN")) {
     return "Supernatural action cinema, mythic confrontation, and the last hunt.";

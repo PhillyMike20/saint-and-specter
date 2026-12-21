@@ -1,13 +1,16 @@
 import { Link, useParams } from "react-router-dom";
 import { DocumentTitle } from "../components/DocumentTitle";
+import { FanTreatmentBadge } from "../components/FanTreatmentBadge";
 import { Divider, Star } from "../components/Ornament";
 import { getCraftNote } from "../data/craft";
 import { getRelatedCraft } from "../data/relatedCraft";
 import {
+  FAN_TREATMENT_NOTICE,
   filmSynopsis,
   filmYear,
   formatRuntime,
   getFilm,
+  isFanTreatment,
   thematicFocus,
 } from "../data/films";
 
@@ -29,21 +32,40 @@ export function FilmDetailPage() {
 
   const craft = getCraftNote(film.id);
   const related = getRelatedCraft(film.id);
+  const fanTreatment = isFanTreatment(film);
 
   return (
     <main className="pb-24">
-      <DocumentTitle title={`${film.title} — Saint & Specter`} />
+      <DocumentTitle
+        title={
+          fanTreatment
+            ? `${film.title} — Fan Treatment — Saint & Specter`
+            : `${film.title} — Saint & Specter`
+        }
+      />
       <section className="mx-auto max-w-5xl px-6 pt-12">
         <p className="tracked text-center text-sm text-gold">
-          {film.series ?? "Saint & Specter Films"}
-          {film.entry ? ` · ${film.entry}` : ""}
+          {fanTreatment
+            ? "Fan Treatment"
+            : (film.series ?? "Saint & Specter Films")}
+          {!fanTreatment && film.entry ? ` · ${film.entry}` : ""}
         </p>
         <h1 className="silver-text mt-4 text-center font-display text-3xl tracking-[0.08em] uppercase sm:text-5xl">
           {film.title}
         </h1>
+        {fanTreatment && (
+          <p className="mt-4 flex justify-center">
+            <FanTreatmentBadge />
+          </p>
+        )}
         {film.identification && (
           <p className="mt-4 text-center font-body text-lg text-muted">
             {film.identification}
+          </p>
+        )}
+        {fanTreatment && (
+          <p className="mx-auto mt-5 max-w-2xl text-center font-body text-base leading-relaxed text-muted">
+            {FAN_TREATMENT_NOTICE}
           </p>
         )}
         <div className="mt-5 flex flex-wrap items-center justify-center gap-3 text-gold">
@@ -97,6 +119,13 @@ export function FilmDetailPage() {
         <div className="mt-5 whitespace-pre-wrap font-body text-lg leading-relaxed text-ivory">
           {film.caption}
         </div>
+        {fanTreatment && (
+          <p className="mt-6 font-body text-base leading-relaxed text-muted">
+            Caption preserved from the original post. This film remains a
+            non-commercial fan treatment and is not an official or authorized
+            adaptation.
+          </p>
+        )}
         <p className="mt-6 font-body text-base text-muted">{film.posted_display_et}</p>
       </section>
 
