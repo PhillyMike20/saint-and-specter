@@ -103,10 +103,10 @@ function WorldSection({
   world: OriginalWorld;
   onOpenPlate: (plate: WorldPlate) => void;
 }) {
-  const gridClass =
-    world.id === "call-of-liberty"
-      ? "grid grid-cols-1 gap-8 md:grid-cols-2"
-      : "grid grid-cols-1 gap-8 sm:grid-cols-2 lg:grid-cols-3";
+  const pairedLayout = world.id === "call-of-liberty" || world.plates.length === 4;
+  const gridClass = pairedLayout
+    ? "grid grid-cols-1 gap-8 md:grid-cols-2"
+    : "grid grid-cols-1 gap-8 sm:grid-cols-2 lg:grid-cols-3";
 
   return (
     <section id={world.id} className="scroll-mt-28">
