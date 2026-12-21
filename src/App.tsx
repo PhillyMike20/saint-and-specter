@@ -8,6 +8,7 @@ import { HomePage } from "./pages/HomePage";
 import { MarginaliaPage } from "./pages/MarginaliaPage";
 import { NotFoundPage } from "./pages/NotFoundPage";
 import { OldMastersPage } from "./pages/OldMastersPage";
+import { OriginalWorldsPage } from "./pages/OriginalWorldsPage";
 import { PortfolioPage } from "./pages/PortfolioPage";
 import { SeriesPage } from "./pages/SeriesPage";
 
@@ -20,6 +21,7 @@ export function App() {
           <Route path="films" element={<FilmsPage />} />
           <Route path="films/:id" element={<FilmDetailPage />} />
           <Route path="gallery" element={<GalleryPage />} />
+          <Route path="worlds" element={<OriginalWorldsPage />} />
           <Route path="portfolio" element={<PortfolioPage />} />
           <Route path="old-masters-ai" element={<OldMastersPage />} />
           <Route path="series" element={<SeriesPage />} />
