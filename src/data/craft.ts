@@ -28,11 +28,11 @@ export const craftNotes: CraftNote[] = [
   },
   {
     filmId: "2115119699000205763",
-    identification: "Tolkien literary adaptation",
+    identification: "Fan Treatment — non-commercial study inspired by J.R.R. Tolkien",
     logline:
       "A dragon’s gaze, a black sword, and a victory that arrives too late to save anyone.",
     directorNote:
-      "This Tolkien adaptation uses a three-clip living-image structure. Graduated movement lets the opening carry pressure, the second shot release it — revised to a quieter pass after the initial middle clip felt too dramatic — and the final shot linger on the aftermath with minimal atmospheric motion.",
+      "This non-commercial fan treatment uses a three-clip living-image structure. Graduated movement lets the opening carry pressure, the second shot release it — revised to a quieter pass after the initial middle clip felt too dramatic — and the final shot linger on the aftermath with minimal atmospheric motion.",
     visualDirection:
       "The tragedy is held in faces, steel, and the dragon’s gaze. Movement increases only as far as the emotion requires.",
     cinematography:
@@ -44,11 +44,11 @@ export const craftNotes: CraftNote[] = [
   },
   {
     filmId: "2117715182382444720",
-    identification: "Tolkien literary adaptation",
+    identification: "Fan Treatment — non-commercial study inspired by J.R.R. Tolkien",
     logline:
       "Three beats of wonder beneath the stars at Cuiviénen, then an ominous shadow.",
     directorNote:
-      "This Tolkien adaptation is a four-image widescreen sequence. A square second image was expanded without losing figures or ornament, putting three beats of wonder beneath the stars at Cuiviénen before the ominous shadow. The fourth shot was refined to preserve the distant rider’s scale, rejecting an invented rider and an unrequested foreground gesture so the motion feels alive without relocating the threat.",
+      "This non-commercial fan treatment is a four-image widescreen sequence. A square second image was expanded without losing figures or ornament, putting three beats of wonder beneath the stars at Cuiviénen before the ominous shadow. The fourth shot was refined to preserve the distant rider’s scale, rejecting an invented rider and an unrequested foreground gesture so the motion feels alive without relocating the threat.",
     visualDirection:
       "Wonder comes first: stars, water, and awakening. The threat stays distant and correctly scaled.",
     cinematography:
@@ -60,11 +60,11 @@ export const craftNotes: CraftNote[] = [
   },
   {
     filmId: "2115451142628941946",
-    identification: "Tolkien literary adaptation",
+    identification: "Fan Treatment — non-commercial study inspired by J.R.R. Tolkien",
     logline:
       "A figure watches the sky darken, and a pullback reveals the dragon blotting out the sun.",
     directorNote:
-      "This Tolkien adaptation is a three-shot scale reveal that reuses the Túrin living-image workflow. A figure watches the sky darken, the camera follows their gaze into apparent black sky, and a pullback reveals the dragon blotting out the sun. An early middle clip was rejected because the dragon felt too close overhead; vast distance was restored through layered clouds, haze, and human, city, and mountain scale.",
+      "This non-commercial fan treatment is a three-shot scale reveal that reuses the Túrin living-image workflow. A figure watches the sky darken, the camera follows their gaze into apparent black sky, and a pullback reveals the dragon blotting out the sun. An early middle clip was rejected because the dragon felt too close overhead; vast distance was restored through layered clouds, haze, and human, city, and mountain scale.",
     visualDirection:
       "Scale is the subject. The dragon must feel immense because the world around it remains measurable.",
     cinematography:
@@ -76,11 +76,11 @@ export const craftNotes: CraftNote[] = [
   },
   {
     filmId: "2105129417185845430",
-    identification: "Tolkien literary adaptation in Gustave Doré engraving language",
+    identification: "Fan Treatment — non-commercial Doré-language study inspired by J.R.R. Tolkien",
     logline:
       "A lone wizard advances across the bridge as darkness and fire gather ahead.",
     directorNote:
-      "This is a Tolkien adaptation in Doré engraving language: a newly composed Tolkien engraving brought to life rather than an archival Doré plate. Motion was directed around Gandalf advancing alone with his cloak billowing, putting the emotional center on the lone wizard’s resolve rather than generic smoke and fire.",
+      "This is a non-commercial fan treatment in Doré engraving language: a newly composed engraving inspired by Tolkien, brought to life rather than an archival Doré plate. Motion was directed around Gandalf advancing alone with his cloak billowing, putting the emotional center on the lone wizard’s resolve rather than generic smoke and fire.",
     visualDirection:
       "Engraved line, plunging depth, and a small figure against overwhelming dark. The cloak and stride carry the scene.",
     cinematography:
@@ -92,11 +92,11 @@ export const craftNotes: CraftNote[] = [
   },
   {
     filmId: "2128590294073667894",
-    identification: "Tolkien literary adaptation",
+    identification: "Fan Treatment — non-commercial study inspired by J.R.R. Tolkien",
     logline:
       "Even in the darkest reaches of Mirkwood, one Woodman refused to yield.",
     directorNote:
-      "This Tolkien adaptation is a five-illustration arc from foreboding to danger, revelation, despair, and defiance, anchored on a vulnerable human perspective toward distant Dol Guldur. An unwanted 5:4 crop was caught and the keyframes were expanded to widescreen before animating. Narrators were auditioned, and Severin’s restrained delivery was chosen over a saga-like read.",
+      "This non-commercial fan treatment is a five-illustration arc from foreboding to danger, revelation, despair, and defiance, anchored on a vulnerable human perspective toward distant Dol Guldur. An unwanted 5:4 crop was caught and the keyframes were expanded to widescreen before animating. Narrators were auditioned, and Severin’s restrained delivery was chosen over a saga-like read.",
     visualDirection:
       "The forest is seen from a human scale. Dol Guldur remains distant, which is what makes the Shadow feel large.",
     cinematography:
@@ -334,7 +334,7 @@ export const directingShortlist = [
   },
   {
     filmId: "2115451142628941946",
-    reason: "Directing scale with a camera move: a gaze into black sky, then a pullback that restores vast distance.",
+    reason: "Fan Treatment craft study. Directing scale with a camera move: a gaze into black sky, then a pullback that restores vast distance.",
   },
 ];
 

@@ -1,5 +1,6 @@
+# Static 301s first. Cloudflare Pages serves index.html for unmatched SPA
+# routes when no top-level 404.html is present, so no /* fallback is needed.
 /exhibitions    /series    301
 /exhibitions/*  /series    301
 /archive        /          301
 /about          /          301
-/*              /index.html  200

@@ -58,12 +58,12 @@ const relatedByFilmId: Record<string, RelatedCraft> = {
     leaves: [LEAF_IV, LEAF_I],
     includeInfluences: true,
   },
-  // Gandalf vs the Balrog
+  // Gandalf vs the Balrog — fan treatment
   "2105129417185845430": {
     leaves: [LEAF_IV, LEAF_III],
     includeInfluences: true,
   },
-  // Middle-earth living-image shorts
+  // Tolkien-inspired fan treatments, kept as living-image craft studies
   "2115451142628941946": {
     leaves: [LEAF_IV, LEAF_II, LEAF_V],
     includeInfluences: true,

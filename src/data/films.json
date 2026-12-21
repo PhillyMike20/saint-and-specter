@@ -206,7 +206,7 @@
   {
     "id": "2128590294073667894",
     "title": "The Last Woodman of Mirkwood",
-    "series": "Middle-earth",
+    "series": "Fan Treatment",
     "entry": null,
     "kind": "cinematic short",
     "post_url": "https://x.com/SaintandSpecter/status/2128590294073667894",
@@ -226,7 +226,9 @@
     },
     "thumbnail": "/media/films/2128590294073667894.jpg",
     "status": "published",
-    "identification": "Tolkien literary adaptation"
+    "identification": "Fan Treatment — non-commercial study inspired by J.R.R. Tolkien",
+    "fanTreatment": true,
+    "note": "Non-commercial fan treatment. Saint & Specter does not own rights to J.R.R. Tolkien’s legendarium."
   },
   {
     "id": "2128297704686281001",
@@ -308,7 +310,7 @@
   {
     "id": "2117715182382444720",
     "title": "The Awakening of the Elves",
-    "series": "Middle-earth",
+    "series": "Fan Treatment",
     "entry": null,
     "kind": "cinematic short",
     "post_url": "https://x.com/SaintandSpecter/status/2117715182382444720",
@@ -328,12 +330,14 @@
     },
     "thumbnail": "/media/films/2117715182382444720.jpg",
     "status": "published",
-    "identification": "Tolkien literary adaptation"
+    "identification": "Fan Treatment — non-commercial study inspired by J.R.R. Tolkien",
+    "fanTreatment": true,
+    "note": "Non-commercial fan treatment. Saint & Specter does not own rights to J.R.R. Tolkien’s legendarium."
   },
   {
     "id": "2115451142628941946",
     "title": "The Coming of Ancalagon the Black",
-    "series": "Middle-earth",
+    "series": "Fan Treatment",
     "entry": null,
     "kind": "cinematic short",
     "post_url": "https://x.com/SaintandSpecter/status/2115451142628941946",
@@ -353,12 +357,14 @@
     },
     "thumbnail": "/media/films/2115451142628941946.jpg",
     "status": "published",
-    "identification": "Tolkien literary adaptation"
+    "identification": "Fan Treatment — non-commercial study inspired by J.R.R. Tolkien",
+    "fanTreatment": true,
+    "note": "Non-commercial fan treatment. Saint & Specter does not own rights to J.R.R. Tolkien’s legendarium."
   },
   {
     "id": "2115119699000205763",
     "title": "The Tragedy of Túrin and Glaurung",
-    "series": "Middle-earth",
+    "series": "Fan Treatment",
     "entry": null,
     "kind": "cinematic short",
     "post_url": "https://x.com/SaintandSpecter/status/2115119699000205763",
@@ -378,12 +384,14 @@
     },
     "thumbnail": "/media/films/2115119699000205763.jpg",
     "status": "published",
-    "identification": "Tolkien literary adaptation"
+    "identification": "Fan Treatment — non-commercial study inspired by J.R.R. Tolkien",
+    "fanTreatment": true,
+    "note": "Non-commercial fan treatment. Saint & Specter does not own rights to J.R.R. Tolkien’s legendarium."
   },
   {
     "id": "2105129417185845430",
     "title": "Gandalf vs. the Balrog as a Gustave Doré Engraving",
-    "series": "Middle-earth",
+    "series": "Fan Treatment",
     "entry": null,
     "kind": "cinematic short",
     "post_url": "https://x.com/SaintandSpecter/status/2105129417185845430",
@@ -403,7 +411,9 @@
     },
     "thumbnail": "/media/films/2105129417185845430.jpg",
     "status": "published",
-    "identification": "Tolkien literary adaptation in Gustave Doré engraving language"
+    "identification": "Fan Treatment — non-commercial Doré-language study inspired by J.R.R. Tolkien",
+    "fanTreatment": true,
+    "note": "Non-commercial fan treatment. Saint & Specter does not own rights to J.R.R. Tolkien’s legendarium."
   },
   {
     "id": "2102829713978786025",

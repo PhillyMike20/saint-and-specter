@@ -102,8 +102,8 @@ export function HomePage() {
             Serialized Worlds
           </h2>
           <p className="mx-auto mt-5 max-w-sm font-body text-base leading-relaxed text-muted">
-            Field Notes, Codex Draconis, Inferno, and Middle-earth adaptations,
-            each with a direct path into the films.
+            Field Notes, Codex Draconis, and Inferno, each with a direct path
+            into the films.
           </p>
         </Link>
         <Link to="/old-masters-ai" className="bg-obsidian px-8 py-14 text-center">

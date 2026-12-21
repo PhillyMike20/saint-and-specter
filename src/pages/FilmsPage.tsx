@@ -30,7 +30,7 @@ export function FilmsPage() {
       <PageHeader
         eyebrow="Cinema Catalog"
         title="The Films"
-        intro={`${films.length} published shorts from Saint & Specter. Filter by series or form, then open a film for its caption, runtime, watch link, and director’s notes.`}
+        intro={`${films.length} published shorts from Saint & Specter. Filter by series or form, then open a film for its caption, runtime, watch link, and director’s notes. Tolkien-inspired pieces are listed as non-commercial fan treatments.`}
       />
 
       <section className="mx-auto max-w-7xl px-6 pt-8 pb-20">

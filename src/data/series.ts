@@ -41,17 +41,4 @@ export const flagshipSeries: FlagshipSeries[] = [
       "Archival living engravings. Dante’s descent begins with a print that remains recognizable, barely moving, and newly alive.",
     entries: [{ filmId: "2131133743381516782", label: "Canto I: The Dark Wood of Error" }],
   },
-  {
-    slug: "middle-earth",
-    title: "Middle-earth & Mythic Adaptations",
-    framing:
-      "Tolkien and literary short films. These pieces treat secondary-world legend as cinema: wonder, tragedy, scale, and the lone figure before an overwhelming presence.",
-    entries: [
-      { filmId: "2128590294073667894", label: "The Last Woodman of Mirkwood" },
-      { filmId: "2115119699000205763", label: "The Tragedy of Túrin and Glaurung" },
-      { filmId: "2117715182382444720", label: "The Awakening of the Elves" },
-      { filmId: "2115451142628941946", label: "The Coming of Ancalagon the Black" },
-      { filmId: "2105129417185845430", label: "Gandalf vs. the Balrog as a Gustave Doré Engraving" },
-    ],
-  },
 ];
