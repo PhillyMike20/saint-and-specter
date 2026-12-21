@@ -84,9 +84,18 @@ export function HomePage() {
             flagship series.
           </p>
         </header>
-        <div className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-          {homepageFilms.map((film) => (
-            <FilmCard key={film.id} film={film} />
+        <div className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-6">
+          {homepageFilms.map((film, index) => (
+            <div
+              key={film.id}
+              className={
+                index === homepageFilms.length - 2
+                  ? "lg:col-span-2 lg:col-start-2"
+                  : "lg:col-span-2"
+              }
+            >
+              <FilmCard film={film} />
+            </div>
           ))}
         </div>
         <div className="mt-12 text-center">

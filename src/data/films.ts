@@ -60,12 +60,11 @@ export const FAN_TREATMENT_NOTICE =
 export const flagshipFilms = films.filter((film) => film.kind === "flagship");
 
 export const homepageFilms = [
-  LAST_REMNANT_ID,
-  "2126543295140503657",
   "2128297704686281001",
-  "2133591086480183674",
   "2127792703970680858",
-  "2131133743381516782",
+  "2126543295140503657",
+  "2133591086480183674",
+  "2102829713978786025",
 ]
   .map((id) => films.find((film) => film.id === id))
   .filter((film): film is Film => Boolean(film));
