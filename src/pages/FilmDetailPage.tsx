@@ -156,8 +156,16 @@ export function FilmDetailPage() {
 
       {archivalArtifacts.length > 0 && (
         <>
-          <Divider className="mx-auto mt-14 max-w-3xl px-6" />
-          <section className="mx-auto mt-12 max-w-3xl px-6">
+          <Divider
+            className={`mx-auto mt-14 px-6 ${
+              archivalArtifacts.length > 1 ? "max-w-5xl" : "max-w-3xl"
+            }`}
+          />
+          <section
+            className={`mx-auto mt-12 px-6 ${
+              archivalArtifacts.length > 1 ? "max-w-5xl" : "max-w-3xl"
+            }`}
+          >
             <ArchivalArtifacts artifacts={archivalArtifacts} />
           </section>
         </>
