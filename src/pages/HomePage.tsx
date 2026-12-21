@@ -84,9 +84,18 @@ export function HomePage() {
             flagship series.
           </p>
         </header>
-        <div className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-          {homepageFilms.map((film) => (
-            <FilmCard key={film.id} film={film} />
+        <div className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-6">
+          {homepageFilms.map((film, index) => (
+            <div
+              key={film.id}
+              className={
+                index === homepageFilms.length - 2
+                  ? "lg:col-span-2 lg:col-start-2"
+                  : "lg:col-span-2"
+              }
+            >
+              <FilmCard film={film} />
+            </div>
           ))}
         </div>
         <div className="mt-12 text-center">
@@ -103,21 +112,21 @@ export function HomePage() {
         <Link to="/series" className="bg-obsidian px-8 py-14 text-center">
           <p className="tracked text-sm text-gold">Flagship Series</p>
           <h2 className="mt-5 font-display text-xl tracking-[0.08em] text-ivory uppercase">
-            Serialized Worlds
+            Serialized Chronicles
           </h2>
           <p className="mx-auto mt-5 max-w-sm font-body text-base leading-relaxed text-muted">
             Field Notes, Codex Draconis, and Inferno, each with a direct path
             into the films.
           </p>
         </Link>
-        <Link to="/old-masters-ai" className="bg-obsidian px-8 py-14 text-center">
-          <p className="tracked text-sm text-gold">Old Masters AI</p>
+        <Link to="/worlds" className="bg-obsidian px-8 py-14 text-center">
+          <p className="tracked text-sm text-gold">Original Worlds</p>
           <h2 className="mt-5 font-display text-xl tracking-[0.08em] text-ivory uppercase">
-            Illustration for Story
+            New Mythologies
           </h2>
           <p className="mx-auto mt-5 max-w-sm font-body text-base leading-relaxed text-muted">
-            Choose a Master from the studio’s artistic ancestry, describe what
-            you imagine, and receive a prompt shaped by that visual language.
+            The Call of Liberty, The World of Awe, and Rome — Spring 2008:
+            original stories in verse, myth, and graphic memoir.
           </p>
         </Link>
         <Link to="/marginalia" className="bg-obsidian px-8 py-14 text-center">
