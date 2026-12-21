@@ -1,7 +1,4 @@
 import { useEffect, useId, useRef, useState } from "react";
-import { Link } from "react-router-dom";
-import { FanTreatmentBadge } from "./FanTreatmentBadge";
-import { FAN_TREATMENT_NOTICE } from "../data/films";
 import type { GalleryItem } from "../data/gallery";
 
 export function GalleryLightbox({
@@ -117,26 +114,13 @@ export function GalleryLightbox({
             ref={captionRef}
             className="max-h-[58vh] overflow-y-auto border border-line bg-obsidian-raised px-4 py-3 sm:max-h-[40vh] sm:px-6 sm:py-4"
           >
-            <div className="flex flex-wrap items-center gap-3">
-              <p className="tracked text-xs text-gold">{item.category}</p>
-              {item.fanTreatment && <FanTreatmentBadge />}
-            </div>
+            <p className="tracked text-xs text-gold">{item.category}</p>
             <h2
               id={titleId}
               className="mt-2 font-display text-xl tracking-[0.08em] text-ivory uppercase sm:mt-3 sm:text-2xl"
             >
               {item.title}
             </h2>
-            {item.filmHref && (
-              <p className="mt-3">
-                <Link
-                  to={item.filmHref}
-                  className="tracked text-sm text-gold-bright hover:text-gold"
-                >
-                  Open the film →
-                </Link>
-              </p>
-            )}
             <div className="mt-3 space-y-3">
               {item.note.split(/\n{2,}/).map((paragraph, paragraphIndex) => (
                 <p
@@ -147,11 +131,6 @@ export function GalleryLightbox({
                 </p>
               ))}
             </div>
-            {item.fanTreatment && (
-              <p className="mt-3 font-body text-xs leading-snug text-muted sm:text-sm sm:leading-relaxed">
-                {FAN_TREATMENT_NOTICE}
-              </p>
-            )}
           </div>
           {captionHasMore && (
             <p className="tracked mt-2 text-center text-[0.65rem] text-gold">

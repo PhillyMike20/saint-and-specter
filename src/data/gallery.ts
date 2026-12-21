@@ -1,5 +1,3 @@
-import { getFilm, isFanTreatment } from "./films";
-
 export const GALLERY_ART_CATEGORIES = [
   "Dark Fantasy",
   "Myth & Legend",
@@ -8,13 +6,10 @@ export const GALLERY_ART_CATEGORIES = [
   "Allegory & Cosmic",
 ] as const;
 
-export const GALLERY_CATEGORIES = [
-  ...GALLERY_ART_CATEGORIES,
-  "Film Stills",
-] as const;
+export const GALLERY_CATEGORIES = GALLERY_ART_CATEGORIES;
 
 export type GalleryArtCategory = (typeof GALLERY_ART_CATEGORIES)[number];
-export type GalleryCategory = (typeof GALLERY_CATEGORIES)[number];
+export type GalleryCategory = GalleryArtCategory;
 export type GalleryFilter = GalleryCategory | "All";
 
 export interface GalleryItem {
@@ -26,8 +21,6 @@ export interface GalleryItem {
   note: string;
   width: number;
   height: number;
-  filmHref?: string;
-  fanTreatment?: boolean;
 }
 
 interface ArtworkRecord {
@@ -36,13 +29,6 @@ interface ArtworkRecord {
   category: GalleryArtCategory;
   note: string;
   alt: string;
-  width: number;
-  height: number;
-}
-
-interface FilmStillRecord {
-  filmId: string;
-  note: string;
   width: number;
   height: number;
 }
@@ -221,15 +207,6 @@ const artworks: ArtworkRecord[] = [
     note: "“There was a dream that was Rome. You could only whisper it. Anything more than a whisper and it would vanish.”\n\n— Marcus Aurelius, Gladiator\n\nRome in her glory—the Eternal City at the height of her power, splendor, and ambition. 🏛️",
     alt: "SPQR banners, a triumphal arch, the Pantheon dome, and a sunlit marble forum in Imperial Rome",
     width: 1363,
-    height: 2048,
-  },
-  {
-    slug: "the-white-citadel",
-    title: "The White City",
-    category: "Classical Literature",
-    note: "The White City. Strongholds of stone.\nA realm built on hope, valor, and the light that refuses to die.\n\nAll that is fair. All that is good.",
-    alt: "A painterly watercolor-and-ink white-spired fortress nestled in misty alpine peaks",
-    width: 2048,
     height: 2048,
   },
   {
@@ -440,15 +417,6 @@ const artworks: ArtworkRecord[] = [
     height: 2048,
   },
   {
-    slug: "the-yule-cat",
-    title: "The Yule Cat (Jólakötturinn)",
-    category: "Myth & Legend",
-    note: "Not every Christmas creature brings gifts.\n\nIn Icelandic folklore, an enormous black cat emerges from the winter darkness on Christmas Eve, hunting those who have not received new clothing.\n\nThey call it Jólakötturinn — the Yule Cat.\n\nThis Caturday, venture into the darker side of Christmas folklore. 🐈‍⬛❄️",
-    alt: "A colossal black cat with glowing amber eyes looming over a snowbound Icelandic village as a traveler in a red shawl looks on",
-    width: 1086,
-    height: 1448,
-  },
-  {
     slug: "persephone",
     title: "Persephone",
     category: "Myth & Legend",
@@ -465,15 +433,6 @@ const artworks: ArtworkRecord[] = [
     alt: "A crowned queen in black and gold touching the snout of an ancient dragon before a gilded moon",
     width: 1086,
     height: 1448,
-  },
-  {
-    slug: "the-crimson-vigil",
-    title: "Autumn Has Its Own Sacraments",
-    category: "Dark Fantasy",
-    note: "Autumn has its own sacraments.\n\nBeneath a blood-red moon, she raises the chalice while the last leaves fall like embers—and something ancient watches from beyond the ruined cathedral.\n\nWhat story do you see unfolding here?",
-    alt: "A crimson-robed priestess raising a chalice beneath a blood moon and falling autumn leaves flanked by mourning angels",
-    width: 1639,
-    height: 2048,
   },
   {
     slug: "the-astral-citadel",
@@ -495,86 +454,7 @@ const artworks: ArtworkRecord[] = [
   },
 ];
 
-/**
- * Curated film stills. Add a film id here to surface its thumbnail
- * in the Gallery; fan treatments inherit the film’s existing flag.
- */
-const filmStills: FilmStillRecord[] = [
-  {
-    filmId: "2134718061714522405",
-    note: "A scholar walks toward a well veined with violet light, the last remnant of a colour that should have died with the soil.",
-    width: 1920,
-    height: 1080,
-  },
-  {
-    filmId: "2128297704686281001",
-    note: "A lone figure is reflected in a dragon’s eye, fire filling the iris like a world about to be judged.",
-    width: 1280,
-    height: 720,
-  },
-  {
-    filmId: "2130759182970470462",
-    note: "A chained dragon’s eye burns in the dark, the imprisoned fire of Aži Dahāka still awake.",
-    width: 1280,
-    height: 720,
-  },
-  {
-    filmId: "2131133743381516782",
-    note: "Dante stands in Doré’s dark wood, the engraving held almost still so the forest can begin to breathe.",
-    width: 1080,
-    height: 1344,
-  },
-  {
-    filmId: "2132208164053434413",
-    note: "Saint Lucia walks the winter ice while Lussi’s train of spirits gathers at the edge of the light.",
-    width: 1620,
-    height: 1080,
-  },
-  {
-    filmId: "2126543295140503657",
-    note: "A scholar stands before a colossal tentacled presence rising over ruined stone, the first recovered image of Field Notes.",
-    width: 1920,
-    height: 1080,
-  },
-  {
-    filmId: "2133591086480183674",
-    note: "A fan-made cinematic tribute imagining one last hunt, staged as supernatural action rather than nostalgia.",
-    width: 1920,
-    height: 1080,
-  },
-  {
-    filmId: "2128590294073667894",
-    note: "A non-commercial fan treatment: a woodman of Mirkwood faces the spiders and the growing Shadow.",
-    width: 1916,
-    height: 1080,
-  },
-  {
-    filmId: "2105129417185845430",
-    note: "A non-commercial fan treatment in Doré engraving language: light against shadow on the bridge of Khazad-dûm.",
-    width: 959,
-    height: 1200,
-  },
-  {
-    filmId: "2115451142628941946",
-    note: "A non-commercial fan treatment: a cloaked figure looks out over a river valley as stormlight breaks across the mountains.",
-    width: 900,
-    height: 1200,
-  },
-  {
-    filmId: "2115119699000205763",
-    note: "A non-commercial fan treatment of Túrin’s tragedy: a dragon’s gaze, a black sword, and a victory that arrives too late.",
-    width: 900,
-    height: 1200,
-  },
-  {
-    filmId: "2117715182382444720",
-    note: "A non-commercial fan treatment of the Elves awakening under the stars at Cuiviénen.",
-    width: 1200,
-    height: 675,
-  },
-];
-
-const artworkItems: GalleryItem[] = artworks.map((artwork) => ({
+export const galleryItems: GalleryItem[] = artworks.map((artwork) => ({
   id: artwork.slug,
   title: artwork.title,
   category: artwork.category,
@@ -584,30 +464,6 @@ const artworkItems: GalleryItem[] = artworks.map((artwork) => ({
   width: artwork.width,
   height: artwork.height,
 }));
-
-const filmStillItems: GalleryItem[] = filmStills.flatMap((still) => {
-  const film = getFilm(still.filmId);
-  if (!film) return [];
-  const fanTreatment = isFanTreatment(film);
-  return [
-    {
-      id: `still-${film.id}`,
-      title: film.title,
-      category: "Film Stills" as const,
-      src: film.thumbnail,
-      alt: fanTreatment
-        ? `${film.title} — non-commercial fan treatment still`
-        : `${film.title} — film still`,
-      note: still.note,
-      width: still.width,
-      height: still.height,
-      filmHref: `/films/${film.id}`,
-      fanTreatment,
-    },
-  ];
-});
-
-export const galleryItems: GalleryItem[] = [...artworkItems, ...filmStillItems];
 
 export const galleryFilters: GalleryFilter[] = ["All", ...GALLERY_CATEGORIES];
 

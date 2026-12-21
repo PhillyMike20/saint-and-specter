@@ -1,7 +1,6 @@
 import { useCallback, useEffect, useMemo, useState } from "react";
 import { Link } from "react-router-dom";
 import { DocumentTitle } from "../components/DocumentTitle";
-import { FanTreatmentBadge } from "../components/FanTreatmentBadge";
 import { GalleryLightbox } from "../components/GalleryLightbox";
 import { PageHeader } from "../components/PageHeader";
 import {
@@ -52,8 +51,7 @@ export function GalleryPage() {
               This gallery keeps Michael Stirm II’s AI-assisted artworks: plates
               gathered around the obsessions that return in his films — dark
               fantasy, myth, legend, classical literature, ancient history,
-              allegory, archetype, and cosmic horror — together with select
-              stills from the studio’s cinema.
+              allegory, archetype, and cosmic horror.
             </p>
             <p className="mt-4">
               Each image begins as an intention, a composition, and a visual
@@ -137,9 +135,6 @@ function GalleryCard({
             style={{ aspectRatio: `${item.width} / ${item.height}` }}
             className="h-auto w-full opacity-95 transition duration-700 group-hover:opacity-100"
           />
-          {item.fanTreatment && (
-            <FanTreatmentBadge className="absolute top-3 left-3" />
-          )}
         </span>
         <span className="block px-4 py-4">
           <span className="tracked block text-xs text-gold">{item.category}</span>
