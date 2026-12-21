@@ -49,7 +49,16 @@
     "thumbnail": "/media/films/2133591086480183674.jpg",
     "status": "published",
     "note": "Fan-made Blade tribute.",
-    "identification": "Fan-made tribute to Wesley Snipes's Blade"
+    "identification": "Fan-made tribute to Wesley Snipes's Blade",
+    "archivalArtifacts": [
+      {
+        "kind": "storyboard",
+        "src": "/media/storyboards/the-black-sun-original-storyboard.jpg",
+        "alt": "Original storyboard and comic page for The Black Sun, showing the Daywalker’s last hunt beneath a black eclipse as a cosmic horror rises",
+        "title": "Original Concept & Storyboard",
+        "directorNote": "This is the original storyboard and comic page Michael devised for The Black Sun. In the finished film, he changed the antagonist from a cosmic horror entity to the Devil — the Father of Darkness — himself."
+      }
+    ]
   },
   {
     "id": "2132208164053434413",

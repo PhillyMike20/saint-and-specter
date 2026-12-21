@@ -11,6 +11,23 @@ export interface FilmMetrics {
   quotes: number;
 }
 
+export const archivalArtifactKinds = {
+  storyboard: "storyboard",
+  conceptArt: "conceptArt",
+  comicPage: "comicPage",
+} as const;
+
+export type ArchivalArtifactKind =
+  (typeof archivalArtifactKinds)[keyof typeof archivalArtifactKinds];
+
+export interface FilmArchivalArtifact {
+  kind: ArchivalArtifactKind;
+  src: string;
+  alt: string;
+  title: string;
+  directorNote: string;
+}
+
 export interface Film {
   id: string;
   title: string;
@@ -30,6 +47,7 @@ export interface Film {
   note?: string;
   identification?: string;
   fanTreatment?: boolean;
+  archivalArtifacts?: FilmArchivalArtifact[];
 }
 
 export const films = filmsJson as Film[];
