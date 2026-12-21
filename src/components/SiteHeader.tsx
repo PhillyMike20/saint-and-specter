@@ -39,14 +39,14 @@ export function SiteHeader() {
           </span>
         </Link>
 
-        <nav className="hidden items-center gap-1 xl:flex" aria-label="Main">
+        <nav className="hidden items-center gap-0 xl:flex" aria-label="Main">
           {nav.map((item) => (
             <NavLink
               key={item.to}
               to={item.to}
               end={item.to === "/"}
               className={({ isActive }) =>
-                `inline-flex min-h-11 items-center px-3 py-2 text-base font-medium tracking-wide transition-colors duration-300 ${
+                `inline-flex min-h-11 items-center px-2.5 py-2 text-[0.95rem] font-medium tracking-wide transition-colors duration-300 ${
                   isActive ? "text-gold-bright" : "text-silver hover:text-gold-bright"
                 }`
               }
