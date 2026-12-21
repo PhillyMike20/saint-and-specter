@@ -315,26 +315,54 @@ export const craftPillars = [
   },
 ];
 
-export const directingShortlist = [
-  {
-    filmId: "2134718061714522405",
-    reason: "Lead piece. Intimate aftermath, violet atmosphere, and horror that follows the investigator home.",
-  },
-  {
-    filmId: "2131133743381516782",
-    reason: "Restraint and archival preservation: a Doré print kept recognizable and barely set in motion.",
-  },
-  {
-    filmId: "2130759182970470462",
-    reason: "Creature performance and native timing, including a seven-second opening generated at full duration.",
-  },
+export interface DirectingShortlistItem {
+  filmId: string;
+  stats?: string;
+  views?: number;
+  likes?: number;
+  reason: string;
+}
+
+export const directingShortlist: DirectingShortlistItem[] = [
   {
     filmId: "2128297704686281001",
-    reason: "Series launch as discovered artifact: monumental landscape, painterly bestiary, title on the book.",
+    stats: "27,107 views · 1,673 likes",
+    views: 27107,
+    likes: 1673,
+    reason:
+      "I created this trailer to introduce a series that treats dragon legends as more than creature stories. I paired the scale of Romantic landscape painting with the look of an illustrated bestiary and chose widescreen to give those landscapes room. I opened on an eye barely visible in darkness and later used an eye to reflect a human figure. For the ending, I replaced a title overlay with the title on the book itself, so the trailer closes on an object that belongs to the world of the series.",
   },
   {
-    filmId: "2115451142628941946",
-    reason: "Fan Treatment craft study. Directing scale with a camera move: a gaze into black sky, then a pullback that restores vast distance.",
+    filmId: "2127792703970680858",
+    stats: "20,763 views · 1,319 likes",
+    views: 20763,
+    likes: 1319,
+    reason:
+      "I set the first entry at Whateley Farm in 1928 and told it through investigator Elias Wakeley’s first-person account of a ritual. I carried over the voice and visual style of the series intro, then revised a shot that felt disconnected so the ritual would stay anchored in one place. The biggest change came in the edit: I added a shot timed to the words “existence itself” and the score’s loudest swell, then cut back to the journal. I wanted one moment where the scale of what Wakeley witnesses overwhelms the page that contains it.",
+  },
+  {
+    filmId: "2126543295140503657",
+    stats: "18,165 views · 630 likes",
+    views: 18165,
+    likes: 630,
+    reason:
+      "I built this teaser around a journal the viewer could discover rather than opening with a formal introduction to its investigator, Elias Wakeley. I directed the page turn to reveal my existing Cthulhu illustration and revised the framing when the animation cropped it or zoomed past it. After auditioning narrators, I chose Edward as the recurring voice. I kept the early shots quiet so the climax, with rotating rings and celestial mist, would feel like the moment the journal opens onto something larger.",
+  },
+  {
+    filmId: "2133591086480183674",
+    stats: "17,322 views · 571 likes",
+    views: 17322,
+    likes: 571,
+    reason:
+      "I adapted my comic imagery into a live-action-style vampire-hunter short and released it as a fan-made tribute to Wesley Snipes’s Blade. I directed the hunter, known as Malachi during production, to retain his comic likeness and kept his sunglasses and voice consistent across shots. The film starts in cosmic horror and shifts into martial-arts action. I revised the final confrontation so the antagonist’s sword forms from darkness as he advances, keeping the effect from stopping the momentum of the scene.",
+  },
+  {
+    filmId: "2102829713978786025",
+    stats: "685 views · 8 likes",
+    views: 685,
+    likes: 8,
+    reason:
+      "I enjoyed the Western touches in HBO’s Lanterns and wanted to take that idea all the way: what if Green Lantern were a lone rider in the American Old West? I cut nine clips into a fan short, using a gruff first-person narration and a classic Western score to make it feel like a story told by the rider himself. I opened with the ring bringing parched earth back to life and ended with the rider looking toward a distant city.",
   },
 ];
 
