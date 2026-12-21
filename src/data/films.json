@@ -480,7 +480,16 @@
     "status": "published",
     "identification": "Fan Treatment — non-commercial study inspired by J.R.R. Tolkien",
     "fanTreatment": true,
-    "note": "Non-commercial fan treatment. Saint & Specter does not own rights to J.R.R. Tolkien’s legendarium."
+    "note": "Non-commercial fan treatment. Saint & Specter does not own rights to J.R.R. Tolkien’s legendarium.",
+    "archivalArtifacts": [
+      {
+        "kind": "conceptArt",
+        "src": "/media/artifacts/dragon-day-ancalagon-the-black-bestiary-page.jpg",
+        "alt": "Illustrated Dragon Day bestiary page for Ancalagon the Black",
+        "title": "Original Dragon Day Bestiary Page — Ancalagon the Black",
+        "directorNote": "This illustrated Dragon Day bestiary page for Ancalagon the Black was posted on October 28, 2026 — the same day as this non-commercial Fan Treatment film."
+      }
+    ]
   },
   {
     "id": "2115119699000205763",
