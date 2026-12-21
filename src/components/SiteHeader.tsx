@@ -5,9 +5,9 @@ import { Star } from "./Ornament";
 const nav = [
   { label: "Home", to: "/" },
   { label: "Films", to: "/films" },
-  { label: "Gallery", to: "/gallery" },
-  { label: "Portfolio", to: "/portfolio" },
   { label: "Flagship Series", to: "/series" },
+  { label: "Plates", to: "/gallery" },
+  { label: "Director’s Profile", to: "/portfolio" },
   { label: "Marginalia", to: "/marginalia" },
   { label: "Old Masters AI", to: "/old-masters-ai" },
 ] as const;

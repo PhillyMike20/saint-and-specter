@@ -1,6 +1,8 @@
+import { useCallback, useState } from "react";
 import { Link } from "react-router-dom";
 import { DirectorialPrinciples } from "../components/DirectorialPrinciples";
 import { DocumentTitle } from "../components/DocumentTitle";
+import { ImageLightbox } from "../components/ImageLightbox";
 import { Divider } from "../components/Ornament";
 import { PageHeader } from "../components/PageHeader";
 import { directingShortlist, readingList } from "../data/craft";
@@ -16,7 +18,17 @@ import {
 } from "../data/films";
 import { mastersInLineageOrder } from "../data/masters";
 
+const portraitSrc = "/media/directors-profile-portrait.jpg";
+const portraitAlt =
+  "Illustrated horror-character profile portrait of Michael Stirm II — The Verdict: Ed Harley from Pumpkinhead (1988), surrounded by Father Karras, R.J. MacReady, Van Helsing, and The King in Yellow";
+
 export function PortfolioPage() {
+  const tributeFilm = getFilm("2108674929574998153");
+  const [isPortraitOpen, setIsPortraitOpen] = useState(false);
+  const handleClosePortrait = useCallback(() => {
+    setIsPortraitOpen(false);
+  }, []);
+
   return (
     <main className="pb-24">
       <DocumentTitle title="Director’s Profile — Michael Stirm II | Saint & Specter" />
@@ -26,12 +38,30 @@ export function PortfolioPage() {
         intro="Director of Saint & Specter Films. Mythic Gothic Cinema: where the sacred meets the strange."
       />
 
-      <section className="mx-auto grid max-w-6xl items-center gap-12 px-6 py-12 md:grid-cols-[0.8fr_1.2fr]">
-        <img
-          src="/media/brand/profile-logo.jpg"
-          alt="Saint & Specter medallion"
-          className="mx-auto w-56 rounded-full border border-line object-cover"
-        />
+      <section className="mx-auto grid max-w-6xl items-start gap-12 px-6 py-12 md:grid-cols-[minmax(0,22rem)_1fr] lg:grid-cols-[minmax(0,26rem)_1fr]">
+        <figure className="plate overflow-hidden bg-charcoal">
+          <button
+            type="button"
+            onClick={() => setIsPortraitOpen(true)}
+            className="group block w-full cursor-zoom-in text-left"
+            aria-haspopup="dialog"
+            aria-label="Enlarge illustrated profile portrait of Michael Stirm II"
+          >
+            <img
+              src={portraitSrc}
+              alt={portraitAlt}
+              className="mx-auto h-auto w-full object-contain"
+            />
+            <span className="flex items-center justify-between gap-3 border-t border-line px-4 py-3">
+              <span className="font-body text-sm text-muted">
+                Full poster, uncropped. Select to enlarge and read every note.
+              </span>
+              <span className="tracked shrink-0 text-xs text-gold-bright transition group-hover:text-gold">
+                Enlarge
+              </span>
+            </span>
+          </button>
+        </figure>
         <div>
           <p className="tracked text-sm text-gold">Director’s Statement</p>
           <div className="mt-5 space-y-5 font-body text-lg leading-relaxed text-ivory">
@@ -60,6 +90,14 @@ export function PortfolioPage() {
           </div>
         </div>
       </section>
+
+      <ImageLightbox
+        src={portraitSrc}
+        alt={portraitAlt}
+        title="Illustrated Profile Portrait"
+        isOpen={isPortraitOpen}
+        onClose={handleClosePortrait}
+      />
 
       <Divider className="mx-auto max-w-3xl px-6" />
 
@@ -135,12 +173,25 @@ export function PortfolioPage() {
         </header>
         <ol className="mt-12 space-y-5">
           {readingList.map((book, index) => (
-            <li key={book.title} className="border border-line bg-obsidian-raised px-6 py-5">
-              <p className="tracked text-xs text-gold">Book {index + 1}</p>
-              <p className="mt-2 font-display text-xl tracking-[0.06em] text-ivory uppercase">
-                {book.title}
-              </p>
-              <p className="mt-2 font-body text-base text-muted">{book.author}</p>
+            <li key={book.title}>
+              <a
+                href={book.amazonUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label={`View "${book.title}" on Amazon (opens in new tab)`}
+                className="group flex items-start justify-between gap-4 border border-line bg-obsidian-raised px-6 py-5 transition hover:border-gold"
+              >
+                <div>
+                  <p className="tracked text-xs text-gold">Book {index + 1}</p>
+                  <p className="mt-2 font-display text-xl tracking-[0.06em] text-ivory uppercase transition-colors group-hover:text-gold-bright">
+                    {book.title}
+                  </p>
+                  <p className="mt-2 font-body text-base text-muted">{book.author}</p>
+                </div>
+                <span className="tracked mt-1 shrink-0 text-xs text-gold transition-colors group-hover:text-gold-bright">
+                  Amazon ↗
+                </span>
+              </a>
             </li>
           ))}
         </ol>
@@ -253,6 +304,49 @@ export function PortfolioPage() {
           ))}
         </div>
       </section>
+
+      <Divider className="mx-auto max-w-3xl px-6" />
+
+      {tributeFilm && (
+        <section className="mx-auto max-w-6xl px-6 py-16">
+          <header className="text-center">
+            <p className="tracked text-sm text-gold">Personal Tribute</p>
+            <h2 className="silver-text mt-4 font-display text-3xl tracking-[0.1em] uppercase">
+              For Guillermo
+            </h2>
+          </header>
+          <Link
+            to={`/films/${tributeFilm.id}`}
+            className="plate group mt-12 grid overflow-hidden bg-obsidian-raised md:grid-cols-[minmax(0,16rem)_1fr]"
+          >
+            <img
+              src={tributeFilm.thumbnail}
+              alt={tributeFilm.title}
+              className="aspect-video h-full w-full object-cover"
+            />
+            <div className="px-6 py-6">
+              <p className="tracked text-xs text-gold">
+                Personal Tribute · On Guillermo del Toro &amp; Pan&rsquo;s Labyrinth
+              </p>
+              <h3 className="mt-3 font-display text-2xl tracking-[0.06em] text-ivory uppercase group-hover:text-gold-bright">
+                {tributeFilm.title}
+              </h3>
+              <p className="mt-3 font-body text-base leading-relaxed text-muted">
+                When I first saw <em>Pan&rsquo;s Labyrinth</em> in college, something
+                changed in me. It showed me that the strange, the beautiful, the
+                frightening, and the sacred could all belong to the same world—and
+                that maybe I wasn&rsquo;t alone in seeing things that way. I made this
+                little film as a thank-you to Guillermo del Toro for opening that
+                door for me.
+              </p>
+              <blockquote className="mt-5 border-l border-gold/60 pl-4 font-serif text-lg leading-relaxed text-ivory italic">
+                “Thank you for showing all of us strange ones that there are other
+                worlds—and other people who can see them.”
+              </blockquote>
+            </div>
+          </Link>
+        </section>
+      )}
 
       <Divider className="mx-auto max-w-3xl px-6" />
 
