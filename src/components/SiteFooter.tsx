@@ -13,6 +13,7 @@ const columns = [
   {
     heading: "Studio",
     links: [
+      { label: "Gallery", to: "/gallery" },
       { label: "Marginalia", to: "/marginalia" },
       { label: "Old Masters AI", to: "/old-masters-ai" },
     ],

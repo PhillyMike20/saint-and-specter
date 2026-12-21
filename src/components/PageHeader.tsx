@@ -1,3 +1,4 @@
+import type { ReactNode } from "react";
 import { Star } from "./Ornament";
 
 export function PageHeader({
@@ -8,7 +9,7 @@ export function PageHeader({
 }: {
   eyebrow: string;
   title: string;
-  intro?: string;
+  intro?: ReactNode;
   compact?: boolean;
 }) {
   return (
@@ -31,9 +32,9 @@ export function PageHeader({
         <span className="rule-gold w-14" />
       </div>
       {intro && (
-        <p className="mx-auto mt-6 max-w-xl font-body text-lg leading-relaxed text-muted">
-          {intro}
-        </p>
+        <div className="mx-auto mt-6 max-w-xl font-body text-lg leading-relaxed text-muted">
+          {typeof intro === "string" ? <p>{intro}</p> : intro}
+        </div>
       )}
     </header>
   );
