@@ -7,7 +7,7 @@ const columns = [
       { label: "Home", to: "/" },
       { label: "Films", to: "/films" },
       { label: "Flagship Series", to: "/series" },
-      { label: "Portfolio", to: "/portfolio" },
+      { label: "Director’s Profile", to: "/portfolio" },
     ],
   },
   {

@@ -1,6 +1,8 @@
+import { useCallback, useState } from "react";
 import { Link } from "react-router-dom";
 import { DirectorialPrinciples } from "../components/DirectorialPrinciples";
 import { DocumentTitle } from "../components/DocumentTitle";
+import { ImageLightbox } from "../components/ImageLightbox";
 import { Divider } from "../components/Ornament";
 import { PageHeader } from "../components/PageHeader";
 import { directingShortlist, readingList } from "../data/craft";
@@ -16,8 +18,16 @@ import {
 } from "../data/films";
 import { mastersInLineageOrder } from "../data/masters";
 
+const portraitSrc = "/media/directors-profile-portrait.jpg";
+const portraitAlt =
+  "Illustrated horror-character profile portrait of Michael Stirm II — The Verdict: Ed Harley from Pumpkinhead (1988), surrounded by Father Karras, R.J. MacReady, Van Helsing, and The King in Yellow";
+
 export function PortfolioPage() {
   const tributeFilm = getFilm("2108674929574998153");
+  const [isPortraitOpen, setIsPortraitOpen] = useState(false);
+  const handleClosePortrait = useCallback(() => {
+    setIsPortraitOpen(false);
+  }, []);
 
   return (
     <main className="pb-24">
@@ -28,12 +38,30 @@ export function PortfolioPage() {
         intro="Director of Saint & Specter Films. Mythic Gothic Cinema: where the sacred meets the strange."
       />
 
-      <section className="mx-auto grid max-w-6xl items-center gap-12 px-6 py-12 md:grid-cols-[0.8fr_1.2fr]">
-        <img
-          src="/media/brand/profile-logo.jpg"
-          alt="Saint & Specter medallion"
-          className="mx-auto w-56 rounded-full border border-line object-cover"
-        />
+      <section className="mx-auto grid max-w-6xl items-start gap-12 px-6 py-12 md:grid-cols-[minmax(0,22rem)_1fr] lg:grid-cols-[minmax(0,26rem)_1fr]">
+        <figure className="plate overflow-hidden bg-charcoal">
+          <button
+            type="button"
+            onClick={() => setIsPortraitOpen(true)}
+            className="group block w-full cursor-zoom-in text-left"
+            aria-haspopup="dialog"
+            aria-label="Enlarge illustrated profile portrait of Michael Stirm II"
+          >
+            <img
+              src={portraitSrc}
+              alt={portraitAlt}
+              className="mx-auto h-auto w-full object-contain"
+            />
+            <span className="flex items-center justify-between gap-3 border-t border-line px-4 py-3">
+              <span className="font-body text-sm text-muted">
+                Full poster, uncropped. Select to enlarge and read every note.
+              </span>
+              <span className="tracked shrink-0 text-xs text-gold-bright transition group-hover:text-gold">
+                Enlarge
+              </span>
+            </span>
+          </button>
+        </figure>
         <div>
           <p className="tracked text-sm text-gold">Director’s Statement</p>
           <div className="mt-5 space-y-5 font-body text-lg leading-relaxed text-ivory">
@@ -62,6 +90,14 @@ export function PortfolioPage() {
           </div>
         </div>
       </section>
+
+      <ImageLightbox
+        src={portraitSrc}
+        alt={portraitAlt}
+        title="Illustrated Profile Portrait"
+        isOpen={isPortraitOpen}
+        onClose={handleClosePortrait}
+      />
 
       <Divider className="mx-auto max-w-3xl px-6" />
 
