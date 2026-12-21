@@ -8,6 +8,10 @@ interface ImageLightboxProps {
   title: string;
   isOpen: boolean;
   onClose: () => void;
+  index?: number;
+  total?: number;
+  onPrevious?: () => void;
+  onNext?: () => void;
 }
 
 export function ImageLightbox({
@@ -16,13 +20,18 @@ export function ImageLightbox({
   title,
   isOpen,
   onClose,
+  index,
+  total,
+  onPrevious,
+  onNext,
 }: ImageLightboxProps) {
   const titleId = useId();
   const closeButtonRef = useRef<HTMLButtonElement>(null);
   const previouslyFocusedRef = useRef<HTMLElement | null>(null);
-  const onCloseRef = useRef(onClose);
+  const handlersRef = useRef({ onClose, onPrevious, onNext });
+  const hasNavigation = Boolean(onPrevious && onNext && total && total > 1);
 
-  onCloseRef.current = onClose;
+  handlersRef.current = { onClose, onPrevious, onNext };
 
   useEffect(() => {
     if (!isOpen) {
@@ -36,7 +45,13 @@ export function ImageLightbox({
 
     function handleKeyDown(event: KeyboardEvent) {
       if (event.key === "Escape") {
-        onCloseRef.current();
+        handlersRef.current.onClose();
+      }
+      if (event.key === "ArrowLeft") {
+        handlersRef.current.onPrevious?.();
+      }
+      if (event.key === "ArrowRight") {
+        handlersRef.current.onNext?.();
       }
     }
 
@@ -67,6 +82,11 @@ export function ImageLightbox({
     >
       <div className="flex items-center justify-between gap-4 border-b border-line px-4 py-3 sm:px-6">
         <div>
+          {typeof index === "number" && typeof total === "number" && (
+            <p className="tracked text-xs text-gold">
+              {index + 1} / {total}
+            </p>
+          )}
           <p id={titleId} className="tracked text-xs text-gold sm:text-sm">
             {title}
           </p>
@@ -93,6 +113,7 @@ export function ImageLightbox({
         }}
       >
         <TransformWrapper
+          key={src}
           initialScale={1}
           minScale={0.5}
           maxScale={6}
@@ -109,11 +130,34 @@ export function ImageLightbox({
               src={src}
               alt={alt}
               draggable={false}
-              className="mx-auto block h-auto max-h-[calc(100dvh-8.5rem)] w-auto max-w-[min(92vw,46rem)] object-contain"
+              className={`mx-auto block h-auto w-auto object-contain ${
+                hasNavigation
+                  ? "max-h-[calc(100dvh-12.5rem)] max-w-[min(92vw,52rem)]"
+                  : "max-h-[calc(100dvh-8.5rem)] max-w-[min(92vw,46rem)]"
+              }`}
             />
           </TransformComponent>
         </TransformWrapper>
       </div>
+
+      {hasNavigation && (
+        <div className="flex items-center justify-between gap-3 border-t border-line px-4 py-3 sm:px-6">
+          <button
+            type="button"
+            onClick={onPrevious}
+            className="tracked min-h-11 border border-line px-4 py-2 text-xs text-silver transition hover:border-gold hover:text-gold-bright"
+          >
+            Previous
+          </button>
+          <button
+            type="button"
+            onClick={onNext}
+            className="tracked min-h-11 border border-line px-4 py-2 text-xs text-silver transition hover:border-gold hover:text-gold-bright"
+          >
+            Next
+          </button>
+        </div>
+      )}
     </div>,
     document.body,
   );

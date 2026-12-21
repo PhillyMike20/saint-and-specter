@@ -7,6 +7,7 @@ const nav = [
   { label: "Films", to: "/films" },
   { label: "Flagship Series", to: "/series" },
   { label: "Plates", to: "/gallery" },
+  { label: "Original Worlds", to: "/worlds" },
   { label: "Director’s Profile", to: "/portfolio" },
   { label: "Marginalia", to: "/marginalia" },
   { label: "Old Masters AI", to: "/old-masters-ai" },
@@ -23,7 +24,7 @@ export function SiteHeader() {
       >
         Skip to content
       </a>
-      <div className="mx-auto flex max-w-7xl items-center justify-between gap-6 px-5 py-3 sm:px-6">
+      <div className="mx-auto flex max-w-7xl items-center justify-between gap-4 px-5 py-3 sm:px-6 xl:gap-5">
         <Link
           to="/"
           onClick={() => setOpen(false)}
@@ -46,7 +47,7 @@ export function SiteHeader() {
               to={item.to}
               end={item.to === "/"}
               className={({ isActive }) =>
-                `inline-flex min-h-11 items-center px-2.5 py-2 text-[0.95rem] font-medium tracking-wide transition-colors duration-300 ${
+                `inline-flex min-h-11 items-center px-2 py-2 text-[0.9rem] font-medium tracking-wide whitespace-nowrap transition-colors duration-300 xl:px-2.5 xl:text-[0.95rem] ${
                   isActive ? "text-gold-bright" : "text-silver hover:text-gold-bright"
                 }`
               }
