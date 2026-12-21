@@ -55,9 +55,9 @@ export const essays: Essay[] = [
     author: "Michael Stirm II",
     publicationDate: "September 2026",
     readingTime: 7,
-    featuredImage: "/media/marginalia/image-before-the-image.webp",
+    featuredImage: "/media/marginalia/the-image-before-the-image.jpg",
     featuredImageAlt:
-      "A writer at a candlelit desk imagines a spectral muse and a distant fantastical landscape",
+      "A dreamer at a candlelit desk as smoke rises into a vision of a kneeling knight before a radiant gothic city",
     content: [
       {
         type: "paragraph",
