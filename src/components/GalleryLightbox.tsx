@@ -1,4 +1,4 @@
-import { useEffect, useId, useRef } from "react";
+import { useEffect, useId, useRef, useState } from "react";
 import { Link } from "react-router-dom";
 import { FanTreatmentBadge } from "./FanTreatmentBadge";
 import { FAN_TREATMENT_NOTICE } from "../data/films";
@@ -21,9 +21,31 @@ export function GalleryLightbox({
 }) {
   const titleId = useId();
   const closeRef = useRef<HTMLButtonElement>(null);
+  const captionRef = useRef<HTMLDivElement>(null);
   const previousFocus = useRef<HTMLElement | null>(null);
   const handlers = useRef({ onClose, onPrevious, onNext });
+  const [captionHasMore, setCaptionHasMore] = useState(false);
   handlers.current = { onClose, onPrevious, onNext };
+
+  useEffect(() => {
+    const node = captionRef.current;
+    if (!node) return;
+
+    node.scrollTop = 0;
+
+    const updateCaptionOverflow = () => {
+      const remaining = node.scrollHeight - node.clientHeight - node.scrollTop;
+      setCaptionHasMore(remaining > 2);
+    };
+
+    updateCaptionOverflow();
+    node.addEventListener("scroll", updateCaptionOverflow);
+    window.addEventListener("resize", updateCaptionOverflow);
+    return () => {
+      node.removeEventListener("scroll", updateCaptionOverflow);
+      window.removeEventListener("resize", updateCaptionOverflow);
+    };
+  }, [item.id]);
 
   useEffect(() => {
     previousFocus.current = document.activeElement as HTMLElement | null;
@@ -90,40 +112,50 @@ export function GalleryLightbox({
           />
         </figure>
 
-        <div className="mt-3 max-h-[52vh] shrink-0 overflow-y-auto border border-line bg-obsidian-raised px-4 py-3 sm:max-h-[40vh] sm:px-6 sm:py-4">
-          <div className="flex flex-wrap items-center gap-3">
-            <p className="tracked text-xs text-gold">{item.category}</p>
-            {item.fanTreatment && <FanTreatmentBadge />}
-          </div>
-          <h2
-            id={titleId}
-            className="mt-2 font-display text-xl tracking-[0.08em] text-ivory uppercase sm:mt-3 sm:text-2xl"
+        <div className="mt-3 shrink-0">
+          <div
+            ref={captionRef}
+            className="max-h-[58vh] overflow-y-auto border border-line bg-obsidian-raised px-4 py-3 sm:max-h-[40vh] sm:px-6 sm:py-4"
           >
-            {item.title}
-          </h2>
-          {item.filmHref && (
-            <p className="mt-3">
-              <Link
-                to={item.filmHref}
-                className="tracked text-sm text-gold-bright hover:text-gold"
-              >
-                Open the film →
-              </Link>
-            </p>
-          )}
-          <div className="mt-3 space-y-3">
-            {item.note.split(/\n{2,}/).map((paragraph) => (
-              <p
-                key={paragraph}
-                className="whitespace-pre-line font-body text-base leading-relaxed text-muted"
-              >
-                {paragraph}
+            <div className="flex flex-wrap items-center gap-3">
+              <p className="tracked text-xs text-gold">{item.category}</p>
+              {item.fanTreatment && <FanTreatmentBadge />}
+            </div>
+            <h2
+              id={titleId}
+              className="mt-2 font-display text-xl tracking-[0.08em] text-ivory uppercase sm:mt-3 sm:text-2xl"
+            >
+              {item.title}
+            </h2>
+            {item.filmHref && (
+              <p className="mt-3">
+                <Link
+                  to={item.filmHref}
+                  className="tracked text-sm text-gold-bright hover:text-gold"
+                >
+                  Open the film →
+                </Link>
               </p>
-            ))}
+            )}
+            <div className="mt-3 space-y-3">
+              {item.note.split(/\n{2,}/).map((paragraph, paragraphIndex) => (
+                <p
+                  key={`${item.id}-${paragraphIndex}`}
+                  className="whitespace-pre-line font-body text-base leading-relaxed text-muted"
+                >
+                  {paragraph}
+                </p>
+              ))}
+            </div>
+            {item.fanTreatment && (
+              <p className="mt-3 font-body text-xs leading-snug text-muted sm:text-sm sm:leading-relaxed">
+                {FAN_TREATMENT_NOTICE}
+              </p>
+            )}
           </div>
-          {item.fanTreatment && (
-            <p className="mt-3 font-body text-xs leading-snug text-muted sm:text-sm sm:leading-relaxed">
-              {FAN_TREATMENT_NOTICE}
+          {captionHasMore && (
+            <p className="tracked mt-2 text-center text-[0.65rem] text-gold">
+              Scroll the caption for more
             </p>
           )}
         </div>
