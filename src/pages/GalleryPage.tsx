@@ -134,6 +134,7 @@ function GalleryCard({
             width={item.width}
             height={item.height}
             loading="lazy"
+            style={{ aspectRatio: `${item.width} / ${item.height}` }}
             className="h-auto w-full opacity-95 transition duration-700 group-hover:opacity-100"
           />
           {item.fanTreatment && (
@@ -167,7 +168,7 @@ function FilterChip({
       type="button"
       onClick={onClick}
       aria-pressed={active}
-      className={`tracked min-h-11 border px-4 py-2 text-xs transition ${
+      className={`min-h-11 border px-3 py-2 text-[0.7rem] tracking-[0.12em] uppercase transition sm:px-3.5 ${
         active
           ? "border-gold bg-gold/15 text-gold-bright"
           : "border-line text-gold hover:border-gold hover:text-gold-bright"

@@ -90,33 +90,33 @@ export function GalleryLightbox({
           />
         </figure>
 
-        <div className="mt-3 max-h-[34vh] shrink-0 overflow-y-auto border border-line bg-obsidian-raised px-5 py-4 sm:px-6">
+        <div className="mt-3 shrink-0 border border-line bg-obsidian-raised px-4 py-3 sm:px-6 sm:py-4">
           <div className="flex flex-wrap items-center gap-3">
             <p className="tracked text-xs text-gold">{item.category}</p>
             {item.fanTreatment && <FanTreatmentBadge />}
           </div>
           <h2
             id={titleId}
-            className="mt-3 font-display text-2xl tracking-[0.08em] text-ivory uppercase"
+            className="mt-2 font-display text-xl tracking-[0.08em] text-ivory uppercase sm:mt-3 sm:text-2xl"
           >
             {item.title}
           </h2>
-          <p className="mt-3 font-body text-base leading-relaxed text-muted">
-            {item.note}
-          </p>
-          {item.fanTreatment && (
-            <p className="mt-3 font-body text-sm leading-relaxed text-muted">
-              {FAN_TREATMENT_NOTICE}
-            </p>
-          )}
           {item.filmHref && (
-            <p className="mt-4">
+            <p className="mt-3">
               <Link
                 to={item.filmHref}
                 className="tracked text-sm text-gold-bright hover:text-gold"
               >
                 Open the film →
               </Link>
+            </p>
+          )}
+          <p className="mt-3 font-body text-base leading-relaxed text-muted">
+            {item.note}
+          </p>
+          {item.fanTreatment && (
+            <p className="mt-3 font-body text-xs leading-snug text-muted sm:text-sm sm:leading-relaxed">
+              {FAN_TREATMENT_NOTICE}
             </p>
           )}
         </div>
