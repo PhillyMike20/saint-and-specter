@@ -16,21 +16,21 @@ export function SupportSection({ compact = false }: { compact?: boolean }) {
           className="h-auto w-full drop-shadow-[0_0_28px_rgba(240,185,77,0.45)]"
         />
       </div>
-      <Star className="mx-auto mt-8 h-3 w-3 text-gold/70" />
+      <Star className="mx-auto mt-8 h-3 w-3 text-gold" />
       <h2 className="silver-text mt-7 font-display text-2xl tracking-[0.16em] uppercase sm:text-3xl">
         Keep the Lantern Burning
       </h2>
-      <p className="mx-auto mt-8 max-w-xl font-body text-base leading-relaxed text-ivory/75">
+      <p className="mx-auto mt-8 max-w-xl font-body text-lg leading-relaxed text-ivory">
         Saint &amp; Specter is an independent exploration of mythology, fantasy,
-        faith, history, and the strange through art and storytelling. If
-        you&rsquo;ve enjoyed wandering through the Archive, you can help keep the
-        lantern burning and support what comes next.
+        faith, history, and the strange through art and storytelling. If the
+        films have kept you company, you can help keep the lantern burning and
+        support what comes next.
       </p>
       <a
         href="https://ko-fi.com/saintandspecter"
         target="_blank"
         rel="noreferrer noopener"
-        className="tracked mt-12 inline-block border border-gold/40 px-9 py-4 text-[0.62rem] text-gold transition-all duration-500 hover:border-gold hover:bg-gold/10 hover:text-gold-bright"
+        className="tracked mt-12 inline-block border border-line px-9 py-4 text-sm text-gold-bright transition-all duration-500 hover:border-gold hover:bg-gold/10"
       >
         Support Saint &amp; Specter
       </a>

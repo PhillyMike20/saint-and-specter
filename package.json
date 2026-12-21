@@ -3,7 +3,7 @@
   "private": true,
   "version": "1.0.0",
   "type": "module",
-  "description": "Saint & Specter — cinematic AI short films, exhibitions, and the Archive.",
+  "description": "Saint & Specter — Mythic Gothic Cinema: cinematic AI short films, flagship series, and a directing portfolio.",
   "scripts": {
     "dev": "vite",
     "build": "tsc -b && vite build",

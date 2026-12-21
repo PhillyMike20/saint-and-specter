@@ -3,15 +3,14 @@ import { DocumentTitle } from "../components/DocumentTitle";
 import { Divider, Star } from "../components/Ornament";
 import { FilmCard } from "../components/FilmCard";
 import { SupportSection } from "../components/SupportSection";
-import { exhibitionBanner } from "../data/exhibitions";
-import { flagshipFilms } from "../data/films";
+import { homepageFilms } from "../data/films";
 
 const pillars = ["Myth", "Literature", "Faith", "Fantasy", "The Supernatural"];
 
 export function HomePage() {
   return (
     <main>
-      <DocumentTitle title="Saint & Specter — Cinematic AI Short Films" />
+      <DocumentTitle title="Saint & Specter — Mythic Gothic Cinema" />
 
       <section className="relative isolate overflow-hidden">
         <img
@@ -26,7 +25,7 @@ export function HomePage() {
         <img
           src="/media/brand/profile-logo.jpg"
           alt="Saint & Specter medallion: the Saint and the hooded Specter"
-          className="mx-auto h-24 w-24 rounded-full border border-gold/40 object-cover shadow-[0_0_40px_rgba(212,162,76,0.25)] sm:h-28 sm:w-28"
+          className="mx-auto h-24 w-24 rounded-full border border-line object-cover shadow-[0_0_40px_rgba(212,162,76,0.25)] sm:h-28 sm:w-28"
         />
         <h1 className="silver-text mt-6 font-display text-4xl tracking-[0.16em] uppercase sm:text-6xl">
           Saint &amp; Specter
@@ -36,25 +35,33 @@ export function HomePage() {
           <Star className="h-2.5 w-2.5" />
           <span className="rule-gold w-14" />
         </div>
-        <p className="tracked mt-5 text-[0.62rem] text-gold sm:text-[0.72rem]">
+        <p className="tracked mt-5 text-sm text-gold sm:text-base">
           {pillars.join(" · ")}
         </p>
-        <p className="mx-auto mt-6 max-w-2xl font-serif text-lg leading-relaxed text-ivory/80 italic sm:text-xl">
-          Cinematic AI short films from a gothic archive — directed by Michael
-          Stirm II.
+        <p className="mt-6 font-display text-xl tracking-[0.12em] text-gold-bright uppercase sm:text-2xl">
+          Where the sacred meets the strange
+        </p>
+        <p className="mt-3 font-serif text-xl text-ivory italic sm:text-2xl">
+          Mythic Gothic Cinema
+        </p>
+        <p className="mx-auto mt-6 max-w-2xl font-body text-lg leading-relaxed text-ivory sm:text-xl">
+          Beauty is not merely decorative. Darkness is not merely
+          frightening—both are languages through which deeper truths may be
+          expressed. Saint &amp; Specter seeks to awaken the extraordinary
+          within the imagination.
         </p>
         <div className="mt-10 flex flex-wrap items-center justify-center gap-4">
           <Link
             to="/films"
-            className="tracked border border-gold/50 bg-gold/10 px-8 py-4 text-[0.62rem] text-gold-bright transition hover:bg-gold/20"
+            className="tracked border border-line bg-gold/15 px-8 py-4 text-sm text-gold-bright transition hover:bg-gold/25"
           >
             Watch the Films
           </Link>
           <Link
-            to="/portfolio"
-            className="tracked border border-gold/30 px-8 py-4 text-[0.62rem] text-silver transition hover:border-gold hover:text-gold-bright"
+            to="/series"
+            className="tracked border border-line px-8 py-4 text-sm text-silver transition hover:border-gold hover:text-gold-bright"
           >
-            Directing Portfolio
+            Flagship Series
           </Link>
         </div>
       </section>
@@ -63,86 +70,60 @@ export function HomePage() {
 
       <section className="mx-auto max-w-7xl px-6 py-10">
         <header className="text-center">
-          <p className="tracked text-[0.58rem] text-gold/75">Flagship Cinema</p>
-          <h2 className="silver-text mt-4 font-display text-3xl tracking-[0.14em] uppercase sm:text-4xl">
+          <p className="tracked text-sm text-gold">Flagship Cinema</p>
+          <h2 className="silver-text mt-4 font-display text-3xl tracking-[0.12em] uppercase sm:text-4xl">
             The Films
           </h2>
-          <p className="mx-auto mt-5 max-w-2xl font-body text-base leading-relaxed text-muted">
-            Nine flagship shorts lead the catalog — series launches, case files,
-            and standalone tributes. The full cinema holds twenty published works.
+          <p className="mx-auto mt-5 max-w-2xl font-body text-lg leading-relaxed text-muted">
+            Series introductions, case files, and standalone shorts from Saint
+            &amp; Specter. Open the catalog for the full cinema, or enter a
+            flagship series.
           </p>
         </header>
         <div className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-          {flagshipFilms.map((film) => (
+          {homepageFilms.map((film) => (
             <FilmCard key={film.id} film={film} />
           ))}
         </div>
         <div className="mt-12 text-center">
           <Link
             to="/films"
-            className="tracked text-[0.6rem] text-gold transition hover:text-gold-bright"
+            className="tracked text-sm text-gold-bright transition hover:text-gold"
           >
             Enter the Full Catalog →
           </Link>
         </div>
       </section>
 
-      <Divider className="mx-auto max-w-3xl px-6" />
-
-      <section className="relative isolate mt-8 overflow-hidden">
-        <img
-          src={exhibitionBanner.image}
-          alt={exhibitionBanner.title}
-          className="absolute inset-0 -z-20 h-full w-full object-cover opacity-40"
-        />
-        <div className="absolute inset-0 -z-10 bg-obsidian/55" />
-        <div className="mx-auto max-w-3xl px-6 py-24 text-center">
-          <p className="tracked text-[0.58rem] text-gold/80">{exhibitionBanner.eyebrow}</p>
-          <h2 className="silver-text mt-5 font-display text-3xl tracking-[0.12em] uppercase sm:text-5xl">
-            {exhibitionBanner.title}
+      <section className="mx-auto mt-8 grid max-w-6xl gap-px bg-line md:grid-cols-3">
+        <Link to="/series" className="bg-obsidian px-8 py-14 text-center">
+          <p className="tracked text-sm text-gold">Flagship Series</p>
+          <h2 className="mt-5 font-display text-xl tracking-[0.08em] text-ivory uppercase">
+            Serialized Worlds
           </h2>
-          <p className="mt-6 font-serif text-lg text-ivory italic">{exhibitionBanner.subtitle}</p>
-          <p className="mx-auto mt-5 max-w-xl font-body text-sm leading-relaxed text-ivory/70">
-            {exhibitionBanner.quote}
+          <p className="mx-auto mt-5 max-w-sm font-body text-base leading-relaxed text-muted">
+            Field Notes, Codex Draconis, Inferno, and Middle-earth adaptations,
+            each with a direct path into the films.
           </p>
-          <Link
-            to={exhibitionBanner.href}
-            className="tracked mt-10 inline-block border border-gold/45 px-9 py-4 text-[0.6rem] text-gold transition hover:border-gold hover:text-gold-bright"
-          >
-            {exhibitionBanner.cta} →
-          </Link>
-        </div>
-      </section>
-
-      <section className="mx-auto grid max-w-6xl gap-px bg-gold/10 md:grid-cols-3">
+        </Link>
         <Link to="/old-masters-ai" className="bg-obsidian px-8 py-14 text-center">
-          <p className="tracked text-[0.52rem] text-gold/70">Old Masters AI</p>
-          <h2 className="mt-5 font-display text-xl tracking-[0.1em] text-ivory uppercase">
-            Resurrect the Masters
+          <p className="tracked text-sm text-gold">Old Masters AI</p>
+          <h2 className="mt-5 font-display text-xl tracking-[0.08em] text-ivory uppercase">
+            Illustration for Story
           </h2>
-          <p className="mx-auto mt-5 max-w-sm font-body text-sm leading-relaxed text-muted">
-            Choose a Master, describe what you imagine, and receive a custom
-            prompt for the image generator of your choice.
+          <p className="mx-auto mt-5 max-w-sm font-body text-base leading-relaxed text-muted">
+            Choose a Master from the studio’s artistic ancestry, describe what
+            you imagine, and receive a prompt shaped by that visual language.
           </p>
         </Link>
         <Link to="/marginalia" className="bg-obsidian px-8 py-14 text-center">
-          <p className="tracked text-[0.52rem] text-gold/70">Marginalia</p>
-          <h2 className="mt-5 font-display text-xl tracking-[0.1em] text-ivory uppercase">
+          <p className="tracked text-sm text-gold">Marginalia</p>
+          <h2 className="mt-5 font-display text-xl tracking-[0.08em] text-ivory uppercase">
             Notes from the Edge
           </h2>
-          <p className="mx-auto mt-5 max-w-sm font-body text-sm leading-relaxed text-muted">
+          <p className="mx-auto mt-5 max-w-sm font-body text-base leading-relaxed text-muted">
             Essays on imagination, intention, and the image that exists before
             the image.
-          </p>
-        </Link>
-        <Link to="/archive" className="bg-obsidian px-8 py-14 text-center">
-          <p className="tracked text-[0.52rem] text-gold/70">The Archive</p>
-          <h2 className="mt-5 font-display text-xl tracking-[0.1em] text-ivory uppercase">
-            The Librarian Welcomes You
-          </h2>
-          <p className="mx-auto mt-5 max-w-sm font-body text-sm leading-relaxed text-muted">
-            Meet the keeper of the stacks, and hear the welcome that opens the
-            Archive.
           </p>
         </Link>
       </section>

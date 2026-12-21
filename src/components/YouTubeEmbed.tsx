@@ -33,7 +33,7 @@ export function YouTubeEmbed({
     >
       <img src={poster} alt="" className="h-full w-full object-cover" />
       <span className="absolute inset-0 bg-obsidian/35 transition group-hover:bg-obsidian/20" />
-      <span className="tracked absolute inset-x-0 bottom-6 mx-auto w-fit bg-obsidian/80 px-5 py-2.5 text-center text-[0.68rem] text-gold-bright">
+      <span className="tracked absolute inset-x-0 bottom-6 mx-auto w-fit bg-obsidian/80 px-5 py-2.5 text-center text-sm text-gold-bright">
         Play the Welcome
       </span>
     </button>

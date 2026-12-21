@@ -28,6 +28,7 @@ export interface Master {
   name: string;
   lifespan: string;
   title: string;
+  lineage: string;
   keywords: [string, string, string, string];
   /** ~75–125 words on visual language and historical significance. */
   description: string;
@@ -61,6 +62,7 @@ export const masters: Master[] = [
     name: "William Blake",
     lifespan: "1757–1827",
     title: "The Visionary",
+    lineage: "Visionary Spirituality",
     keywords: ["Mystical", "Symbolic", "Luminous", "Biblical"],
     description: "",
     visualLanguage: [],
@@ -88,6 +90,7 @@ export const masters: Master[] = [
     name: "Gustave Doré",
     lifespan: "1832–1883",
     title: "The Engraver of the Sublime",
+    lineage: "Supernatural Grandeur",
     keywords: ["Monumental", "Gothic", "Engraved", "Dramatic"],
     description: "",
     visualLanguage: [],
@@ -115,6 +118,7 @@ export const masters: Master[] = [
     name: "Albrecht Dürer",
     lifespan: "1471–1528",
     title: "The Master Engraver",
+    lineage: "Symbolic Craftsmanship",
     keywords: ["Intricate", "Renaissance", "Apocalyptic", "Precise"],
     description: "",
     visualLanguage: [],
@@ -142,6 +146,7 @@ export const masters: Master[] = [
     name: "Francisco Goya",
     lifespan: "1746–1828",
     title: "The Painter of Nightmares",
+    lineage: "The Psychological Shadow",
     keywords: ["Haunting", "Grotesque", "Psychological", "Macabre"],
     description: "",
     visualLanguage: [],
@@ -169,6 +174,7 @@ export const masters: Master[] = [
     name: "John Martin",
     lifespan: "1789–1854",
     title: "The Painter of Apocalypse",
+    lineage: "The Monumental Sublime",
     keywords: ["Cataclysmic", "Monumental", "Biblical", "Spectacular"],
     description: "",
     visualLanguage: [],
@@ -196,6 +202,7 @@ export const masters: Master[] = [
     name: "Arthur Rackham",
     lifespan: "1867–1939",
     title: "The Illustrator of Enchantment",
+    lineage: "Folkloric Imagination",
     keywords: ["Folkloric", "Whimsical", "Gnarled", "Otherworldly"],
     description: "",
     visualLanguage: [],
@@ -223,6 +230,7 @@ export const masters: Master[] = [
     name: "Eduard Charlemont",
     lifespan: "1848–1906",
     title: "The Painter of Splendor",
+    lineage: "Regal Elegance",
     keywords: ["Ornate", "Realistic", "Textural", "Regal"],
     description: "",
     visualLanguage: [],
@@ -250,6 +258,7 @@ export const masters: Master[] = [
     name: "Franz von Stuck",
     lifespan: "1863–1928",
     title: "The Dark Symbolist",
+    lineage: "Psychological Symbolism",
     keywords: ["Mythic", "Symbolic", "Ominous", "Sensual"],
     description: "",
     visualLanguage: [],
@@ -273,33 +282,53 @@ export const masters: Master[] = [
     },
   },
   {
-    id: "cole",
-    name: "Thomas Cole",
-    lifespan: "1801–1848",
-    title: "The Painter of Wilderness and Empire",
-    keywords: ["Romantic", "Sublime", "Allegorical", "Panoramic"],
+    id: "friedrich",
+    name: "Caspar David Friedrich",
+    lifespan: "1774–1840",
+    title: "The Painter of Contemplative Distance",
+    lineage: "Contemplative Romanticism",
+    keywords: ["Romantic", "Contemplative", "Sublime", "Solitary"],
     description: "",
     visualLanguage: [],
     representativeWorks: [],
-    historicalMovement: "American Romanticism",
+    historicalMovement: "German Romanticism",
     ...emptyArtwork,
-    representativeArtwork: "/media/old-masters/thomas-cole.jpg",
-    artworkTitle: "The Painter of Wilderness and Empire — Thomas Cole",
-    publicDomainStatus: "Saint & Specter Original",
+    representativeArtwork: "/media/old-masters/caspar-david-friedrich.jpg",
+    artworkTitle: "Wanderer above the Sea of Fog — Caspar David Friedrich",
+    artworkSource: "Wikimedia Commons",
+    artworkSourceURL:
+      "https://commons.wikimedia.org/wiki/File:Caspar_David_Friedrich_-_Wanderer_above_the_sea_of_fog.jpg",
+    publicDomainStatus: "Public Domain",
     styleProfile: {
-      medium: "Romantic American landscape oil painting",
-      composition: "panoramic allegorical landscape with a blasted foreground tree and vast prospect beyond",
-      lighting: "dramatic breaking light through storm cloud, golden sunset or lurid tempest glare",
-      lineworkOrBrushwork: "detailed, crisply drawn foliage over smoothly graded skies",
-      palette: "verdant greens, warm russet, cloud silver and radiant gold",
-      figureTreatment: "diminutive human figures and settlements that measure the immensity of nature",
-      atmosphere: "sublime wilderness and the moral drama of empire",
-      perspective: "deep aerial perspective with receding mountain ranges and luminous distance",
-      detailLevel: "botanically detailed foreground yielding to soft atmospheric distance",
-      recurringCharacteristics: "classical ruins and temples, storm-torn skies, wild rivers and gorges, allegorical cycles of rise and decline",
+      medium: "early-nineteenth-century German Romantic oil landscape",
+      composition: "a solitary figure seen from behind, looking out over fog, ruin, forest, or sea",
+      lighting: "cool dawn, dusk, or moonlit atmosphere with a pale horizon beyond weather",
+      lineworkOrBrushwork: "precise, quiet paint with crisp distant detail dissolving into mist",
+      palette: "slate blue, fog grey, pine green, earth brown, and a thin gold or rose horizon",
+      figureTreatment: "a small contemplative figure used as a measure of spiritual scale",
+      atmosphere: "hushed, reverent, and inwardly sublime",
+      perspective: "deep recession from a rocky foreground into veiled distance",
+      detailLevel: "clear foreground incident yielding to atmospheric, nearly abstract distance",
+      recurringCharacteristics: "wanderers, ruins, fir forests, crosses, moons, and seas of fog",
     },
   },
 ];
+
+export const masterDisplayOrder = [
+  "blake",
+  "dore",
+  "stuck",
+  "martin",
+  "friedrich",
+  "rackham",
+  "durer",
+  "goya",
+  "charlemont",
+] as const;
+
+export const mastersInLineageOrder = masterDisplayOrder
+  .map((id) => masters.find((master) => master.id === id))
+  .filter((master): master is Master => Boolean(master));
 
 export type AspectRatioId = "portrait" | "square" | "landscape";
 

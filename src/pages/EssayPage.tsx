@@ -35,7 +35,7 @@ function EssayBody({ essay }: { essay: Essay }) {
           return (
             <h2
               key={index}
-              className="tracked pt-8 font-display text-base text-gold/80 uppercase"
+              className="tracked pt-8 font-display text-base text-gold uppercase"
             >
               {block.text}
             </h2>
@@ -45,11 +45,11 @@ function EssayBody({ essay }: { essay: Essay }) {
           return (
             <blockquote
               key={index}
-              className="my-4 border-l border-gold/40 py-2 pl-6 font-display text-xl leading-relaxed text-ivory italic sm:text-2xl"
+              className="my-4 border-l border-line py-2 pl-6 font-display text-xl leading-relaxed text-ivory italic sm:text-2xl"
             >
               {renderInline(block.text)}
               {block.attribution && (
-                <footer className="tracked mt-4 text-[0.5rem] text-gold/70 not-italic">
+                <footer className="tracked mt-4 text-xs text-gold not-italic">
                   {block.attribution}
                 </footer>
               )}
@@ -67,10 +67,10 @@ function EssayBody({ essay }: { essay: Essay }) {
           );
         }
         return (
-          <p
-            key={index}
-            className="font-body text-[1.05rem] leading-[1.95] text-ivory/85"
-          >
+            <p
+              key={index}
+              className="font-body text-[1.05rem] leading-[1.95] text-ivory"
+            >
             {renderInline(block.text)}
           </p>
         );
@@ -88,7 +88,7 @@ export function EssayPage() {
       <main className="px-6 py-24 text-center">
         <DocumentTitle title="Leaf Not Found — Marginalia | Saint & Specter" />
         <p className="font-display text-2xl text-ivory">This leaf is unwritten.</p>
-        <Link to="/marginalia" className="tracked mt-8 inline-block text-[0.6rem] text-gold">
+        <Link to="/marginalia" className="tracked mt-8 inline-block text-sm text-gold-bright">
           Return to Marginalia →
         </Link>
       </main>
@@ -101,8 +101,8 @@ export function EssayPage() {
     <main>
       <DocumentTitle title={`${essay.title} | Marginalia — Saint & Specter`} />
       <header className="mx-auto max-w-2xl px-6 pt-16 text-center sm:pt-20">
-        <p className="tracked text-[0.55rem] text-gold/70">Marginalia</p>
-        <p className="tracked mt-4 text-[0.5rem] text-muted">
+        <p className="tracked text-sm text-gold">Marginalia</p>
+        <p className="tracked mt-4 text-xs text-muted">
           Leaf {romanNumeral(essay.essayNumber)}
           {essay.category ? ` · ${essay.category}` : ""}
         </p>
@@ -113,12 +113,12 @@ export function EssayPage() {
           {essay.subtitle}
         </p>
         {essay.author && (
-          <p className="tracked mt-6 text-[0.55rem] text-ivory">{essay.author}</p>
+          <p className="tracked mt-6 text-sm text-ivory">{essay.author}</p>
         )}
-        <div className="mt-4 flex items-center justify-center gap-3 text-gold/70">
-          <span className="tracked text-[0.5rem]">{formatEssayDate(essay.publicationDate)}</span>
+        <div className="mt-4 flex items-center justify-center gap-3 text-gold">
+          <span className="tracked text-xs">{formatEssayDate(essay.publicationDate)}</span>
           <Star className="h-1.5 w-1.5" />
-          <span className="tracked text-[0.5rem]">{essay.readingTime} MIN READ</span>
+          <span className="tracked text-xs">{essay.readingTime} MIN READ</span>
         </div>
       </header>
 
@@ -137,18 +137,18 @@ export function EssayPage() {
       <article className="mx-auto max-w-[38rem] px-6 py-16">
         <EssayBody essay={essay} />
         {essay.closingThought && (
-          <p className="mt-14 border-t border-gold/15 pt-10 text-center font-display text-lg text-gold/85 italic">
+          <p className="mt-14 border-t border-line pt-10 text-center font-display text-lg text-gold italic">
             {essay.closingThought}
           </p>
         )}
       </article>
 
-      <nav className="mx-auto max-w-3xl border-t border-gold/15 px-6 py-14">
+      <nav className="mx-auto max-w-3xl border-t border-line px-6 py-14">
         <div className="grid gap-10 sm:grid-cols-2">
           <div className="text-center sm:text-left">
             {previous && (
               <Link to={`/marginalia/${previous.slug}`} className="group block">
-                <p className="tracked text-[0.5rem] text-gold/70">Previous Leaf</p>
+                <p className="tracked text-xs text-gold">Previous Leaf</p>
                 <p className="mt-3 font-display text-sm tracking-[0.1em] text-ivory uppercase group-hover:text-gold-bright">
                   {previous.title}
                 </p>
@@ -158,7 +158,7 @@ export function EssayPage() {
           <div className="text-center sm:text-right">
             {next && (
               <Link to={`/marginalia/${next.slug}`} className="group block">
-                <p className="tracked text-[0.5rem] text-gold/70">Next Leaf</p>
+                <p className="tracked text-xs text-gold">Next Leaf</p>
                 <p className="mt-3 font-display text-sm tracking-[0.1em] text-ivory uppercase group-hover:text-gold-bright">
                   {next.title}
                 </p>
@@ -167,10 +167,10 @@ export function EssayPage() {
           </div>
         </div>
         <div className="mt-14 text-center">
-          <Star className="mx-auto h-2 w-2 text-gold/70" />
+          <Star className="mx-auto h-2 w-2 text-gold" />
           <Link
             to="/marginalia"
-            className="tracked mt-5 inline-block text-[0.55rem] text-gold hover:text-gold-bright"
+            className="tracked mt-5 inline-block text-sm text-gold-bright hover:text-gold"
           >
             Return to Marginalia →
           </Link>

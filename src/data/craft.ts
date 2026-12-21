@@ -1,148 +1,270 @@
 export interface CraftNote {
   filmId: string;
+  identification: string;
   logline: string;
+  directorNote: string;
   visualDirection: string;
   cinematography: string;
   sound: string;
   editing: string;
-  directorNote: string;
 }
 
 export const craftNotes: CraftNote[] = [
   {
-    filmId: "2126543295140503657",
+    filmId: "2102829713978786025",
+    identification: "Fan-made Weird West AI short tribute",
     logline:
-      "A 1928 scholar begins a record of encounters beyond human understanding.",
-    visualDirection:
-      "The launch trailer establishes Field Notes as recovered cinema: aged paper, solitary rooms, and a world that feels documented rather than invented. The frame stays close to the scholar’s point of view so the unknown arrives as evidence.",
-    cinematography:
-      "AI-assisted shots are directed toward period texture, low practical light, and a restrained camera that behaves like a witness. Scale is withheld until the last beats, when the veil itself becomes the subject.",
-    sound:
-      "The cut is built for sound-on viewing. Room tone, paper, and distant pressure sit under the narration so the trailer feels like a found recording.",
-    editing:
-      "Short, accumulating images lead from the scholar’s desk to the first breach. The series title lands only after the premise is already in motion.",
+      "An emerald gunslinger rides a frontier where six-shooters, strange lights, and a greater power collide.",
     directorNote:
-      "I wanted the audience to feel they had opened a private archive, not a trailer reel. The horror is in the record-keeping.",
+      "This fan-made Weird West tribute was built from nine cowboy Green Lantern clips into a narrated micro-Western rather than a powers montage. It opens on parched earth being healed and ends on a rider facing a distant city. A story continuity error appeared when the ring was already active in an earlier shot; the narration was revised to “Power like this don’t come free.” Music and speech were kept out of the Kling shot briefs so first-person narration and a Western score could set the edit’s pace.",
+    visualDirection:
+      "The film is staged as a Western first: dust, healing ground, a rider, and a far city. Power is treated as consequence, not spectacle.",
+    cinematography:
+      "Nine generated clips were directed toward landscape, repair, and a final facing-out composition rather than a catalog of abilities.",
+    sound:
+      "ElevenLabs first-person narration and a Western score carry the cut. Shot briefs excluded music and speech so picture and sound could be timed independently.",
+    editing:
+      "The assembly follows a micro-Western arc: wounded land, rising power, and a rider looking toward the next horizon.",
   },
   {
-    filmId: "2128297704686281001",
+    filmId: "2115119699000205763",
+    identification: "Tolkien literary adaptation",
     logline:
-      "Before the first empires, humanity dreamed of dragons — worshipped, feared, and remembered.",
-    visualDirection:
-      "Codex Draconis treats the dragon as a sacred image. Fire, scale, and a human silhouette are composed like an illuminated plate that has learned to move.",
-    cinematography:
-      "The camera favors monumental close-ups and reflected worlds — an eye, a ridge, a figure small against heat. AI generation is guided toward engraved density rather than glossy fantasy.",
-    sound:
-      "Low brass-like weight and fire texture carry the launch. The mix is ceremonial: the chronicle begins before the creature fully appears.",
-    editing:
-      "The film moves from mythic statement to image, then to title. Each shot is allowed to hold so the series can feel like a book opening.",
+      "A dragon’s gaze, a black sword, and a victory that arrives too late to save anyone.",
     directorNote:
-      "Dragons reveal as much about us as about the creatures. The launch had to feel like a chronicle, not a creature feature.",
+      "This Tolkien adaptation uses a three-clip living-image structure. Graduated movement lets the opening carry pressure, the second shot release it — revised to a quieter pass after the initial middle clip felt too dramatic — and the final shot linger on the aftermath with minimal atmospheric motion.",
+    visualDirection:
+      "The tragedy is held in faces, steel, and the dragon’s gaze. Movement increases only as far as the emotion requires.",
+    cinematography:
+      "Each still is brought to life with restrained motion so the illustrations remain the performance.",
+    sound:
+      "The score and atmosphere support the tragic arc without overtaking the images.",
+    editing:
+      "Pressure, release, aftermath. The middle clip was recut quieter so the ending could linger.",
+  },
+  {
+    filmId: "2117715182382444720",
+    identification: "Tolkien literary adaptation",
+    logline:
+      "Three beats of wonder beneath the stars at Cuiviénen, then an ominous shadow.",
+    directorNote:
+      "This Tolkien adaptation is a four-image widescreen sequence. A square second image was expanded without losing figures or ornament, putting three beats of wonder beneath the stars at Cuiviénen before the ominous shadow. The fourth shot was refined to preserve the distant rider’s scale, rejecting an invented rider and an unrequested foreground gesture so the motion feels alive without relocating the threat.",
+    visualDirection:
+      "Wonder comes first: stars, water, and awakening. The threat stays distant and correctly scaled.",
+    cinematography:
+      "The square plate was widened to widescreen while keeping the original figures and ornament intact.",
+    sound:
+      "Music carries the awakening, then yields as the shadow enters.",
+    editing:
+      "Three beats of wonder, then the turn. The last shot keeps the rider small and far.",
+  },
+  {
+    filmId: "2115451142628941946",
+    identification: "Tolkien literary adaptation",
+    logline:
+      "A figure watches the sky darken, and a pullback reveals the dragon blotting out the sun.",
+    directorNote:
+      "This Tolkien adaptation is a three-shot scale reveal that reuses the Túrin living-image workflow. A figure watches the sky darken, the camera follows their gaze into apparent black sky, and a pullback reveals the dragon blotting out the sun. An early middle clip was rejected because the dragon felt too close overhead; vast distance was restored through layered clouds, haze, and human, city, and mountain scale.",
+    visualDirection:
+      "Scale is the subject. The dragon must feel immense because the world around it remains measurable.",
+    cinematography:
+      "The camera follows a human gaze, then pulls back so clouds, haze, city, and mountain restore distance.",
+    sound:
+      "Music and storm atmosphere support the reveal without crowding the silence before it.",
+    editing:
+      "Watch, look up, reveal. The middle shot was rebuilt so the dragon arrived as a horizon, not a close threat.",
+  },
+  {
+    filmId: "2105129417185845430",
+    identification: "Tolkien literary adaptation in Gustave Doré engraving language",
+    logline:
+      "A lone wizard advances across the bridge as darkness and fire gather ahead.",
+    directorNote:
+      "This is a Tolkien adaptation in Doré engraving language: a newly composed Tolkien engraving brought to life rather than an archival Doré plate. Motion was directed around Gandalf advancing alone with his cloak billowing, putting the emotional center on the lone wizard’s resolve rather than generic smoke and fire.",
+    visualDirection:
+      "Engraved line, plunging depth, and a small figure against overwhelming dark. The cloak and stride carry the scene.",
+    cinematography:
+      "The newly composed engraving is animated so the print stays readable while Gandalf’s advance becomes the action.",
+    sound:
+      "The short is built for the confrontation’s hush and the weight of “You cannot pass.”",
+    editing:
+      "One approach, one stand. The cut stays with the wizard rather than cutting away to fire.",
+  },
+  {
+    filmId: "2128590294073667894",
+    identification: "Tolkien literary adaptation",
+    logline:
+      "Even in the darkest reaches of Mirkwood, one Woodman refused to yield.",
+    directorNote:
+      "This Tolkien adaptation is a five-illustration arc from foreboding to danger, revelation, despair, and defiance, anchored on a vulnerable human perspective toward distant Dol Guldur. An unwanted 5:4 crop was caught and the keyframes were expanded to widescreen before animating. Narrators were auditioned, and Severin’s restrained delivery was chosen over a saga-like read.",
+    visualDirection:
+      "The forest is seen from a human scale. Dol Guldur remains distant, which is what makes the Shadow feel large.",
+    cinematography:
+      "Keyframes were restored to widescreen before animation so the forest and the distant fortress kept their intended breadth.",
+    sound:
+      "Severin’s restrained narration was chosen so the tale stayed intimate rather than declamatory.",
+    editing:
+      "Five illustrations, five turns of feeling: foreboding, danger, revelation, despair, defiance.",
+  },
+  {
+    filmId: "2126543295140503657",
+    identification: "Original series introduction",
+    logline:
+      "In 1928, a solitary scholar began documenting encounters beyond human understanding.",
+    directorNote:
+      "A found-artifact 1928 journal teaser was chosen over a protagonist-led opening, while investigator Elias Wakeley remains the connecting thread. The page turn had to reveal the original Cthulhu artwork cleanly. A rotating concentric-ring celestial climax was earned by keeping the earlier shots quiet. Narrators were auditioned, and Edward was selected for the 27.6-second cut.",
+    visualDirection:
+      "Aged paper, a turning page, and recovered images. The series begins as a document, not a hero shot.",
+    cinematography:
+      "Early shots stay quiet so the later celestial rings can arrive as a true climax.",
+    sound:
+      "Edward’s narration and a restrained bed of sound make the introduction feel like a found recording.",
+    editing:
+      "The 27.6-second assembly moves from journal to revelation, with the page turn timed to uncover the Cthulhu artwork cleanly.",
+  },
+  {
+    filmId: "2127792703970680858",
+    identification: "H. P. Lovecraft literary adaptation",
+    logline:
+      "On May 14, 1928, a solitary scholar witnessed a forbidden ritual at the Whateley Farm.",
+    directorNote:
+      "This Lovecraft adaptation is set at Whateley Farm in 1928 with first-person narration. Geographic continuity on the third shot was fixed so viewers return to the same ritual site. Overly relaxing music was rejected, and a revised climax was timed to land precisely on “existence itself” and the score’s peak before returning to the journal.",
+    visualDirection:
+      "The farm, the ritual ground, and the breach are treated as one continuous place.",
+    cinematography:
+      "The third shot was corrected so the camera returns to the same ritual site rather than drifting to a new location.",
+    sound:
+      "The score was chosen for pressure rather than calm, with the climax landing on the spoken phrase and the musical peak together.",
+    editing:
+      "The film returns to the journal after the climax, closing the account as a record.",
   },
   {
     filmId: "2129355556972298546",
+    identification: "Robert W. Chambers literary adaptation",
     logline:
-      "A forbidden play opens a door that no key could unlock.",
-    visualDirection:
-      "Entry II is literary horror. Pages, yellowed light, and a shoreline that should not exist are staged as a reading that becomes a place.",
-    cinematography:
-      "The visual language stays intimate until Lake Hali. Then the frame widens and the scholar becomes a small figure inside a painted nightmare.",
-    sound:
-      "Whisper, page-turn, and a thin musical line carry the sense that words themselves are the threat.",
-    editing:
-      "The cut follows the act of reading: turn, pause, recognition, aftermath. The title card arrives as a case note.",
+      "Some doors are opened not by keys, but by words.",
     directorNote:
-      "The King in Yellow is dangerous because it is a text. I directed the film as a reading that cannot be closed.",
-  },
-  {
-    filmId: "2130379458498502881",
-    logline:
-      "Under moonlight, the Doors of Durin reveal the lost kingdom beyond.",
+      "This Chambers adaptation makes the forbidden book a tangible in-world object featuring “Cassilda’s Song,” with modern citation text stripped from the frame. Wakeley’s hand was directed to tremble visibly in candlelight upon returning to the study, leaving the boundary between dream and reality hauntingly open.",
     visualDirection:
-      "A vertical tribute to Tolkien’s threshold. Moon-silver stone, inscription, and the promise of a hall beyond the gate.",
+      "The play is a physical book, candlelit and readable, not a graphic overlay of modern quotation.",
     cinematography:
-      "The portrait frame is used as architecture. The camera approaches the doors as a pilgrim would, then lets the inscription do the work.",
+      "The trembling hand in candlelight is the human evidence that the reading has not ended.",
     sound:
-      "A familiar musical memory sits under the image — recognition is part of the tribute.",
+      "Page, whisper, and a thin musical line keep the danger in the text itself.",
     editing:
-      "The short is built as a single approach: night, door, invitation. Eleven seconds, one gesture.",
-    directorNote:
-      "Speak, friend, and enter. The film is a threshold, and the cut refuses to rush the welcome.",
-  },
-  {
-    filmId: "2130759182970470462",
-    logline:
-      "In ancient Persia, darkness took the form of a dragon that even chains could not end.",
-    visualDirection:
-      "Aži Dahāka is staged as tyranny made flesh: serpent crown, mountain prison, and a darkness that survives defeat.",
-    cinematography:
-      "AI-assisted frames are pushed toward mythic portraiture and volcanic landscape. The dragon is never merely a monster; it is a political weather.",
-    sound:
-      "The mix favors weight and aftermath — chains, wind, and a low ceremonial pulse.",
-    editing:
-      "Legend, embodiment, imprisonment, and the warning that darkness does not die. Four movements, one chronicle.",
-    directorNote:
-      "This entry had to feel older than cinema. The dragon is a memory of ruin, not a spectacle for its own sake.",
+      "The cut follows the act of reading, then returns to the study without resolving what was real.",
   },
   {
     filmId: "2131456325938827716",
+    identification: "H. P. Lovecraft literary adaptation",
     logline:
       "An expedition reaches R’lyeh, and a scholar’s understanding of humanity collapses.",
-    visualDirection:
-      "Entry III is maritime cosmic horror: wet stone, impossible geometry, and a presence too large for the frame.",
-    cinematography:
-      "The camera stays human-scaled until the city appears. Then architecture itself becomes the antagonist.",
-    sound:
-      "Water, hull, and a submerged pressure tone carry the sense of something dreaming beneath.",
-    editing:
-      "Approach, arrival, encounter, account. The film is cut as a field report that fails to remain rational.",
     directorNote:
-      "Cthulhu is most frightening when the scholar still tries to write it down.",
-  },
-  {
-    filmId: "2131964140017135807",
-    logline:
-      "Gotham’s night belongs to its most dangerous icons.",
+      "This Lovecraft adaptation is a seven-scene 1928 Pacific expedition that builds dread through distance, drowned impossible geometry, and a staged awakening before returning to the journal. The entry also established a portable series production framework for visual and narrative continuity.",
     visualDirection:
-      "A portrait-format night piece: rain, neon-adjacent gold, and comic-book glamour treated as cinema rather than cosplay.",
+      "Wet stone, impossible angles, and a presence too large for the frame. Distance does the first work of dread.",
     cinematography:
-      "Close faces, wet surfaces, and a city that never fully lights. The AI frames are directed toward fashion, menace, and stillness.",
+      "The camera stays human-scaled until the city appears; then architecture itself becomes the antagonist.",
     sound:
-      "The short rides a nocturnal pulse. Music and atmosphere do the narrative work the caption leaves unsaid.",
+      "Water, hull, and submerged pressure carry the sense of something dreaming beneath.",
     editing:
-      "A montage of presence. Each figure is given a beat, then the night closes.",
-    directorNote:
-      "I wanted the villains to feel composed, not cartooned — icons walking through weather.",
-  },
-  {
-    filmId: "2133591086480183674",
-    logline:
-      "One more hunt: the Daywalker faces not another vampire, but the Devil himself.",
-    visualDirection:
-      "The Black Sun is fan cinema with cathedral stakes. Rain, leather, stained glass, and a hunter who has already outlived the night.",
-    cinematography:
-      "Portrait close-ups and gothic interiors. The AI work is directed toward wet texture, hard rim light, and a red window that functions as a moral weather system.",
-    sound:
-      "Dialogue is spare and mythic. Rain and a low score hold the confrontation.",
-    editing:
-      "The film is cut as a last stand: arrival, recognition, challenge, refusal. Forty-seven seconds, one hunt.",
-    directorNote:
-      "This is a tribute made with admiration. The Devil is late; the hunter is not.",
+      "Seven scenes: approach, drowned geometry, staged awakening, and a return to the journal.",
   },
   {
     filmId: "2134718061714522405",
+    identification: "H. P. Lovecraft literary adaptation",
     logline:
       "Forty-six years after the fall, something beneath the well is still feeding.",
-    visualDirection:
-      "Entry No. 004 returns Field Notes to rural cosmic horror: blighted soil, a well, and a colour that should not exist in nature.",
-    cinematography:
-      "Landscape first, then contamination. The camera treats the farm as a crime scene whose evidence is light itself.",
-    sound:
-      "Wind, insects that should be gone, and a thin unnatural tone under the narration.",
-    editing:
-      "The cut withholds the colour, then lets it stain the frame. The case number closes the account.",
     directorNote:
-      "Lovecraft’s colour is a contamination of perception. The film had to make the land look wrong before anything rose from the well.",
+      "This Lovecraft adaptation chose an intimate aftermath over another spectacular eruption from the well. The Colour follows Wakeley home inside his own body. The opening was reworked for stronger violet atmosphere, and the closing shot was directed so the violet trace emerges organically beneath the skin rather than flashing like electricity — trading spectacle for lasting emotional consequence.",
+    visualDirection:
+      "Blighted soil, a well, and a colour that should not exist. The horror finishes in the body, not in a blast.",
+    cinematography:
+      "The opening was rebuilt around violet atmosphere. The last shot lets the trace rise under the skin rather than strobe.",
+    sound:
+      "Wind and a thin unnatural tone sit under the account of a land that should be dead.",
+    editing:
+      "The cut withholds eruption and ends on consequence: the investigator carries the Colour home.",
+  },
+  {
+    filmId: "2128297704686281001",
+    identification: "Original series launch",
+    logline:
+      "Before the first empires, humanity dreamed of dragons — worshipped, feared, and remembered.",
+    directorNote:
+      "The series launch is a twelve-board cinematic widescreen piece marrying monumental Romantic landscapes with a painterly bestiary. The film is bookended by an eye emerging from darkness and a human reflected inside it, and the closing title was directed onto the physical book cover to honor the discovered-artifact ethos. Bjorn’s dramatic narration register was selected.",
+    visualDirection:
+      "Monumental landscape and painterly creature plates, framed as a chronicle opening rather than a creature feature.",
+    cinematography:
+      "Twelve widescreen boards move from darkness and an eye to reflected humanity and the physical book.",
+    sound:
+      "Bjorn’s dramatic narration gives the launch a ceremonial register.",
+    editing:
+      "The piece is bookended: eye from darkness, human in the reflection, title on the cover.",
+  },
+  {
+    filmId: "2130759182970470462",
+    identification: "Persian mythology adaptation",
+    logline:
+      "In ancient Persia, darkness took the form of a dragon that even chains could not end.",
+    directorNote:
+      "This Persian mythology adaptation is a roughly thirty-second episode moving from storm dragon to serpent king to confinement beneath Mount Damavand, closing on an unsettling provisional prophecy. Unnatural synchronized tongue motion was corrected, and a seven-second opening shot was generated natively rather than stretched in the edit.",
+    visualDirection:
+      "Storm, crown, mountain prison. The dragon is tyranny made visible, then chained without being ended.",
+    cinematography:
+      "The opening seven seconds were generated at native duration so the first image did not have to be stretched.",
+    sound:
+      "Weight, wind, and a low ceremonial pulse carry legend into imprisonment.",
+    editing:
+      "Storm dragon, serpent king, confinement, prophecy. Creature motion was corrected before the cut was locked.",
+  },
+  {
+    filmId: "2132208164053434413",
+    identification: "Christian and Norwegian folklore juxtaposition",
+    logline:
+      "Lussi rides the winter sky; then a maiden crowned with candles walks into the dark.",
+    directorNote:
+      "This juxtaposition of Christian and Norwegian folklore combines five contrasting visual styles — candlelit icon-like Saint Lucia, black-and-gold Symbolist Lussi, engraved sky hunt, and storybook stable — unified by Edward’s narration and a cohesive score.",
+    visualDirection:
+      "Five looks, one night: icon, Symbolist gold, engraving, and storybook, held together by light against winter dark.",
+    cinematography:
+      "Each style is allowed its own surface, while costume, candle, and winter weather keep the piece continuous.",
+    sound:
+      "Edward’s narration and one score bind the contrasting images into a single rite.",
+    editing:
+      "Dark procession, then the arrival of light. The styles change; the night does not.",
+  },
+  {
+    filmId: "2133591086480183674",
+    identification: "Fan-made tribute to Wesley Snipes's Blade",
+    logline:
+      "One more hunt: the Daywalker faces not another vampire, but the Devil himself.",
+    directorNote:
+      "This fan-made tribute to Wesley Snipes’s Blade — the hunter named Malachi in production — is a comic-to-live-action translation. Character likeness, sunglasses continuity, and decisive physical action were prioritized. The antagonist was directed to coalesce out of darkness rather than generic smoke, and the final visual effect was timed mid-motion.",
+    visualDirection:
+      "Likeness, sunglasses, leather, and a gothic night. The Devil arrives as a gathering of darkness, not a stock smoke burst.",
+    cinematography:
+      "Action is staged as physical confrontation. The last effect is timed inside the motion rather than after it.",
+    sound:
+      "Spare mythic dialogue, rain, and a low score hold the last hunt.",
+    editing:
+      "Arrival, recognition, challenge, refusal. The tribute stays with the hunter’s decisiveness.",
+  },
+  {
+    filmId: "2131133743381516782",
+    identification: "Dante literary adaptation of an archival Gustave Doré engraving",
+    logline:
+      "Midway upon the journey of life, the straightforward pathway had been lost.",
+    directorNote:
+      "Canto I: The Dark Wood of Error is a ten-second living engraving that animates an archival reproduction of Doré’s Dante Lost in the Dark Wood under a strict formal constraint: keep the print recognizable and let it barely move. Voice auditions were handled with the same care. The Dark Wood of Error is the subtitle of Canto I, not a separate film.",
+    visualDirection:
+      "The archival engraving remains itself. Motion is a breath inside the print, not a reinvention of it.",
+    cinematography:
+      "The plate is preserved: line, forest, and lost path stay readable while the image barely stirs.",
+    sound:
+      "Voice was auditioned so the opening tercet could sit on the engraving without overwhelming it.",
+    editing:
+      "Ten seconds, one constraint: the print stays recognizable, and the descent has begun.",
   },
 ];
 
@@ -153,22 +275,73 @@ export function getCraftNote(filmId: string): CraftNote | undefined {
 export const howItsMade = [
   {
     step: "I",
-    title: "Visual Direction",
-    body: "Every film begins as a written image: a myth, a page, a threshold, a weather. Composition, period, and what must remain unseen are decided before a generator is asked for a frame. The work is directed toward engraving, oil, and cinema — Doré’s scale, Blake’s radiance, the hush of a gothic interior — rather than toward a generic AI look.",
+    title: "Concept",
+    body: "Every film begins as a written image: a myth, a page, a threshold, a weather. Composition, period, and what must remain unseen are decided before a generator is asked for a frame.",
   },
   {
     step: "II",
-    title: "AI-Assisted Cinematography",
-    body: "Generative tools function as a camera department. Shots are prompted, rejected, and regenerated until light, lensing, and figure placement serve the scene. Continuity of costume, architecture, and atmosphere is treated as a directing problem. The model proposes; the director selects.",
+    title: "Storyboard",
+    body: "The short is boarded as a sequence of stills. Each board has a job in the five-part architecture: invitation, disturbance, discovery, confrontation, aftermath.",
   },
   {
     step: "III",
-    title: "Sound Design",
-    body: "The films are made to be heard. Room tone, weather, paper, fire, and score are used to give generated images a body. Captions ask for sound on because the soundtrack is part of the storytelling, not an afterthought.",
+    title: "Approved Stills",
+    body: "Stills are generated, rejected, and regenerated until light, figure placement, and continuity serve the scene. The model proposes; the director selects.",
   },
   {
     step: "IV",
-    title: "Editing",
-    body: "Assembly is where the film becomes a film. Shots are cut for rhythm, withheld information, and the moment a title should arrive. Series work — Field Notes, Codex Draconis — is edited as chapters: launch, entry, case number, aftermath.",
+    title: "Living-Image Animation",
+    body: "Approved stills are animated with strict visual preservation in Runway, Kling, or Google Veo. Motion is asked to serve the picture, not replace it.",
   },
+  {
+    step: "V",
+    title: "Editorial & Sound Design",
+    body: "Assembly in CapCut is where the film becomes a film: rhythm, withheld information, narration, score, and strategic silence.",
+  },
+];
+
+export const craftPillars = [
+  {
+    title: "Visual Language",
+    body: "Photorealism for place; illustration for story. Camera language stays restrained. Shadows grade cool and neutral. Human figures are kept small against monumental presences so scale itself can carry dread and wonder.",
+  },
+  {
+    title: "Narrative & Sound",
+    body: "Short films follow a five-part architecture: Invitation, Disturbance, Discovery, Confrontation, Aftermath or Revelation. Sound and strategic silence are treated as structure, not decoration.",
+  },
+  {
+    title: "How It’s Made",
+    body: "Concept, storyboard, approved stills, living-image animation with strict visual preservation, then editorial and sound design. Generative tools function as a camera department under directorial judgment.",
+  },
+];
+
+export const directingShortlist = [
+  {
+    filmId: "2134718061714522405",
+    reason: "Lead piece. Intimate aftermath, violet atmosphere, and horror that follows the investigator home.",
+  },
+  {
+    filmId: "2131133743381516782",
+    reason: "Restraint and archival preservation: a Doré print kept recognizable and barely set in motion.",
+  },
+  {
+    filmId: "2130759182970470462",
+    reason: "Creature performance and native timing, including a seven-second opening generated at full duration.",
+  },
+  {
+    filmId: "2128297704686281001",
+    reason: "Series launch as discovered artifact: monumental landscape, painterly bestiary, title on the book.",
+  },
+  {
+    filmId: "2115451142628941946",
+    reason: "Directing scale with a camera move: a gaze into black sky, then a pullback that restores vast distance.",
+  },
+];
+
+export const readingList = [
+  { title: "The Lord of the Rings", author: "J.R.R. Tolkien" },
+  { title: "Divine Comedy", author: "Dante Alighieri, illustrated by Gustave Doré" },
+  { title: "Frankenstein (1818 Text)", author: "Mary Shelley" },
+  { title: "The Complete Works of William Blake", author: "William Blake" },
+  { title: "Fairy Tales", author: "Hans Christian Andersen" },
 ];

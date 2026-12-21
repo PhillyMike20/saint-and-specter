@@ -8,7 +8,7 @@ export function Star({ className = "" }: { className?: string }) {
 
 export function Divider({ className = "" }: { className?: string }) {
   return (
-    <div className={`flex items-center justify-center gap-4 text-gold/70 ${className}`}>
+    <div className={`flex items-center justify-center gap-4 text-gold ${className}`}>
       <span className="rule-gold w-full max-w-40 flex-1" />
       <Star className="h-3 w-3 shrink-0" />
       <span className="rule-gold w-full max-w-40 flex-1" />

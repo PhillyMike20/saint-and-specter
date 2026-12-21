@@ -5,7 +5,7 @@ import { PageHeader } from "../components/PageHeader";
 import {
   aspectRatios,
   inspirationPrompts,
-  masters,
+  mastersInLineageOrder,
   moods,
   type AspectRatioId,
   type Master,
@@ -23,11 +23,11 @@ function StepHeader({
 }) {
   return (
     <header className="text-center">
-      <p className="tracked text-[0.55rem] text-gold/70">{step}</p>
-      <h2 className="silver-text mt-4 font-display text-3xl tracking-[0.14em] uppercase sm:text-4xl">
+      <p className="tracked text-sm text-gold">{step}</p>
+      <h2 className="silver-text mt-4 font-display text-3xl tracking-[0.12em] uppercase sm:text-4xl">
         {title}
       </h2>
-      <p className="mx-auto mt-5 max-w-xl font-body text-sm leading-relaxed text-muted sm:text-base">
+      <p className="mx-auto mt-5 max-w-xl font-body text-base leading-relaxed text-muted sm:text-lg">
         {copy}
       </p>
     </header>
@@ -47,8 +47,8 @@ function MasterCard({
     <article
       className={`group flex flex-col bg-obsidian-raised p-4 transition duration-500 sm:p-5 ${
         selected
-          ? "border border-gold/70 lantern-glow"
-          : "border border-gold/15 hover:border-gold/45"
+          ? "border border-gold lantern-glow"
+          : "border border-line hover:border-gold"
       }`}
     >
       <button type="button" onClick={onSelect} aria-pressed={selected} className="text-left">
@@ -63,21 +63,22 @@ function MasterCard({
             {selected && <Star className="h-2.5 w-2.5 text-gold" />}
             <h3
               className={`font-display text-2xl tracking-[0.1em] uppercase ${
-                selected ? "text-gold-bright" : "text-ivory/85 group-hover:text-gold-bright"
+                selected ? "text-gold-bright" : "text-ivory group-hover:text-gold-bright"
               }`}
             >
               {master.name}
             </h3>
           </div>
-          <p className="mt-2 font-body text-xs text-muted">{master.lifespan}</p>
-          <p className="mt-3 font-serif text-lg text-ivory/70 italic">{master.title}</p>
-          <p className="tracked mt-4 text-[0.45rem] text-gold/60">
+          <p className="mt-2 font-body text-sm text-muted">{master.lifespan}</p>
+          <p className="mt-3 font-serif text-lg text-gold italic">{master.lineage}</p>
+          <p className="mt-2 font-serif text-base text-ivory italic">{master.title}</p>
+          <p className="tracked mt-4 text-xs text-gold">
             {master.keywords.join(" • ")}
           </p>
         </div>
       </button>
-      <p className="mt-3 font-body text-[0.65rem] leading-relaxed text-muted/80">
-        <span className="text-ivory/70 italic">{master.artworkTitle}</span> — {master.name}.{" "}
+      <p className="mt-3 font-body text-sm leading-relaxed text-muted">
+        <span className="text-ivory italic">{master.artworkTitle}</span> — {master.name}.{" "}
         {master.publicDomainStatus}.
       </p>
     </article>
@@ -100,8 +101,8 @@ function GoldButton({
       type="button"
       onClick={onClick}
       disabled={disabled}
-      className={`tracked border border-gold/45 text-gold transition hover:border-gold hover:bg-gold/10 hover:text-gold-bright disabled:cursor-not-allowed disabled:border-gold/15 disabled:text-gold/25 ${
-        large ? "px-10 py-6 text-[0.62rem] sm:px-16" : "px-7 py-4 text-[0.52rem]"
+      className={`tracked border border-line text-gold-bright transition hover:border-gold hover:bg-gold/10 disabled:cursor-not-allowed disabled:border-line disabled:text-muted ${
+        large ? "px-10 py-6 text-sm sm:px-16" : "px-7 py-4 text-xs"
       }`}
     >
       {children}
@@ -118,7 +119,7 @@ export function OldMastersPage() {
   const [copied, setCopied] = useState(false);
   const resultRef = useRef<HTMLDivElement>(null);
 
-  const master = masters.find((item) => item.id === masterId) ?? null;
+  const master = mastersInLineageOrder.find((item) => item.id === masterId) ?? null;
   const canCreate = Boolean(master) && prompt.trim().length > 0;
 
   useEffect(() => {
@@ -164,7 +165,7 @@ export function OldMastersPage() {
         compact
         eyebrow="Old Masters AI"
         title="Old Masters, New Visions"
-        intro="The Librarian has selected nine Masters of the strange, sublime, sacred, and fantastic. Choose one, offer your vision, and see it shaped into a prompt for the AI image generator of your choice."
+        intro="Nine Masters from Saint & Specter’s artistic ancestry. Choose one, offer your vision, and receive a prompt shaped by illustration-for-story visual language."
       />
 
       <section className="mx-auto max-w-6xl px-6 pt-10 pb-4">
@@ -174,7 +175,7 @@ export function OldMastersPage() {
           copy="Select an artist whose visual language will guide your creation."
         />
         <div className="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-          {masters.map((item) => (
+          {mastersInLineageOrder.map((item) => (
             <MasterCard
               key={item.id}
               master={item}
@@ -203,22 +204,22 @@ export function OldMastersPage() {
             onChange={(event) => setPrompt(event.target.value)}
             rows={5}
             placeholder="A lone traveler approaches an immense ruined cathedral beneath a storm-filled sky…"
-            className="w-full resize-none border border-gold/25 bg-ivory/5 px-6 py-6 font-body text-base leading-relaxed text-ivory placeholder:text-muted/70 focus:border-gold/60 focus:outline-none sm:text-lg"
+            className="w-full resize-none border border-line bg-ivory/5 px-6 py-6 font-body text-base leading-relaxed text-ivory placeholder:text-muted focus:border-gold focus:outline-none sm:text-lg"
           />
-          <p className="mt-4 font-body text-xs leading-relaxed text-muted">
+          <p className="mt-4 font-body text-sm leading-relaxed text-muted">
             Describe the subject, setting, characters, mood, or moment you wish
             to see. You do not need to describe the Master&rsquo;s
             style&mdash;we will take care of that.
           </p>
           <div className="mt-10 text-center">
-            <p className="tracked text-[0.5rem] text-gold/65">Need a Spark?</p>
+            <p className="tracked text-sm text-gold">Need a Spark?</p>
             <ul className="mt-6 flex flex-wrap justify-center gap-3">
               {inspirationPrompts.map((idea) => (
                 <li key={idea}>
                   <button
                     type="button"
                     onClick={() => setPrompt(idea)}
-                    className="border border-gold/20 px-5 py-3 font-body text-xs text-ivory/75 italic transition hover:border-gold/50 hover:text-gold-bright"
+                    className="border border-line px-5 py-3 font-body text-sm text-ivory italic transition hover:border-gold hover:text-gold-bright"
                   >
                     {idea}
                   </button>
@@ -238,7 +239,7 @@ export function OldMastersPage() {
           copy="A few final choices before the prompt is prepared."
         />
         <div className="mt-12">
-          <p className="tracked text-center text-[0.5rem] text-gold/65">Aspect</p>
+          <p className="tracked text-center text-sm text-gold">Aspect</p>
           <div className="mt-7 flex flex-wrap items-end justify-center gap-8 sm:gap-14">
             {aspectRatios.map((item) => {
               const active = item.id === ratio;
@@ -252,12 +253,12 @@ export function OldMastersPage() {
                 >
                   <span
                     className={`${item.box} border transition-colors duration-500 ${
-                      active ? "border-gold bg-gold/10" : "border-gold/25 group-hover:border-gold/60"
+                      active ? "border-gold bg-gold/10" : "border-line group-hover:border-gold"
                     }`}
                   />
                   <span
-                    className={`tracked text-[0.45rem] ${
-                      active ? "text-gold-bright" : "text-gold/55"
+                    className={`tracked text-xs ${
+                      active ? "text-gold-bright" : "text-gold"
                     }`}
                   >
                     {item.label}
@@ -268,7 +269,7 @@ export function OldMastersPage() {
           </div>
         </div>
         <div className="mt-16">
-          <p className="tracked text-center text-[0.5rem] text-gold/65">Mood</p>
+          <p className="tracked text-center text-sm text-gold">Mood</p>
           <ul className="mt-7 flex flex-wrap justify-center gap-3">
             {moods.map((item) => {
               const active = item === mood;
@@ -278,10 +279,10 @@ export function OldMastersPage() {
                     type="button"
                     onClick={() => setMood(item)}
                     aria-pressed={active}
-                    className={`tracked border px-5 py-3 text-[0.45rem] transition ${
+                    className={`tracked min-h-11 border px-5 py-3 text-xs transition ${
                       active
-                        ? "border-gold/70 text-gold-bright"
-                        : "border-gold/20 text-gold/55 hover:border-gold/45 hover:text-gold"
+                        ? "border-gold text-gold-bright"
+                        : "border-line text-gold hover:border-gold hover:text-gold-bright"
                     }`}
                   >
                     {item}
@@ -296,39 +297,39 @@ export function OldMastersPage() {
       <Divider className="mx-auto max-w-3xl px-6 py-16" />
 
       <section className="mx-auto max-w-3xl px-6">
-        <div className="border border-gold/20 bg-ivory/5 px-6 py-14 text-center sm:px-14">
+        <div className="border border-line bg-ivory/5 px-6 py-14 text-center sm:px-14">
           <div className="grid gap-10 text-left sm:grid-cols-2">
             <div>
-              <p className="tracked text-[0.5rem] text-gold/65">Your Master</p>
+              <p className="tracked text-sm text-gold">Your Master</p>
               <p className="mt-4 font-display text-2xl tracking-[0.08em] text-ivory uppercase">
                 {master ? master.name : "—"}
               </p>
-              <p className="mt-2 font-body text-xs text-muted">
-                {master ? `${master.title} · ${master.lifespan}` : "No Master chosen"}
+              <p className="mt-2 font-body text-sm text-muted">
+                {master ? `${master.lineage} · ${master.lifespan}` : "No Master chosen"}
               </p>
             </div>
             <div>
-              <p className="tracked text-[0.5rem] text-gold/65">Your Vision</p>
-              <p className="mt-4 font-body text-base leading-relaxed text-ivory/85 italic">
+              <p className="tracked text-sm text-gold">Your Vision</p>
+              <p className="mt-4 font-body text-base leading-relaxed text-ivory italic">
                 {prompt.trim() || "Your description will appear here."}
               </p>
             </div>
             <div>
-              <p className="tracked text-[0.5rem] text-gold/65">Format</p>
-              <p className="mt-4 font-body text-sm text-ivory/85 capitalize">{ratio}</p>
+              <p className="tracked text-sm text-gold">Format</p>
+              <p className="mt-4 font-body text-base text-ivory capitalize">{ratio}</p>
             </div>
             <div>
-              <p className="tracked text-[0.5rem] text-gold/65">Mood</p>
-              <p className="mt-4 font-body text-sm text-ivory/85">{mood}</p>
+              <p className="tracked text-sm text-gold">Mood</p>
+              <p className="mt-4 font-body text-base text-ivory">{mood}</p>
             </div>
           </div>
           <div className="mt-14">
             <GoldButton large disabled={!canCreate} onClick={craft}>
               Craft the Prompt
             </GoldButton>
-            <p className="mx-auto mt-7 max-w-md font-body text-xs leading-relaxed text-muted italic">
+            <p className="mx-auto mt-7 max-w-md font-body text-sm leading-relaxed text-muted italic">
               {canCreate
-                ? "The Archive will translate your vision through the visual language of your chosen Master."
+                ? "Your vision will be translated through the visual language of your chosen Master."
                 : "Choose a Master and describe your vision to begin."}
             </p>
           </div>
@@ -341,10 +342,10 @@ export function OldMastersPage() {
             <StepHeader
               step="Step IV"
               title="Your Master Prompt"
-              copy="The Librarian has prepared your vision. Copy the prompt below and take it to the image generator of your choice."
+              copy="Your vision is ready. Copy the prompt below and take it to the image generator of your choice."
             />
-            <div className="mt-12 border border-gold/30 bg-charcoal px-6 py-10 sm:px-10">
-              <p className="font-body text-base leading-loose text-ivory/90">{crafted}</p>
+            <div className="mt-12 border border-line bg-charcoal px-6 py-10 sm:px-10">
+              <p className="font-body text-base leading-loose text-ivory">{crafted}</p>
             </div>
             <div className="mt-10 flex flex-wrap justify-center gap-4">
               <GoldButton onClick={copyPrompt}>
@@ -352,9 +353,9 @@ export function OldMastersPage() {
               </GoldButton>
               <GoldButton onClick={startAnother}>Start Another Vision</GoldButton>
             </div>
-            <div className="mt-16 border-t border-gold/12 pt-10">
-              <p className="tracked text-[0.5rem] text-gold/65">Where Do I Use This?</p>
-              <p className="mt-5 max-w-2xl font-body text-sm leading-relaxed text-muted">
+            <div className="mt-16 border-t border-line pt-10">
+              <p className="tracked text-sm text-gold">Where Do I Use This?</p>
+              <p className="mt-5 max-w-2xl font-body text-base leading-relaxed text-muted">
                 Copy your prompt and paste it into the image generator you
                 already use or prefer&mdash;ChatGPT, Midjourney, Gemini, Adobe
                 Firefly, Leonardo, or any other compatible AI image-generation
@@ -369,20 +370,20 @@ export function OldMastersPage() {
       <Divider className="mx-auto max-w-3xl px-6 py-16" />
 
       <section className="mx-auto max-w-3xl px-6 pb-12 text-center">
-        <p className="tracked text-[0.55rem] text-gold/70">About the Experience</p>
+        <p className="tracked text-sm text-gold">About the Experience</p>
         <h2 className="silver-text mt-4 font-display text-3xl tracking-[0.14em] uppercase sm:text-4xl">
           The Art of Translation
         </h2>
-        <div className="mx-auto mt-10 max-w-2xl space-y-6 font-body text-base leading-relaxed text-ivory/80">
+        <div className="mx-auto mt-10 max-w-2xl space-y-6 font-body text-base leading-relaxed text-ivory">
           <p>
             Old Masters AI explores what happens when the visual traditions of
             art history meet modern generative tools.
           </p>
           <p>
-            Choose one of the Masters selected by the Librarian, describe a
-            scene of your own imagining, and Saint &amp; Specter will translate
-            your idea into a detailed image prompt shaped by that Master&rsquo;s
-            visual language.
+            Choose one of the Masters from the studio’s artistic ancestry,
+            describe a scene of your own imagining, and Saint &amp; Specter will
+            translate your idea into a detailed image prompt shaped by that
+            Master&rsquo;s visual language — illustration for story.
           </p>
           <p>
             Rather than instructing an image generator to imitate an artist by
@@ -403,7 +404,7 @@ export function OldMastersPage() {
             artist nor a reproduction of an existing artwork.
           </p>
         </div>
-        <div className="mx-auto mt-16 max-w-2xl space-y-6 font-body text-base leading-relaxed text-ivory/80">
+        <div className="mx-auto mt-16 max-w-2xl space-y-6 font-body text-base leading-relaxed text-ivory">
           <h3 className="silver-text text-center font-display text-3xl tracking-[0.14em] uppercase sm:text-4xl">
             AI-Assisted Creation &amp; Responsible Use
           </h3>
@@ -415,14 +416,13 @@ export function OldMastersPage() {
             studied, understood, and reinterpreted.
           </p>
           <p>
-            The Masters featured here were selected by the Librarian for their
-            connection to the visual world of Saint &amp; Specter and for the
-            distinctive approaches to composition, technique, light, color,
-            atmosphere, and form found in their work. When a Master is selected,
-            those characteristics—not the artist&rsquo;s name—are translated into
-            creative direction for the resulting prompt. The aim is to draw from
-            the vocabulary of art history while encouraging the creation of
-            something new.
+            The Masters featured here belong to Saint &amp; Specter’s historical
+            artistic ancestry and to the distinctive approaches to composition,
+            technique, light, color, atmosphere, and form found in their work.
+            When a Master is selected, those characteristics—not the
+            artist&rsquo;s name—are translated into creative direction for the
+            resulting prompt. The aim is to draw from the vocabulary of art
+            history while encouraging the creation of something new.
           </p>
           <p>
             Saint &amp; Specter does not generate or host the resulting images.

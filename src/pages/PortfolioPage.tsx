@@ -2,50 +2,62 @@ import { Link } from "react-router-dom";
 import { DocumentTitle } from "../components/DocumentTitle";
 import { Divider } from "../components/Ornament";
 import { PageHeader } from "../components/PageHeader";
-import { howItsMade } from "../data/craft";
+import {
+  craftPillars,
+  directingShortlist,
+  howItsMade,
+  readingList,
+} from "../data/craft";
 import {
   filmSynopsis,
   filmYear,
   films,
   formatRuntime,
+  getFilm,
   thematicFocus,
 } from "../data/films";
+import { mastersInLineageOrder } from "../data/masters";
 
 export function PortfolioPage() {
   return (
     <main className="pb-24">
-      <DocumentTitle title="Portfolio — Michael Stirm II | Saint & Specter" />
+      <DocumentTitle title="Director’s Profile — Michael Stirm II | Saint & Specter" />
       <PageHeader
-        eyebrow="Filmmaker"
+        eyebrow="Director’s Profile"
         title="Michael Stirm II"
-        intro="Director of Saint & Specter Films. A cinema practice devoted to myth, literature, faith, fantasy, and the supernatural."
+        intro="Director of Saint & Specter Films. Mythic Gothic Cinema: where the sacred meets the strange."
       />
 
       <section className="mx-auto grid max-w-6xl items-center gap-12 px-6 py-12 md:grid-cols-[0.8fr_1.2fr]">
         <img
           src="/media/brand/profile-logo.jpg"
           alt="Saint & Specter medallion"
-          className="mx-auto w-56 rounded-full border border-gold/30 object-cover"
+          className="mx-auto w-56 rounded-full border border-line object-cover"
         />
         <div>
-          <p className="tracked text-[0.55rem] text-gold/75">Artistic Statement</p>
-          <div className="mt-5 space-y-5 font-body text-base leading-relaxed text-ivory/85">
+          <p className="tracked text-sm text-gold">Director’s Statement</p>
+          <div className="mt-5 space-y-5 font-body text-lg leading-relaxed text-ivory">
             <p>
-              I make short films that treat old stories as living cinema. The
-              work sits where sacred image and gothic dread meet: dragons as
-              chronicle, forbidden texts as case files, thresholds as invitations.
+              I make Mythic Gothic Cinema. Saint &amp; Specter works where the
+              sacred meets the strange: dragons as chronicle, forbidden texts as
+              recovered case files, saints and monsters as images that still
+              know how to wound and console. Beauty is treated as a language,
+              and darkness as another.
             </p>
             <p>
-              Saint &amp; Specter is the studio name for that practice. Each film
-              is written, directed, and finished as a complete miniature — image,
-              sound, title, and aftermath — then published for an audience that
-              still wants myth to feel dangerous and beautiful.
+              The films follow a discovered-artifact ethos. A journal, a
+              bestiary, an engraving, a threshold — each piece is framed as
+              something found and then brought to life, rather than as a glossy
+              demonstration of tools. The guiding proposition is simple: the
+              most powerful horror comes not from discovering that monsters
+              exist, but from discovering that our understanding of reality was
+              never complete.
             </p>
             <p>
-              AI-assisted tools are part of the camera department. They do not
-              replace intention. The image before the image — the imagined work
-              that exists before generation — remains the director&rsquo;s
-              responsibility.
+              The work aims at the Sublime, where wonder and dread arrive
+              together. AI-assisted tools belong to the camera department. They
+              do not replace intention. The image before the image remains the
+              director’s responsibility.
             </p>
           </div>
         </div>
@@ -55,16 +67,150 @@ export function PortfolioPage() {
 
       <section className="mx-auto max-w-6xl px-6 py-16">
         <header className="text-center">
-          <p className="tracked text-[0.55rem] text-gold/75">Selected Filmography</p>
-          <h2 className="silver-text mt-4 font-display text-3xl tracking-[0.12em] uppercase">
+          <p className="tracked text-sm text-gold">Directorial Approach</p>
+          <h2 className="silver-text mt-4 font-display text-3xl tracking-[0.1em] uppercase">
+            Craft Pillars
+          </h2>
+        </header>
+        <div className="mt-12 grid gap-8 md:grid-cols-3">
+          {craftPillars.map((pillar) => (
+            <article key={pillar.title} className="border border-line bg-obsidian-raised p-7">
+              <h3 className="font-display text-xl tracking-[0.08em] text-ivory uppercase">
+                {pillar.title}
+              </h3>
+              <p className="mt-4 font-body text-base leading-relaxed text-ivory">
+                {pillar.body}
+              </p>
+            </article>
+          ))}
+        </div>
+        <div className="mt-12 grid gap-8 md:grid-cols-2">
+          {howItsMade.map((stage) => (
+            <article key={stage.step} className="border border-line bg-obsidian-raised p-7">
+              <p className="tracked text-xs text-gold">Stage {stage.step}</p>
+              <h3 className="mt-3 font-display text-xl tracking-[0.08em] text-ivory uppercase">
+                {stage.title}
+              </h3>
+              <p className="mt-4 font-body text-base leading-relaxed text-ivory">{stage.body}</p>
+            </article>
+          ))}
+        </div>
+      </section>
+
+      <Divider className="mx-auto max-w-3xl px-6" />
+
+      <section className="mx-auto max-w-6xl px-6 py-16">
+        <header className="text-center">
+          <p className="tracked text-sm text-gold">Film-School Reel</p>
+          <h2 className="silver-text mt-4 font-display text-3xl tracking-[0.1em] uppercase">
+            Curated Directing Shortlist
+          </h2>
+        </header>
+        <div className="mt-12 grid gap-6">
+          {directingShortlist.map((item, index) => {
+            const film = getFilm(item.filmId);
+            if (!film) return null;
+            return (
+              <Link
+                key={item.filmId}
+                to={`/films/${film.id}`}
+                className="plate group grid overflow-hidden bg-obsidian-raised md:grid-cols-[minmax(0,16rem)_1fr]"
+              >
+                <img
+                  src={film.thumbnail}
+                  alt={film.title}
+                  className="aspect-video h-full w-full object-cover"
+                />
+                <div className="px-6 py-6">
+                  <p className="tracked text-xs text-gold">
+                    {index === 0 ? "Lead piece" : `Shortlist ${index + 1}`}
+                  </p>
+                  <h3 className="mt-3 font-display text-2xl tracking-[0.06em] text-ivory uppercase group-hover:text-gold-bright">
+                    {film.title}
+                  </h3>
+                  <p className="mt-3 font-body text-base leading-relaxed text-muted">
+                    {item.reason}
+                  </p>
+                </div>
+              </Link>
+            );
+          })}
+        </div>
+      </section>
+
+      <Divider className="mx-auto max-w-3xl px-6" />
+
+      <section className="mx-auto max-w-4xl px-6 py-16">
+        <header className="text-center">
+          <p className="tracked text-sm text-gold">Formative Reading</p>
+          <h2 className="silver-text mt-4 font-display text-3xl tracking-[0.1em] uppercase">
+            Five Books That Shaped My Creative Vision
+          </h2>
+        </header>
+        <ol className="mt-12 space-y-5">
+          {readingList.map((book, index) => (
+            <li key={book.title} className="border border-line bg-obsidian-raised px-6 py-5">
+              <p className="tracked text-xs text-gold">Book {index + 1}</p>
+              <p className="mt-2 font-display text-xl tracking-[0.06em] text-ivory uppercase">
+                {book.title}
+              </p>
+              <p className="mt-2 font-body text-base text-muted">{book.author}</p>
+            </li>
+          ))}
+        </ol>
+      </section>
+
+      <Divider className="mx-auto max-w-3xl px-6" />
+
+      <section className="mx-auto max-w-6xl px-6 py-16">
+        <header className="text-center">
+          <p className="tracked text-sm text-gold">Artistic Ancestry</p>
+          <h2 className="silver-text mt-4 font-display text-3xl tracking-[0.1em] uppercase">
+            Nine Masters
+          </h2>
+          <p className="mx-auto mt-5 max-w-2xl font-body text-lg leading-relaxed text-muted">
+            The studio’s visual ancestry, distilled into creative roles and
+            carried into Old Masters AI.
+          </p>
+        </header>
+        <div className="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+          {mastersInLineageOrder.map((master) => (
+            <Link
+              key={master.id}
+              to="/old-masters-ai"
+              className="border border-line bg-obsidian-raised p-6 transition hover:border-gold"
+            >
+              <p className="font-display text-xl tracking-[0.06em] text-ivory uppercase">
+                {master.name}
+              </p>
+              <p className="mt-3 font-serif text-lg text-gold italic">{master.lineage}</p>
+            </Link>
+          ))}
+        </div>
+        <div className="mt-10 text-center">
+          <Link
+            to="/old-masters-ai"
+            className="tracked text-sm text-gold-bright hover:text-gold"
+          >
+            Open Old Masters AI →
+          </Link>
+        </div>
+      </section>
+
+      <Divider className="mx-auto max-w-3xl px-6" />
+
+      <section className="mx-auto max-w-6xl px-6 py-16">
+        <header className="text-center">
+          <p className="tracked text-sm text-gold">Selected Filmography</p>
+          <h2 className="silver-text mt-4 font-display text-3xl tracking-[0.1em] uppercase">
             2026
           </h2>
         </header>
 
         <div className="mt-12 space-y-5 md:hidden">
           {films.map((film) => (
-            <article key={film.id} className="border border-gold/15 bg-obsidian-raised p-5">
-              <p className="tracked text-[0.48rem] text-gold/70">
+            <article key={film.id} className="border border-line bg-obsidian-raised p-5">
+              <p className="tracked text-xs text-gold">
                 {filmYear(film)} · {formatRuntime(film.duration_seconds)}
               </p>
               <Link
@@ -73,19 +219,19 @@ export function PortfolioPage() {
               >
                 {film.title}
               </Link>
-              <p className="mt-3 font-body text-sm leading-relaxed text-muted">
+              <p className="mt-3 font-body text-base leading-relaxed text-muted">
                 {filmSynopsis(film)}
               </p>
-              <p className="mt-3 font-body text-sm text-ivory/80">
-                <span className="tracked mr-2 text-[0.48rem] text-gold/70">Series</span>
+              <p className="mt-3 font-body text-base text-ivory">
+                <span className="tracked mr-2 text-xs text-gold">Series</span>
                 {film.series ?? "Standalone"}
               </p>
-              <p className="mt-2 font-body text-sm text-ivory/80">
-                <span className="tracked mr-2 text-[0.48rem] text-gold/70">Role</span>
+              <p className="mt-2 font-body text-base text-ivory">
+                <span className="tracked mr-2 text-xs text-gold">Role</span>
                 Director, Writer, AI Cinematography, Sound, Edit
               </p>
-              <p className="mt-2 font-body text-sm leading-relaxed text-muted">
-                <span className="tracked mr-2 text-[0.48rem] text-gold/70">Focus</span>
+              <p className="mt-2 font-body text-base leading-relaxed text-muted">
+                <span className="tracked mr-2 text-xs text-gold">Focus</span>
                 {thematicFocus(film)}
               </p>
             </article>
@@ -95,13 +241,10 @@ export function PortfolioPage() {
         <div className="mt-12 hidden overflow-x-auto md:block">
           <table className="w-full min-w-[52rem] border-collapse text-left">
             <thead>
-              <tr className="border-b border-gold/20">
+              <tr className="border-b border-line">
                 {["Year", "Title", "Runtime", "Series", "Role", "Thematic Focus"].map(
                   (heading) => (
-                    <th
-                      key={heading}
-                      className="tracked px-3 py-3 text-[0.48rem] text-gold/70"
-                    >
+                    <th key={heading} className="tracked px-3 py-3 text-xs text-gold">
                       {heading}
                     </th>
                   ),
@@ -110,8 +253,8 @@ export function PortfolioPage() {
             </thead>
             <tbody>
               {films.map((film) => (
-                <tr key={film.id} className="border-b border-gold/10 align-top">
-                  <td className="px-3 py-4 font-body text-sm text-muted">{filmYear(film)}</td>
+                <tr key={film.id} className="border-b border-line align-top">
+                  <td className="px-3 py-4 font-body text-base text-muted">{filmYear(film)}</td>
                   <td className="px-3 py-4">
                     <Link
                       to={`/films/${film.id}`}
@@ -119,48 +262,26 @@ export function PortfolioPage() {
                     >
                       {film.title}
                     </Link>
-                    <p className="mt-2 max-w-xs font-body text-xs leading-relaxed text-muted">
+                    <p className="mt-2 max-w-xs font-body text-sm leading-relaxed text-muted">
                       {filmSynopsis(film)}
                     </p>
                   </td>
-                  <td className="px-3 py-4 font-body text-sm text-ivory/80">
+                  <td className="px-3 py-4 font-body text-base text-ivory">
                     {formatRuntime(film.duration_seconds)}
                   </td>
-                  <td className="px-3 py-4 font-body text-sm text-ivory/80">
+                  <td className="px-3 py-4 font-body text-base text-ivory">
                     {film.series ?? "Standalone"}
                   </td>
-                  <td className="px-3 py-4 font-body text-sm text-ivory/80">
+                  <td className="px-3 py-4 font-body text-base text-ivory">
                     Director, Writer, AI Cinematography, Sound, Edit
                   </td>
-                  <td className="px-3 py-4 font-body text-sm leading-relaxed text-muted">
+                  <td className="px-3 py-4 font-body text-base leading-relaxed text-muted">
                     {thematicFocus(film)}
                   </td>
                 </tr>
               ))}
             </tbody>
           </table>
-        </div>
-      </section>
-
-      <Divider className="mx-auto max-w-3xl px-6" />
-
-      <section className="mx-auto max-w-4xl px-6 py-16">
-        <header className="text-center">
-          <p className="tracked text-[0.55rem] text-gold/75">Process</p>
-          <h2 className="silver-text mt-4 font-display text-3xl tracking-[0.12em] uppercase">
-            How It&rsquo;s Made
-          </h2>
-        </header>
-        <div className="mt-12 grid gap-8 md:grid-cols-2">
-          {howItsMade.map((stage) => (
-            <article key={stage.step} className="border border-gold/15 bg-obsidian-raised p-7">
-              <p className="tracked text-[0.52rem] text-gold/70">Stage {stage.step}</p>
-              <h3 className="mt-3 font-display text-xl tracking-[0.08em] text-ivory uppercase">
-                {stage.title}
-              </h3>
-              <p className="mt-4 font-body text-sm leading-relaxed text-ivory/75">{stage.body}</p>
-            </article>
-          ))}
         </div>
       </section>
     </main>

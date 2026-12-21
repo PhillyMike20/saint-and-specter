@@ -1,6 +1,6 @@
 # Saint & Specter
 
-Film-first website for [saintandspecter.com](https://saintandspecter.com). Cinematic AI short films, a directing portfolio, and the carried-over Archive features: Old Masters AI, Exhibitions, Marginalia, Support, and the Librarian welcome.
+Film-first website for [saintandspecter.com](https://saintandspecter.com). Mythic Gothic Cinema: cinematic AI short films, flagship series, a directing portfolio, Old Masters AI, Marginalia, and support.
 
 ## Stack
 
@@ -26,11 +26,13 @@ Netlify settings are in `netlify.toml`:
 
 - Build command: `npm run build`
 - Publish directory: `dist`
+- `/exhibitions` redirects to `/series`
+- `/archive` redirects to `/`
 - SPA fallback: `/*` → `/index.html` (200)
 
 ## Media
 
-All images and exhibition videos live under `public/media/`. No Lovable `/__l5e/` URLs are used.
+All images live under `public/media/`. Film thumbnails are stored locally in `public/media/films/`.
 
 WebP files that originally shipped with a `.png` extension are served as `.webp` so browsers receive the correct type:
 
