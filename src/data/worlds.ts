@@ -234,10 +234,20 @@ export const originalWorlds: OriginalWorld[] = [
       "Original Found-Artifact Series · Catalogue No. XII, October 1893 · Ongoing",
     overview: [
       "Impossible artifacts, dubious provenance, and objects perhaps better left uncollected. Presented as aged plates from The Blackwell Auction House (London · Paris · Vienna — Catalogue No. XII, October 1893), this ongoing found-artifact series documents relics drawn from sacred history, dark folklore, and myth—each accompanied by provenance notes, detail sketches, and unsettling conditions of sale.",
-      "From a Heavenly Messenger’s clipped wings to the scorched blade of Saint Michael and a bone flute recovered with children’s shoes bearing the date 1284, every lot treats legend as something dangerously tangible.",
+      "From a centuries-spanning travel journal written in a single unchanging hand and a Heavenly Messenger’s clipped wings, to the scorched blade of Saint Michael and a bone flute recovered with children’s shoes bearing the date 1284, every lot treats legend as something dangerously tangible.",
     ],
     showcaseLabel: "Catalogue No. XII · Featured Lots",
     plates: [
+      {
+        id: "blackwell-lot-33",
+        src: "/media/worlds/auction-house-04.jpg",
+        alt: "Aged Blackwell Auction House catalogue page, Catalogue No. XII, October 1893: Lot 33, The Stranger’s Notebook, a worn leather-bound travel journal of unknown provenance beside a candle, compass, and hourglass, with six inset journal pages spanning Jerusalem AD 30–33, Constantinople 1204, Prague 1349, London 1666, Verdun 1916, and October 2026 in the same handwriting.",
+        title: "LOT 33 — The Stranger’s Notebook",
+        caption:
+          "LOT 33 — The Stranger’s Notebook · The places change. The centuries change. The handwriting does not.",
+        width: 2048,
+        height: 3072,
+      },
       {
         id: "blackwell-lot-37",
         src: "/media/worlds/auction-house-01.jpg",
