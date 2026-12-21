@@ -17,6 +17,8 @@ import {
 import { mastersInLineageOrder } from "../data/masters";
 
 export function PortfolioPage() {
+  const tributeFilm = getFilm("2108674929574998153");
+
   return (
     <main className="pb-24">
       <DocumentTitle title="Director’s Profile — Michael Stirm II | Saint & Specter" />
@@ -253,6 +255,49 @@ export function PortfolioPage() {
           ))}
         </div>
       </section>
+
+      <Divider className="mx-auto max-w-3xl px-6" />
+
+      {tributeFilm && (
+        <section className="mx-auto max-w-6xl px-6 py-16">
+          <header className="text-center">
+            <p className="tracked text-sm text-gold">Personal Tribute</p>
+            <h2 className="silver-text mt-4 font-display text-3xl tracking-[0.1em] uppercase">
+              For Guillermo
+            </h2>
+          </header>
+          <Link
+            to={`/films/${tributeFilm.id}`}
+            className="plate group mt-12 grid overflow-hidden bg-obsidian-raised md:grid-cols-[minmax(0,16rem)_1fr]"
+          >
+            <img
+              src={tributeFilm.thumbnail}
+              alt={tributeFilm.title}
+              className="aspect-video h-full w-full object-cover"
+            />
+            <div className="px-6 py-6">
+              <p className="tracked text-xs text-gold">
+                Personal Tribute · On Guillermo del Toro &amp; Pan&rsquo;s Labyrinth
+              </p>
+              <h3 className="mt-3 font-display text-2xl tracking-[0.06em] text-ivory uppercase group-hover:text-gold-bright">
+                {tributeFilm.title}
+              </h3>
+              <p className="mt-3 font-body text-base leading-relaxed text-muted">
+                When I first saw <em>Pan&rsquo;s Labyrinth</em> in college, something
+                changed in me. It showed me that the strange, the beautiful, the
+                frightening, and the sacred could all belong to the same world—and
+                that maybe I wasn&rsquo;t alone in seeing things that way. I made this
+                little film as a thank-you to Guillermo del Toro for opening that
+                door for me.
+              </p>
+              <blockquote className="mt-5 border-l border-gold/60 pl-4 font-serif text-lg leading-relaxed text-ivory italic">
+                “Thank you for showing all of us strange ones that there are other
+                worlds—and other people who can see them.”
+              </blockquote>
+            </div>
+          </Link>
+        </section>
+      )}
 
       <Divider className="mx-auto max-w-3xl px-6" />
 
