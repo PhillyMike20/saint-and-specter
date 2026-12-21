@@ -35,7 +35,7 @@ export const worldsPage = {
   eyebrow: "ORIGINAL IP & VISUAL DEVELOPMENT",
   title: "ORIGINAL WORLDS",
   intro:
-    "Michael Stirm II’s original worlds and intellectual properties, gathered here across published verse, mythological worldbuilding, autobiographical graphic storytelling, and found-artifact visual lore. Each section is a distinct body of work: a founding-era myth in development, a collaborative fantasy cosmology, a graphic memoir drawn from letters written in Rome, and a Victorian auction catalogue of forbidden relics.",
+    "Michael Stirm II’s original worlds and intellectual properties, gathered here across published verse, found-artifact visual lore, mythological worldbuilding, and autobiographical graphic storytelling. Each section is a distinct body of work: a founding-era myth in development, a Victorian auction catalogue of forbidden relics, a collaborative fantasy cosmology, and a graphic memoir drawn from letters written in Rome.",
 } as const;
 
 export const originalWorlds: OriginalWorld[] = [
@@ -77,9 +77,62 @@ export const originalWorlds: OriginalWorld[] = [
     ],
   },
   {
-    id: "world-of-awe",
+    id: "blackwell-auction-house",
     number: "II",
-    jumpLabel: "II. The World of Awe",
+    jumpLabel: "II. The Blackwell Auction House",
+    title: "The Blackwell Auction House: The Forbidden Auction Catalogue",
+    status:
+      "Original Found-Artifact Series · Catalogue No. XII, October 1893 · Ongoing",
+    overview: [
+      "Impossible artifacts, dubious provenance, and objects perhaps better left uncollected. Presented as aged plates from The Blackwell Auction House (London · Paris · Vienna — Catalogue No. XII, October 1893), this ongoing found-artifact series documents relics drawn from sacred history, dark folklore, and myth—each accompanied by provenance notes, detail sketches, and unsettling conditions of sale.",
+      "From a centuries-spanning travel journal written in a single unchanging hand and a Heavenly Messenger’s clipped wings, to the scorched blade of Saint Michael and a bone flute recovered with children’s shoes bearing the date 1284, every lot treats legend as something dangerously tangible.",
+    ],
+    showcaseLabel: "Catalogue No. XII · Featured Lots",
+    plates: [
+      {
+        id: "blackwell-lot-33",
+        src: "/media/worlds/auction-house-04.jpg",
+        alt: "Aged Blackwell Auction House catalogue page, Catalogue No. XII, October 1893: Lot 33, The Stranger’s Notebook, a worn leather-bound travel journal of unknown provenance beside a candle, compass, and hourglass, with six inset journal pages spanning Jerusalem AD 30–33, Constantinople 1204, Prague 1349, London 1666, Verdun 1916, and October 2026 in the same handwriting.",
+        title: "LOT 33 — The Stranger’s Notebook",
+        caption:
+          "LOT 33 — The Stranger’s Notebook · The places change. The centuries change. The handwriting does not.",
+        width: 2048,
+        height: 3072,
+      },
+      {
+        id: "blackwell-lot-37",
+        src: "/media/worlds/auction-house-01.jpg",
+        alt: "Aged Blackwell Auction House catalogue page, Catalogue No. XII, October 1893: Lot 37, The Clipped Wings, attributed to a Heavenly Messenger, showing large white feathered wings on an iron reliquary stand in a ruined Gothic hall with detail sketches below.",
+        title: "LOT 37 — The Clipped Wings",
+        caption: "LOT 37 — The Clipped Wings · Some things should remain lost.",
+        width: 1024,
+        height: 1536,
+      },
+      {
+        id: "blackwell-lot-52",
+        src: "/media/worlds/auction-house-02.jpg",
+        alt: "Aged Blackwell Auction House catalogue page, Catalogue No. XII, October 1893: Lot 52, The Sword of the Archangel, attributed to Saint Michael, showing a long engraved sword hanging before dark curtains beside a Quis ut Deus banner and kneeling knight, with detail sketches below.",
+        title: "LOT 52 — The Sword of the Archangel",
+        caption: "LOT 52 — The Sword of the Archangel · Do not draw the sword after sunset.",
+        width: 2048,
+        height: 3072,
+      },
+      {
+        id: "blackwell-lot-81",
+        src: "/media/worlds/auction-house-03.jpg",
+        alt: "Aged Blackwell Auction House catalogue page, Catalogue No. XII, October 1893: Lot 81, The Piper’s Flute, attributed to the Piper of Hamelin, showing a silver-fitted bone flute on dark velvet beside torn red cloth and a child’s shoe before a moonlit Gothic town, with detail sketches below.",
+        title: "LOT 81 — The Piper’s Flute",
+        caption:
+          "LOT 81 — The Piper’s Flute · Condition of sale: the instrument must never be played.",
+        width: 2048,
+        height: 3072,
+      },
+    ],
+  },
+  {
+    id: "world-of-awe",
+    number: "III",
+    jumpLabel: "III. The World of Awe",
     title: "The World of Awe",
     status: "Original Fantasy World · Co-Created with Melody Stirm · In Development",
     link: {
@@ -142,8 +195,8 @@ export const originalWorlds: OriginalWorld[] = [
   },
   {
     id: "rome-spring-2008",
-    number: "III",
-    jumpLabel: "III. Rome — Spring 2008",
+    number: "IV",
+    jumpLabel: "IV. Rome — Spring 2008",
     title: "Rome — Spring 2008: A Study Abroad in Thirteen Emails",
     status:
       "Autobiographical Graphic Memoir · Work in Progress (7 of 13 Pages Completed)",
@@ -224,58 +277,5 @@ export const originalWorlds: OriginalWorld[] = [
       },
     ],
     pendingNote: "Emails 8–13 — In Production",
-  },
-  {
-    id: "blackwell-auction-house",
-    number: "IV",
-    jumpLabel: "IV. The Blackwell Auction House",
-    title: "The Blackwell Auction House: The Forbidden Auction Catalogue",
-    status:
-      "Original Found-Artifact Series · Catalogue No. XII, October 1893 · Ongoing",
-    overview: [
-      "Impossible artifacts, dubious provenance, and objects perhaps better left uncollected. Presented as aged plates from The Blackwell Auction House (London · Paris · Vienna — Catalogue No. XII, October 1893), this ongoing found-artifact series documents relics drawn from sacred history, dark folklore, and myth—each accompanied by provenance notes, detail sketches, and unsettling conditions of sale.",
-      "From a centuries-spanning travel journal written in a single unchanging hand and a Heavenly Messenger’s clipped wings, to the scorched blade of Saint Michael and a bone flute recovered with children’s shoes bearing the date 1284, every lot treats legend as something dangerously tangible.",
-    ],
-    showcaseLabel: "Catalogue No. XII · Featured Lots",
-    plates: [
-      {
-        id: "blackwell-lot-33",
-        src: "/media/worlds/auction-house-04.jpg",
-        alt: "Aged Blackwell Auction House catalogue page, Catalogue No. XII, October 1893: Lot 33, The Stranger’s Notebook, a worn leather-bound travel journal of unknown provenance beside a candle, compass, and hourglass, with six inset journal pages spanning Jerusalem AD 30–33, Constantinople 1204, Prague 1349, London 1666, Verdun 1916, and October 2026 in the same handwriting.",
-        title: "LOT 33 — The Stranger’s Notebook",
-        caption:
-          "LOT 33 — The Stranger’s Notebook · The places change. The centuries change. The handwriting does not.",
-        width: 2048,
-        height: 3072,
-      },
-      {
-        id: "blackwell-lot-37",
-        src: "/media/worlds/auction-house-01.jpg",
-        alt: "Aged Blackwell Auction House catalogue page, Catalogue No. XII, October 1893: Lot 37, The Clipped Wings, attributed to a Heavenly Messenger, showing large white feathered wings on an iron reliquary stand in a ruined Gothic hall with detail sketches below.",
-        title: "LOT 37 — The Clipped Wings",
-        caption: "LOT 37 — The Clipped Wings · Some things should remain lost.",
-        width: 1024,
-        height: 1536,
-      },
-      {
-        id: "blackwell-lot-52",
-        src: "/media/worlds/auction-house-02.jpg",
-        alt: "Aged Blackwell Auction House catalogue page, Catalogue No. XII, October 1893: Lot 52, The Sword of the Archangel, attributed to Saint Michael, showing a long engraved sword hanging before dark curtains beside a Quis ut Deus banner and kneeling knight, with detail sketches below.",
-        title: "LOT 52 — The Sword of the Archangel",
-        caption: "LOT 52 — The Sword of the Archangel · Do not draw the sword after sunset.",
-        width: 2048,
-        height: 3072,
-      },
-      {
-        id: "blackwell-lot-81",
-        src: "/media/worlds/auction-house-03.jpg",
-        alt: "Aged Blackwell Auction House catalogue page, Catalogue No. XII, October 1893: Lot 81, The Piper’s Flute, attributed to the Piper of Hamelin, showing a silver-fitted bone flute on dark velvet beside torn red cloth and a child’s shoe before a moonlit Gothic town, with detail sketches below.",
-        title: "LOT 81 — The Piper’s Flute",
-        caption:
-          "LOT 81 — The Piper’s Flute · Condition of sale: the instrument must never be played.",
-        width: 2048,
-        height: 3072,
-      },
-    ],
   },
 ];
