@@ -38,4 +38,5 @@ WebP files that originally shipped with a `.png` extension are served as `.webp`
 
 - `public/media/old-masters/william-blake.webp`
 - `public/media/old-masters/gustave-dore.webp`
-- `public/media/marginalia/image-before-the-image.webp`
+
+Marginalia leaf illustrations live in `public/media/marginalia/` as 1638×960 JPEGs, one plate per essay slug.

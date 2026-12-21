@@ -15,6 +15,9 @@ export const laterLeaves: Essay[] = [
     author: "Michael Stirm II",
     publicationDate: "December 2026",
     readingTime: 9,
+    featuredImage: "/media/marginalia/darkness-as-a-domain.jpg",
+    featuredImageAlt:
+      "A cloaked figure with a lantern climbs stone steps toward a gothic arch, framed by twisted trees and mist",
     content: [
       {
         type: "paragraph",
@@ -87,6 +90,9 @@ export const laterLeaves: Essay[] = [
     author: "Michael Stirm II",
     publicationDate: "December 2026",
     readingTime: 10,
+    featuredImage: "/media/marginalia/cosmic-horror-the-sublime-and-pitiable-monsters.jpg",
+    featuredImageAlt:
+      "A chained giant lies at a mountain’s foot while a hooded figure holds a lantern beneath a radiant winged dragon",
     content: [
       {
         type: "paragraph",
@@ -150,6 +156,9 @@ export const laterLeaves: Essay[] = [
     author: "Michael Stirm II",
     publicationDate: "December 2026",
     readingTime: 10,
+    featuredImage: "/media/marginalia/living-images-directing-ai-without-letting-it-direct-you.jpg",
+    featuredImageAlt:
+      "An artist paints a luminous figure on a canvas beside a vintage camera and a row of storyboard sketches",
     content: [
       {
         type: "paragraph",
@@ -214,6 +223,9 @@ export const laterLeaves: Essay[] = [
     author: "Michael Stirm II",
     publicationDate: "December 2026",
     readingTime: 9,
+    featuredImage: "/media/marginalia/the-five-beat-miniature-and-the-power-of-silence.jpg",
+    featuredImageAlt:
+      "Five gothic arches show a candle, a well, a cloaked traveler, an open door, and an hourglass beneath the moon, with a candle burning below",
     content: [
       {
         type: "paragraph",
@@ -278,6 +290,9 @@ export const laterLeaves: Essay[] = [
     author: "Michael Stirm II",
     publicationDate: "December 2026",
     readingTime: 10,
+    featuredImage: "/media/marginalia/making-the-haunting-matter.jpg",
+    featuredImageAlt:
+      "A grieving woman sits by candlelight as a veiled figure waits in a doorway, beside a moonlit field where a wicker man faces a horned forest creature",
     content: [
       {
         type: "paragraph",
@@ -336,6 +351,9 @@ export const laterLeaves: Essay[] = [
     author: "Michael Stirm II",
     publicationDate: "December 2026",
     readingTime: 11,
+    featuredImage: "/media/marginalia/what-moves-when-you-look-away.jpg",
+    featuredImageAlt:
+      "A cameraman films a candlelit gothic corridor where a pale face appears in a distant doorway",
     content: [
       {
         type: "paragraph",
