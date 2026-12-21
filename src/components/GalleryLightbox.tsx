@@ -90,7 +90,7 @@ export function GalleryLightbox({
           />
         </figure>
 
-        <div className="mt-3 shrink-0 border border-line bg-obsidian-raised px-4 py-3 sm:px-6 sm:py-4">
+        <div className="mt-3 max-h-[52vh] shrink-0 overflow-y-auto border border-line bg-obsidian-raised px-4 py-3 sm:max-h-[40vh] sm:px-6 sm:py-4">
           <div className="flex flex-wrap items-center gap-3">
             <p className="tracked text-xs text-gold">{item.category}</p>
             {item.fanTreatment && <FanTreatmentBadge />}
@@ -111,9 +111,16 @@ export function GalleryLightbox({
               </Link>
             </p>
           )}
-          <p className="mt-3 font-body text-base leading-relaxed text-muted">
-            {item.note}
-          </p>
+          <div className="mt-3 space-y-3">
+            {item.note.split(/\n{2,}/).map((paragraph) => (
+              <p
+                key={paragraph}
+                className="whitespace-pre-line font-body text-base leading-relaxed text-muted"
+              >
+                {paragraph}
+              </p>
+            ))}
+          </div>
           {item.fanTreatment && (
             <p className="mt-3 font-body text-xs leading-snug text-muted sm:text-sm sm:leading-relaxed">
               {FAN_TREATMENT_NOTICE}
