@@ -8,7 +8,7 @@ export function Layout() {
     <div className="grain flex min-h-screen flex-col bg-obsidian text-ivory">
       <ScrollToTop />
       <SiteHeader />
-      <div className="flex-1">
+      <div id="main-content" className="flex-1">
         <Outlet />
       </div>
       <SiteFooter />

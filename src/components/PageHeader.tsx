@@ -17,9 +17,9 @@ export function PageHeader({
         compact ? "pt-14 pb-2 sm:pt-16" : "pt-16 pb-4 sm:pt-24"
       }`}
     >
-      <p className="tracked text-[0.62rem] text-gold/80">{eyebrow}</p>
+      <p className="tracked text-sm text-gold">{eyebrow}</p>
       <h1
-        className={`silver-text mt-4 font-display text-3xl tracking-[0.14em] uppercase sm:text-5xl ${
+        className={`silver-text mt-4 font-display text-3xl tracking-[0.12em] uppercase sm:text-5xl ${
           compact ? "sm:text-4xl" : ""
         }`}
       >
@@ -31,7 +31,7 @@ export function PageHeader({
         <span className="rule-gold w-14" />
       </div>
       {intro && (
-        <p className="mx-auto mt-6 max-w-xl font-body text-base leading-relaxed text-muted">
+        <p className="mx-auto mt-6 max-w-xl font-body text-lg leading-relaxed text-muted">
           {intro}
         </p>
       )}

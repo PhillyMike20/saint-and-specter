@@ -7,16 +7,17 @@
   --color-obsidian: #060608;
   --color-obsidian-raised: #0b0c10;
   --color-charcoal: #12141a;
-  --color-gold: #d4a24c;
-  --color-gold-bright: #f0b94d;
-  --color-ivory: #e8e4d9;
-  --color-silver: #c8cdd6;
-  --color-muted: #b3aea2;
+  --color-gold: #e0b15a;
+  --color-gold-bright: #f3c56a;
+  --color-ivory: #f0ebe1;
+  --color-silver: #d7dce4;
+  --color-muted: #d0cbc0;
+  --color-line: #8a6a32;
 }
 
 html {
   background: #060608;
-  color: #e8e4d9;
+  color: #f0ebe1;
   scroll-behavior: smooth;
 }
 
@@ -24,10 +25,10 @@ body {
   margin: 0;
   min-height: 100vh;
   background:
-    radial-gradient(ellipse at 50% -10%, rgba(212, 162, 76, 0.08), transparent 42%),
+    radial-gradient(ellipse at 50% -10%, rgba(224, 177, 90, 0.1), transparent 42%),
     #060608;
   font-family: var(--font-body);
-  color: #e8e4d9;
+  color: #f0ebe1;
 }
 
 #root {
@@ -35,24 +36,29 @@ body {
 }
 
 ::selection {
-  background: rgba(212, 162, 76, 0.28);
-  color: #f4efe4;
+  background: rgba(224, 177, 90, 0.32);
+  color: #f7f2e8;
+}
+
+:focus-visible {
+  outline: 2px solid #f3c56a;
+  outline-offset: 3px;
 }
 
 .tracked {
-  letter-spacing: 0.22em;
+  letter-spacing: 0.16em;
   text-transform: uppercase;
 }
 
 .silver-text {
-  background: linear-gradient(180deg, #f4f1ea 0%, #c8cdd6 48%, #8f96a3 100%);
+  background: linear-gradient(180deg, #f7f4ee 0%, #d7dce4 52%, #b7bec9 100%);
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
 }
 
 .gold-text {
-  background: linear-gradient(180deg, #f0b94d 0%, #d4a24c 55%, #a67a32 100%);
+  background: linear-gradient(180deg, #f3c56a 0%, #e0b15a 55%, #c4923f 100%);
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
@@ -61,7 +67,7 @@ body {
 .rule-gold {
   display: block;
   height: 1px;
-  background: linear-gradient(90deg, transparent, rgba(212, 162, 76, 0.7), transparent);
+  background: linear-gradient(90deg, transparent, rgba(224, 177, 90, 0.85), transparent);
 }
 
 .grain::before {
@@ -75,10 +81,10 @@ body {
 }
 
 .plate {
-  border: 1px solid rgba(212, 162, 76, 0.16);
+  border: 1px solid #8a6a32;
   box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
 }
 
 .lantern-glow {
-  box-shadow: 0 0 40px rgba(240, 185, 77, 0.18);
+  box-shadow: 0 0 40px rgba(243, 197, 106, 0.22);
 }

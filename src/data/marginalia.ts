@@ -3,7 +3,7 @@ export type MarginaliaCategory =
   | "Myth & Memory"
   | "Art & the Sacred"
   | "The Strange & Sublime"
-  | "From the Archive";
+  | "Studio Notes";
 
 export type EssayBlock =
   | { type: "paragraph"; text: string }

@@ -256,29 +256,29 @@ const profiles: Record<string, HiddenProfile> = {
       "The mood should be mythic and ominous, ritualistic, tense and mysterious",
   },
 
-  cole: {
+  friedrich: {
     tradition:
-      "Render it as an early-nineteenth-century American Romantic landscape oil painting in the Hudson River School manner",
+      "Render it as an early-nineteenth-century German Romantic landscape oil painting, quiet and contemplative rather than theatrical",
     technique:
-      "Model the terrain carefully, with crisply drawn foliage in the foreground giving way to soft atmospheric distance and a smoothly graded, luminous sky",
+      "Use precise, hushed paint with crisp foreground incident dissolving into mist, fog, or a pale distant horizon",
     composition: {
       architecture:
-        "Set the architecture within an expansive landscape — distant towers, temples or ruins glimpsed across valleys and rivers, the eye led from a detailed foreground through middle ground to a luminous horizon",
+        "Place ruins, a church, or a distant city beyond weather, seen from a still vantage where architecture feels like a spiritual destination",
       figure:
-        "Keep the figure small within a grand vista, its presence measuring the immensity of the land and suggesting pilgrimage or contemplation",
+        "Keep a solitary figure small and often seen from behind, looking out so the landscape becomes an inward journey",
       nature:
-        "Open a panoramic prospect of mountains, valleys, rivers and forest, organised through a strong foreground, middle ground and far distance",
+        "Open onto fog, fir forest, moonlit water, or a sea of cloud, with a rocky or wooded foreground measuring the distance",
       general:
-        "Compose it as an expansive vista with a detailed foreground, a broad middle ground and a luminous, deeply receding distance",
+        "Compose it as a contemplative vista: a clear foreground, a veiled middle distance, and a horizon that feels both near and unreachable",
     },
     lighting:
-      "Let golden or celestial light break through cloud — storm light, dawn or sunset moving across illuminated and shadowed terrain",
+      "Use cool dawn, dusk, moonlight, or a thin gold horizon beyond mist rather than explosive spectacle",
     palette:
-      "Use forest green, earthy brown, golden amber, atmospheric blue, storm grey, ivory cloud and autumnal orange",
+      "Use slate blue, fog grey, pine green, earth brown, ivory mist, and a restrained rose or gold horizon",
     treatment:
-      "Give the landscape moral weight and grandeur rather than mere scenery; keep human presence secondary, marking scale and transience",
+      "Keep human presence secondary and inward; let scale, weather, and solitude carry the feeling",
     atmosphere:
-      "The mood should be Romantic and contemplative, sublime, majestic and quietly elegiac",
+      "The mood should be Romantic, contemplative, reverent, and quietly sublime",
   },
 };
 

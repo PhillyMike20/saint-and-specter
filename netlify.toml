@@ -5,6 +5,26 @@
   publish = "dist"
 
 [[redirects]]
+  from = "/exhibitions"
+  to = "/series"
+  status = 301
+
+[[redirects]]
+  from = "/exhibitions/*"
+  to = "/series"
+  status = 301
+
+[[redirects]]
+  from = "/archive"
+  to = "/"
+  status = 301
+
+[[redirects]]
+  from = "/about"
+  to = "/"
+  status = 301
+
+[[redirects]]
   from = "/*"
   to = "/index.html"
   status = 200

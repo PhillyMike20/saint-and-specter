@@ -30,13 +30,13 @@ export function FilmsPage() {
       <PageHeader
         eyebrow="Cinema Catalog"
         title="The Films"
-        intro="Twenty published shorts from Saint & Specter. Filter by series or form, then open a film for its full caption, runtime, and watch link."
+        intro={`${films.length} published shorts from Saint & Specter. Filter by series or form, then open a film for its caption, runtime, watch link, and director’s notes.`}
       />
 
       <section className="mx-auto max-w-7xl px-6 pt-8 pb-20">
         <div className="flex flex-col gap-6">
           <div>
-            <p className="tracked text-center text-[0.52rem] text-gold/70">Series</p>
+            <p className="tracked text-center text-sm text-gold">Series</p>
             <div className="mt-4 flex flex-wrap justify-center gap-2">
               <FilterChip active={series === "all"} onClick={() => setSeries("all")}>
                 All Series
@@ -53,7 +53,7 @@ export function FilmsPage() {
             </div>
           </div>
           <div>
-            <p className="tracked text-center text-[0.52rem] text-gold/70">Form</p>
+            <p className="tracked text-center text-sm text-gold">Form</p>
             <div className="mt-4 flex flex-wrap justify-center gap-2">
               {kinds.map((value) => (
                 <FilterChip
@@ -68,7 +68,7 @@ export function FilmsPage() {
           </div>
         </div>
 
-        <p className="mt-10 text-center font-body text-sm text-muted">
+        <p className="mt-10 text-center font-body text-base text-muted">
           {visible.length} {visible.length === 1 ? "film" : "films"}
         </p>
 
@@ -95,10 +95,10 @@ function FilterChip({
     <button
       type="button"
       onClick={onClick}
-      className={`tracked border px-4 py-2 text-[0.5rem] transition ${
+      className={`tracked min-h-11 border px-4 py-2 text-xs transition ${
         active
-          ? "border-gold/70 text-gold-bright"
-          : "border-gold/20 text-gold/60 hover:border-gold/45 hover:text-gold"
+          ? "border-gold bg-gold/15 text-gold-bright"
+          : "border-line text-gold hover:border-gold hover:text-gold-bright"
       }`}
     >
       {children}
