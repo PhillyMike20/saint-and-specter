@@ -1,0 +1,228 @@
+export interface WorldPlate {
+  id: string;
+  src: string;
+  alt: string;
+  title: string;
+  caption: string;
+  width: number;
+  height: number;
+}
+
+export interface WorldLink {
+  label: string;
+  href: string;
+  emphasis: "button" | "subtle";
+}
+
+export interface OriginalWorld {
+  id: string;
+  number: string;
+  jumpLabel: string;
+  title: string;
+  status: string;
+  link?: WorldLink;
+  overview: string[];
+  processNote?: {
+    heading: string;
+    paragraphs: string[];
+  };
+  showcaseLabel: string;
+  plates: WorldPlate[];
+  pendingNote?: string;
+}
+
+export const worldsPage = {
+  eyebrow: "ORIGINAL IP & VISUAL DEVELOPMENT",
+  title: "ORIGINAL WORLDS",
+  intro:
+    "Michael Stirm II’s original worlds and intellectual properties, gathered here across published verse, mythological worldbuilding, cinematic visual development, and autobiographical graphic storytelling. Each section is a distinct body of work: a founding-era myth in development, a collaborative fantasy cosmology, and a graphic memoir drawn from letters written in Rome.",
+} as const;
+
+export const originalWorlds: OriginalWorld[] = [
+  {
+    id: "call-of-liberty",
+    number: "I",
+    jumpLabel: "I. The Call of Liberty",
+    title: "The Call of Liberty",
+    status: "Published Book · Cinematic Treatment in Development",
+    link: {
+      label: "Visit thecallofliberty.com ↗",
+      href: "https://thecallofliberty.com/",
+      emphasis: "button",
+    },
+    overview: [
+      "A mythological reimagining of the early United States, originally published as the epic-verse children’s book The Call of Liberty: George Washington’s Epic Journey (ages 7–12, inspired by Homer, Virgil, and Michael’s semester studying Roman mythology and art in Rome).",
+      "Currently in development as a mature, cinematic treatment, expanding the founding era into a mythic drama guided by classical archetypes such as Libertas, Roman goddess of liberty, as unseen patron and protector.",
+    ],
+    showcaseLabel: "Visual Development",
+    plates: [
+      {
+        id: "call-of-liberty-washington",
+        src: "/media/worlds/call-of-liberty-washington.jpg",
+        alt: "Character sheet for George Washington in The Call of Liberty, showing portrait, profile, back view, costume details, and Libertas as patron and protector",
+        title: "George Washington — Character Sheet",
+        caption: "George Washington — Character Sheet",
+        width: 1639,
+        height: 2048,
+      },
+      {
+        id: "call-of-liberty-libertas",
+        src: "/media/worlds/call-of-liberty-libertas.jpg",
+        alt: "Character sheet for Libertas, Roman Goddess of Liberty, Patron and Protector, holding a torch beside an eagle and a stone inscribed Duty, Honor, Liberty",
+        title: "Libertas — Roman Goddess of Liberty, Patron & Protector",
+        caption: "Libertas — Roman Goddess of Liberty, Patron & Protector",
+        width: 683,
+        height: 1024,
+      },
+    ],
+  },
+  {
+    id: "world-of-awe",
+    number: "II",
+    jumpLabel: "II. The World of Awe",
+    title: "The World of Awe",
+    status: "Original Fantasy World · Co-Created with Melody Stirm · In Development",
+    link: {
+      label: "First Glimpse on X ↗",
+      href: "https://x.com/SaintandSpecter/status/2122166952822989081",
+      emphasis: "subtle",
+    },
+    overview: [
+      "Built collaboratively by Michael and his wife Melody, The World of Awe is an original fantasy world born from music and love, where light and darkness struggle across the ages.",
+      "The World of Awe is a working title. These five plates represent a first glimpse of its foundational mythology.",
+    ],
+    showcaseLabel: "Mythology Plates",
+    plates: [
+      {
+        id: "world-of-awe-01",
+        src: "/media/worlds/world-of-awe-01.jpg",
+        alt: "Foundational mythology plate for The World of Awe, with celestial figures above a world of light, ruins, and the six pillars of the cosmology",
+        title: "The World of Awe",
+        caption: "Plate I — The World of Awe",
+        width: 1199,
+        height: 1312,
+      },
+      {
+        id: "world-of-awe-02",
+        src: "/media/worlds/world-of-awe-02.jpg",
+        alt: "Mythology plate of Awe, the Eternal Source, shown as a radiant figure of light and love above a waterfall landscape",
+        title: "Awe — The Eternal Source",
+        caption: "Plate II — Awe, the Eternal Source",
+        width: 1199,
+        height: 1312,
+      },
+      {
+        id: "world-of-awe-03",
+        src: "/media/worlds/world-of-awe-03.jpg",
+        alt: "Mythology plate of The First Song, showing two aspects of Awe singing the universe into existence",
+        title: "The First Song",
+        caption: "Plate III — The First Song",
+        width: 1199,
+        height: 1312,
+      },
+      {
+        id: "world-of-awe-04",
+        src: "/media/worlds/world-of-awe-04.jpg",
+        alt: "Character plate for Melody, Guardian of the Dawn, with staff, Simorgh, turnaround views, abilities, and symbols",
+        title: "Melody — Guardian of the Dawn",
+        caption: "Plate IV — Melody, Guardian of the Dawn",
+        width: 1199,
+        height: 1312,
+      },
+      {
+        id: "world-of-awe-05",
+        src: "/media/worlds/world-of-awe-05.jpg",
+        alt: "Mythology plate of the six foundational pillars of The World of Awe, from the eternal struggle of light and shadow to free will, sacrifice, and hope",
+        title: "The Six Foundational Pillars",
+        caption: "Plate V — The Six Foundational Pillars",
+        width: 1199,
+        height: 1312,
+      },
+    ],
+  },
+  {
+    id: "rome-spring-2008",
+    number: "III",
+    jumpLabel: "III. Rome — Spring 2008",
+    title: "Rome — Spring 2008: A Study Abroad in Thirteen Emails",
+    status:
+      "Autobiographical Graphic Memoir · Work in Progress (7 of 13 Pages Completed)",
+    overview: [
+      "Rome — Spring 2008: A Study Abroad in Thirteen Emails is an autobiographical graphic memoir transforming thirteen original emails Michael sent to his family while studying abroad at the American University of Rome into a short, illustrated graphic novel. Drawing upon original 2008 correspondence and personal photographs, it documents traveling through Europe, exploring Rome’s cultural and historical treasures, navigating university life, and the personal growth of living abroad at twenty-one—preserving the authenticity, humor, and youthful perspective of the original letters.",
+    ],
+    processNote: {
+      heading: "Creative Process & Technology Stack",
+      paragraphs: [
+        "Human-led, AI-assisted collaboration. Michael serves as author, creative director, and editor, working with ChatGPT as collaborative storyboard artist, visual designer, and production assistant alongside OpenAI’s integrated image-generation and image-editing capabilities.",
+        "For each email, he maps the narrative arc, builds a panel-by-panel storyboard, selects text from digitized original emails, supplies archival 2008 photographs and location references, maintains a semi-realistic painterly visual style bible across all thirteen pages, and directs iterative revisions for character likeness, historical accuracy, narrative authenticity, and visual continuity.",
+      ],
+    },
+    showcaseLabel: "Completed Pages · Emails 1–7 of 13",
+    plates: [
+      {
+        id: "rome-email-01",
+        src: "/media/worlds/rome-email-01.jpg",
+        alt: "Graphic memoir page for Email 1 of 13, Rome: First Week in Rome, showing Michael’s first days studying abroad",
+        title: "Email 1 of 13 — Rome: First Week in Rome",
+        caption: "Email 1 of 13 — Rome: First Week in Rome",
+        width: 1024,
+        height: 1536,
+      },
+      {
+        id: "rome-email-02",
+        src: "/media/worlds/rome-email-02.jpg",
+        alt: "Graphic memoir page for Email 2 of 13, Rome: Campo di Fiori, Pantheon and Dan’s 21st",
+        title: "Email 2 of 13 — Rome: Campo di Fiori, Pantheon & Dan’s 21st",
+        caption: "Email 2 of 13 — Rome: Campo di Fiori, Pantheon & Dan’s 21st",
+        width: 1024,
+        height: 1536,
+      },
+      {
+        id: "rome-email-03",
+        src: "/media/worlds/rome-email-03.jpg",
+        alt: "Graphic memoir page for Email 3 of 13, Venice: Carnevale",
+        title: "Email 3 of 13 — Venice: Carnevale",
+        caption: "Email 3 of 13 — Venice: Carnevale",
+        width: 1024,
+        height: 1536,
+      },
+      {
+        id: "rome-email-04",
+        src: "/media/worlds/rome-email-04.jpg",
+        alt: "Graphic memoir page for Email 4 of 13, Interlaken: Paragliding and Zurich",
+        title: "Email 4 of 13 — Interlaken: Paragliding & Zurich",
+        caption: "Email 4 of 13 — Interlaken: Paragliding & Zurich",
+        width: 1024,
+        height: 1536,
+      },
+      {
+        id: "rome-email-05",
+        src: "/media/worlds/rome-email-05.jpg",
+        alt: "Graphic memoir page for Email 5 of 13, Munich: Strong Beer Festival, Dachau and Hofbräuhaus",
+        title: "Email 5 of 13 — Munich: Strong Beer Festival, Dachau & Hofbräuhaus",
+        caption: "Email 5 of 13 — Munich: Strong Beer Festival, Dachau & Hofbräuhaus",
+        width: 1024,
+        height: 1536,
+      },
+      {
+        id: "rome-email-06",
+        src: "/media/worlds/rome-email-06.jpg",
+        alt: "Graphic memoir page for Email 6 of 13, 21 in Rome: 21st Birthday and Cooking Lesson",
+        title: "Email 6 of 13 — 21 in Rome: 21st Birthday & Cooking Lesson",
+        caption: "Email 6 of 13 — 21 in Rome: 21st Birthday & Cooking Lesson",
+        width: 1024,
+        height: 1536,
+      },
+      {
+        id: "rome-email-07",
+        src: "/media/worlds/rome-email-07.jpg",
+        alt: "Graphic memoir page for Email 7 of 13, Rome: Angels and Demons Tour and Vatican Museums",
+        title: "Email 7 of 13 — Rome: Angels & Demons Tour & Vatican Museums",
+        caption: "Email 7 of 13 — Rome: Angels & Demons Tour & Vatican Museums",
+        width: 1024,
+        height: 1536,
+      },
+    ],
+    pendingNote: "Emails 8–13 — In Production",
+  },
+];

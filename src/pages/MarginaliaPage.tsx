@@ -79,7 +79,7 @@ export function MarginaliaPage() {
                     src={essay.featuredImage}
                     alt={essay.featuredImageAlt ?? essay.title}
                     loading="lazy"
-                    className="aspect-[16/9] w-full object-cover opacity-80 transition-opacity duration-[1200ms] group-hover:opacity-100"
+                    className="aspect-[1638/960] w-full object-cover opacity-80 transition-opacity duration-[1200ms] group-hover:opacity-100"
                   />
                 )}
               </Link>
