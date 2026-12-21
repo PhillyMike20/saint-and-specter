@@ -274,6 +274,17 @@ export function PortfolioPage() {
               key={group.id}
               className="border border-line bg-obsidian-raised p-7"
             >
+              <div className="mb-5 overflow-hidden border border-line/60 bg-obsidian">
+                <img
+                  src={group.image}
+                  alt={group.imageAlt}
+                  loading="lazy"
+                  decoding="async"
+                  width={1280}
+                  height={720}
+                  className="aspect-video w-full object-cover"
+                />
+              </div>
               <h3 className="font-display text-xl tracking-[0.06em] text-ivory uppercase">
                 {group.title}
               </h3>

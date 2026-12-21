@@ -6,6 +6,8 @@ export interface InfluenceGroup {
   title: string;
   note: string;
   works: string[];
+  image: string;
+  imageAlt: string;
   leafSlug?: string;
   leafLabel?: string;
 }
@@ -16,6 +18,9 @@ export const influenceGroups: InfluenceGroup[] = [
     title: "Mike Flanagan — Make the Haunting Matter",
     note: "Michael’s explicitly named favorite horror director. The supernatural belongs to what a character is already carrying.",
     works: ["Midnight Mass", "The Haunting of Hill House", "Doctor Sleep"],
+    image: "/media/influences/flanagan.jpg",
+    imageAlt:
+      "Ink-and-gold engraving of a candlelit woman writing at a window while a pale face watches from the dark, and a moonlit church mirrored on still water",
     leafSlug: "making-the-haunting-matter",
     leafLabel: "Read Leaf VI",
   },
@@ -30,6 +35,9 @@ export const influenceGroups: InfluenceGroup[] = [
       "Wrong Turn",
       "Antlers",
     ],
+    image: "/media/influences/folk-horror.jpg",
+    imageAlt:
+      "Ink-and-gold engraving of a cloaked figure approaching a towering wicker stag among standing stones at sunset",
     leafSlug: "making-the-haunting-matter",
     leafLabel: "Read Leaf VI",
   },
@@ -44,6 +52,9 @@ export const influenceGroups: InfluenceGroup[] = [
       "Hellraiser",
       "As Above, So Below",
     ],
+    image: "/media/influences/bargains.jpg",
+    imageAlt:
+      "Ink-and-gold engraving of a hooded figure kneeling with a lantern before an ornate gold box, a root-demon looming over a graveyard stair",
     leafSlug: "what-moves-when-you-look-away",
     leafLabel: "Read Leaf VII",
   },
@@ -61,6 +72,9 @@ export const influenceGroups: InfluenceGroup[] = [
       "V/H/S",
       "They",
     ],
+    image: "/media/influences/unobserved.jpg",
+    imageAlt:
+      "Ink-and-gold engraving of a camera aimed down a haunted hallway, a pale figure in a doorway, and a dark shape crouched above the stairs",
     leafSlug: "what-moves-when-you-look-away",
     leafLabel: "Read Leaf VII",
   },
@@ -69,6 +83,9 @@ export const influenceGroups: InfluenceGroup[] = [
     title: "Faces, Scale & Helplessness",
     note: "Who is allowed to see the horror, and the helplessness of standing before an intelligence that does not need to hurry.",
     works: ["Smile 2", "The Fourth Kind", "The Grudge (2004)", "It (2017)"],
+    image: "/media/influences/faces-scale.jpg",
+    imageAlt:
+      "Ink-and-gold engraving of a lone figure standing in a flooded stone hall beneath a vast, swirling storm-face of clouds",
     leafSlug: "what-moves-when-you-look-away",
     leafLabel: "Read Leaf VII",
   },
@@ -84,6 +101,9 @@ export const influenceGroups: InfluenceGroup[] = [
       "Longlegs",
       "Freddy vs. Jason",
     ],
+    image: "/media/influences/pitiable-spectacle.jpg",
+    imageAlt:
+      "Ink-and-gold engraving of a chained, hooded figure huddled beside a candle while a masked figure with a knife stands over them in a ruined hall",
     leafSlug: "cosmic-horror-the-sublime-and-pitiable-monsters",
     leafLabel: "Read Leaf III",
   },
