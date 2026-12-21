@@ -23,7 +23,16 @@
     "thumbnail": "/media/films/2134718061714522405.jpg",
     "status": "published",
     "note": "Lead portfolio piece. 28s, December 2026.",
-    "identification": "H. P. Lovecraft literary adaptation"
+    "identification": "H. P. Lovecraft literary adaptation",
+    "archivalArtifacts": [
+      {
+        "kind": "conceptArt",
+        "src": "/media/artifacts/field-notes-004-colour-out-of-space-journal-page.jpg",
+        "alt": "Illustrated field notes journal page, Field Notes No. 004: The Colour Out of Space",
+        "title": "Original Fathomless Friday Journal Page — Field Notes No. 004: The Colour Out of Space",
+        "directorNote": "This is Field Notes No. 004, posted as a Fathomless Friday entry on November 13, 2026: “In 1882, something fell from the stars near Arkham. It poisoned the land, drained the living, and vanished into the heavens… Or is the Colour still feeding beneath the Blasted Heath?” It was shown again on November 27, 2026 among the first five entries of the fictional journal presented as “Field Notes from Beyond the Veil.”"
+      }
+    ]
   },
   {
     "id": "2133591086480183674",
@@ -108,7 +117,16 @@
     },
     "thumbnail": "/media/films/2131456325938827716.jpg",
     "status": "published",
-    "identification": "H. P. Lovecraft literary adaptation"
+    "identification": "H. P. Lovecraft literary adaptation",
+    "archivalArtifacts": [
+      {
+        "kind": "conceptArt",
+        "src": "/media/artifacts/field-notes-003-cthulhu-journal-page.jpg",
+        "alt": "Illustrated field notes journal page, Field Notes No. 003: Cthulhu, The Dreamer Beneath R’lyeh",
+        "title": "Original Field Notes Journal Page — No. 003: Cthulhu",
+        "directorNote": "On December 11, 2026, Michael shared this page in a reply to this film as “From the journal of Dr. Elias R. Wakeley: Field Notes No. 003 — Cthulhu: The Dreamer Beneath R’lyeh. The corresponding illustrated journal entry.” It is the same journal entry first posted as Fathomless Friday | Field Notes No. 003: Cthulhu on November 6, 2026."
+      }
+    ]
   },
   {
     "id": "2131133743381516782",
@@ -159,7 +177,16 @@
     },
     "thumbnail": "/media/films/2130759182970470462.jpg",
     "status": "published",
-    "identification": "Persian mythology adaptation"
+    "identification": "Persian mythology adaptation",
+    "archivalArtifacts": [
+      {
+        "kind": "conceptArt",
+        "src": "/media/artifacts/codex-draconis-azi-dahaka-bestiary-page.jpg",
+        "alt": "Illustrated Codex Draconis bestiary page for Aži Dahāka, the Dragon of Darkness, with studies of the three-headed serpent and the serpent-crowned king Zahhāk",
+        "title": "Original Dragon Day Bestiary Page — Aži Dahāka",
+        "directorNote": "This is the illustrated bestiary page for Aži Dahāka, the Dragon of Darkness, first posted as a Dragon Day entry on December 2, 2026. On December 9, 2026, Michael shared it again in a reply to this film, calling it “the corresponding illustrated bestiary entry for Aži Dahāka” and “the illustrated legend that inspired the film.”"
+      }
+    ]
   },
   {
     "id": "2129355556972298546",
@@ -184,7 +211,16 @@
     },
     "thumbnail": "/media/films/2129355556972298546.jpg",
     "status": "published",
-    "identification": "Robert W. Chambers literary adaptation"
+    "identification": "Robert W. Chambers literary adaptation",
+    "archivalArtifacts": [
+      {
+        "kind": "conceptArt",
+        "src": "/media/artifacts/field-notes-002-king-in-yellow-journal-page.jpg",
+        "alt": "Illustrated field notes journal page, Field Notes No. 002: The King in Yellow",
+        "title": "Original Fathomless Friday Journal Page — Field Notes No. 002: The King in Yellow",
+        "directorNote": "This is Field Notes No. 002: The King in Yellow, first posted as a Fathomless Friday entry on October 30, 2026. On December 5, 2026, Michael shared it again in a reply to this film as “the illustrated field notes accompanying Entry II — The King in Yellow: The Forbidden Play,” with the scholar’s observations of Carcosa, the Yellow Sign, and the mysterious figure that haunts his visions."
+      }
+    ]
   },
   {
     "id": "2129047215830098013",
@@ -263,7 +299,37 @@
     "thumbnail": "/media/films/2128297704686281001.jpg",
     "status": "published",
     "note": "Pinned post.",
-    "identification": "Original series launch"
+    "identification": "Original series launch",
+    "archivalArtifacts": [
+      {
+        "kind": "conceptArt",
+        "src": "/media/artifacts/codex-draconis-azi-dahaka-bestiary-page.jpg",
+        "alt": "Illustrated dragon bestiary page for Aži Dahāka, the Dragon of Darkness",
+        "title": "Original Dragon Day Bestiary Page — Aži Dahāka",
+        "directorNote": "This illustrated bestiary page for Aži Dahāka, the Dragon of Darkness, was first posted as a Dragon Day entry on December 2, 2026. Michael included it in the glimpse of the illustrated bestiary that inspired CODEX DRACONIS: Of Scale and Shadow, shared alongside the series launch."
+      },
+      {
+        "kind": "conceptArt",
+        "src": "/media/artifacts/dragon-day-ancalagon-the-black-bestiary-page.jpg",
+        "alt": "Illustrated Dragon Day bestiary page for Ancalagon the Black",
+        "title": "Original Dragon Day Bestiary Page — Ancalagon the Black",
+        "directorNote": "This illustrated bestiary page for Ancalagon the Black was first posted as a Dragon Day entry on October 28, 2026. Michael included it in the glimpse of the illustrated bestiary that inspired CODEX DRACONIS: Of Scale and Shadow, shared alongside the series launch."
+      },
+      {
+        "kind": "conceptArt",
+        "src": "/media/artifacts/dragon-day-zmey-gorynych-bestiary-page.jpg",
+        "alt": "Illustrated Dragon Day bestiary page for Zmey Gorynych",
+        "title": "Original Dragon Day Bestiary Page — Zmey Gorynych",
+        "directorNote": "This illustrated bestiary page for Zmey Gorynych, the three-headed dragon of Slavic folklore, was first posted as a Dragon Day entry on November 11, 2026. Michael included it in the glimpse of the illustrated bestiary that inspired CODEX DRACONIS: Of Scale and Shadow, shared alongside the series launch."
+      },
+      {
+        "kind": "conceptArt",
+        "src": "/media/artifacts/dragon-day-scatha-the-worm-bestiary-page.jpg",
+        "alt": "Illustrated Dragon Day bestiary page for Scatha the Worm",
+        "title": "Original Dragon Day Bestiary Page — Scatha the Worm",
+        "directorNote": "This illustrated bestiary page for Scatha the Worm was first posted as a Dragon Day entry on November 25, 2026. Michael included it in the glimpse of the illustrated bestiary that inspired CODEX DRACONIS: Of Scale and Shadow, shared alongside the series launch."
+      }
+    ]
   },
   {
     "id": "2127792703970680858",
@@ -288,7 +354,16 @@
     },
     "thumbnail": "/media/films/2127792703970680858.jpg",
     "status": "published",
-    "identification": "H. P. Lovecraft literary adaptation"
+    "identification": "H. P. Lovecraft literary adaptation",
+    "archivalArtifacts": [
+      {
+        "kind": "conceptArt",
+        "src": "/media/artifacts/field-notes-001-yog-sothoth-journal-page.jpg",
+        "alt": "Illustrated field notes journal page, Field Notes No. 001: Yog-Sothoth",
+        "title": "Original Fathomless Friday Journal Page — Field Notes No. 001: Yog-Sothoth",
+        "directorNote": "This is Field Notes No. 001: Yog-Sothoth, first posted as a Fathomless Friday entry on October 23, 2026. On December 1, 2026, Michael shared it again in a reply to this film as “From the private journal of Dr. Elias R. Wakeley, dated May 14, 1928. The illustrated field notes that inspired the first episode of FIELD NOTES FROM BEYOND THE VEIL.”"
+      }
+    ]
   },
   {
     "id": "2126543295140503657",
@@ -314,7 +389,44 @@
     "thumbnail": "/media/films/2126543295140503657.jpg",
     "status": "published",
     "note": "Launch post from Nov 28, before the Dec 1–18 audit window.",
-    "identification": "Original series introduction"
+    "identification": "Original series introduction",
+    "archivalArtifacts": [
+      {
+        "kind": "conceptArt",
+        "src": "/media/artifacts/field-notes-001-yog-sothoth-journal-page.jpg",
+        "alt": "Illustrated field notes journal page, Field Notes No. 001: Yog-Sothoth",
+        "title": "Original Fathomless Friday Journal Page — Field Notes No. 001: Yog-Sothoth",
+        "directorNote": "This is Field Notes No. 001: Yog-Sothoth, posted as a Fathomless Friday entry on October 23, 2026. It was shown again on November 27, 2026 among “the first five entries from a fictional journal belonging to an investigator of the inexplicable,” under the heading “Field Notes from Beyond the Veil.”"
+      },
+      {
+        "kind": "conceptArt",
+        "src": "/media/artifacts/field-notes-002-king-in-yellow-journal-page.jpg",
+        "alt": "Illustrated field notes journal page, Field Notes No. 002: The King in Yellow",
+        "title": "Original Fathomless Friday Journal Page — Field Notes No. 002: The King in Yellow",
+        "directorNote": "This is Field Notes No. 002: The King in Yellow, posted as a Fathomless Friday entry on October 30, 2026. It was shown again on November 27, 2026 among “the first five entries from a fictional journal belonging to an investigator of the inexplicable,” under the heading “Field Notes from Beyond the Veil.”"
+      },
+      {
+        "kind": "conceptArt",
+        "src": "/media/artifacts/field-notes-003-cthulhu-journal-page.jpg",
+        "alt": "Illustrated field notes journal page, Field Notes No. 003: Cthulhu",
+        "title": "Original Fathomless Friday Journal Page — Field Notes No. 003: Cthulhu",
+        "directorNote": "This is Field Notes No. 003: Cthulhu, posted as a Fathomless Friday entry on November 6, 2026. It was shown again on November 27, 2026 among “the first five entries from a fictional journal belonging to an investigator of the inexplicable,” under the heading “Field Notes from Beyond the Veil.”"
+      },
+      {
+        "kind": "conceptArt",
+        "src": "/media/artifacts/field-notes-004-colour-out-of-space-journal-page.jpg",
+        "alt": "Illustrated field notes journal page, Field Notes No. 004: The Colour Out of Space",
+        "title": "Original Fathomless Friday Journal Page — Field Notes No. 004: The Colour Out of Space",
+        "directorNote": "This is Field Notes No. 004, posted as a Fathomless Friday entry on November 13, 2026, about something that fell from the stars near Arkham in 1882 and the Colour still feeding beneath the Blasted Heath. It was shown again on November 27, 2026 among “the first five entries from a fictional journal belonging to an investigator of the inexplicable,” under the heading “Field Notes from Beyond the Veil.”"
+      },
+      {
+        "kind": "conceptArt",
+        "src": "/media/artifacts/field-notes-sasquatch-journal-page.jpg",
+        "alt": "Illustrated field notes journal page, The Sasquatch",
+        "title": "Original Fathomless Friday Journal Page — The Sasquatch",
+        "directorNote": "This illustrated journal page for The Sasquatch was posted as a Fathomless Friday entry on November 20, 2026. It was shown again on November 27, 2026 as the fifth of “the first five entries from a fictional journal belonging to an investigator of the inexplicable,” under the heading “Field Notes from Beyond the Veil,” which described it as “a metaphysical reimagining of the Sasquatch.”"
+      }
+    ]
   },
   {
     "id": "2117715182382444720",

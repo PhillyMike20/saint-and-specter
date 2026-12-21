@@ -7,28 +7,67 @@ interface ArchivalArtifactsProps {
 }
 
 export function ArchivalArtifacts({ artifacts }: ArchivalArtifactsProps) {
+  const isMultiPlate = artifacts.length > 1;
+  const hasOddTrailingPlate = isMultiPlate && artifacts.length % 2 === 1;
+
   return (
-    <div className="space-y-16">
-      {artifacts.map((artifact) => (
-        <ArchivalArtifactPlate key={artifact.src} artifact={artifact} />
-      ))}
+    <div
+      className={
+        isMultiPlate
+          ? "grid grid-cols-1 gap-12 md:grid-cols-2 md:gap-x-8 md:gap-y-14"
+          : "space-y-16"
+      }
+    >
+      {artifacts.map((artifact, index) => {
+        const isTrailingOddPlate =
+          hasOddTrailingPlate && index === artifacts.length - 1;
+
+        return (
+          <ArchivalArtifactPlate
+            key={`${artifact.src}-${artifact.title}`}
+            artifact={artifact}
+            compact={isMultiPlate}
+            className={
+              isTrailingOddPlate
+                ? "md:col-span-2 md:mx-auto md:w-full md:max-w-[calc(50%-1rem)]"
+                : undefined
+            }
+          />
+        );
+      })}
     </div>
   );
 }
 
-function ArchivalArtifactPlate({ artifact }: { artifact: FilmArchivalArtifact }) {
+function ArchivalArtifactPlate({
+  artifact,
+  compact = false,
+  className,
+}: {
+  artifact: FilmArchivalArtifact;
+  compact?: boolean;
+  className?: string;
+}) {
   const [isLightboxOpen, setIsLightboxOpen] = useState(false);
   const handleCloseLightbox = useCallback(() => {
     setIsLightboxOpen(false);
   }, []);
 
   return (
-    <article>
+    <article className={className}>
       <p className="tracked text-sm text-gold">Archival Plate</p>
-      <h2 className="silver-text mt-4 font-display text-2xl tracking-[0.08em] uppercase">
+      <h2
+        className={`silver-text mt-4 font-display tracking-[0.08em] uppercase ${
+          compact ? "text-xl sm:text-2xl" : "text-2xl"
+        }`}
+      >
         {artifact.title}
       </h2>
-      <p className="mt-5 font-serif text-xl leading-relaxed text-ivory italic">
+      <p
+        className={`mt-5 font-serif leading-relaxed text-ivory italic ${
+          compact ? "text-lg sm:text-xl" : "text-xl"
+        }`}
+      >
         {artifact.directorNote}
       </p>
 
