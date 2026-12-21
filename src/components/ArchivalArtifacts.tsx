@@ -54,22 +54,24 @@ function ArchivalArtifactPlate({
   }, []);
 
   return (
-    <article className={className}>
-      <p className="tracked text-sm text-gold">Archival Plate</p>
-      <h2
-        className={`silver-text mt-4 font-display tracking-[0.08em] uppercase ${
-          compact ? "text-xl sm:text-2xl" : "text-2xl"
-        }`}
-      >
-        {artifact.title}
-      </h2>
-      <p
-        className={`mt-5 font-serif leading-relaxed text-ivory italic ${
-          compact ? "text-lg sm:text-xl" : "text-xl"
-        }`}
-      >
-        {artifact.directorNote}
-      </p>
+    <article className={`flex h-full flex-col ${className ?? ""}`.trim()}>
+      <div className={compact ? "md:flex-1" : undefined}>
+        <p className="tracked text-sm text-gold">Archival Plate</p>
+        <h2
+          className={`silver-text mt-4 font-display tracking-[0.08em] uppercase ${
+            compact ? "text-xl sm:text-2xl" : "text-2xl"
+          }`}
+        >
+          {artifact.title}
+        </h2>
+        <p
+          className={`mt-5 font-serif leading-relaxed text-ivory italic ${
+            compact ? "text-lg sm:text-xl" : "text-xl"
+          }`}
+        >
+          {artifact.directorNote}
+        </p>
+      </div>
 
       <figure className="plate mt-8 overflow-hidden bg-charcoal">
         <button
