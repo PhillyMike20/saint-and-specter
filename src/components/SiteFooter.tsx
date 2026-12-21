@@ -16,6 +16,7 @@ const columns = [
     links: [
       { label: "Marginalia", to: "/marginalia" },
       { label: "Old Masters AI", to: "/old-masters-ai" },
+      { label: "Contact", to: "/contact" },
     ],
   },
 ];

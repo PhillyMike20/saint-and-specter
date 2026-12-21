@@ -10,6 +10,7 @@ const nav = [
   { label: "Director’s Profile", to: "/portfolio" },
   { label: "Marginalia", to: "/marginalia" },
   { label: "Old Masters AI", to: "/old-masters-ai" },
+  { label: "Contact", to: "/contact" },
 ] as const;
 
 export function SiteHeader() {
@@ -39,14 +40,14 @@ export function SiteHeader() {
           </span>
         </Link>
 
-        <nav className="hidden items-center gap-0 xl:flex" aria-label="Main">
+        <nav className="hidden min-w-0 items-center gap-0 xl:flex" aria-label="Main">
           {nav.map((item) => (
             <NavLink
               key={item.to}
               to={item.to}
               end={item.to === "/"}
               className={({ isActive }) =>
-                `inline-flex min-h-11 items-center px-2.5 py-2 text-[0.95rem] font-medium tracking-wide transition-colors duration-300 ${
+                `inline-flex min-h-11 items-center whitespace-nowrap px-2 py-2 text-[0.9rem] font-medium tracking-wide transition-colors duration-300 2xl:px-2.5 2xl:text-[0.95rem] ${
                   isActive ? "text-gold-bright" : "text-silver hover:text-gold-bright"
                 }`
               }

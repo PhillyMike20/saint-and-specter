@@ -1,5 +1,6 @@
 import { BrowserRouter, Navigate, Route, Routes } from "react-router-dom";
 import { Layout } from "./components/Layout";
+import { ContactPage } from "./pages/ContactPage";
 import { EssayPage } from "./pages/EssayPage";
 import { FilmDetailPage } from "./pages/FilmDetailPage";
 import { FilmsPage } from "./pages/FilmsPage";
@@ -27,6 +28,7 @@ export function App() {
           <Route path="exhibitions/:slug" element={<Navigate to="/series" replace />} />
           <Route path="marginalia" element={<MarginaliaPage />} />
           <Route path="marginalia/:slug" element={<EssayPage />} />
+          <Route path="contact" element={<ContactPage />} />
           <Route path="archive" element={<Navigate to="/" replace />} />
           <Route path="about" element={<Navigate to="/" replace />} />
           <Route path="*" element={<NotFoundPage />} />
