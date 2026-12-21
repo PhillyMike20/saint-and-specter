@@ -173,12 +173,25 @@ export function PortfolioPage() {
         </header>
         <ol className="mt-12 space-y-5">
           {readingList.map((book, index) => (
-            <li key={book.title} className="border border-line bg-obsidian-raised px-6 py-5">
-              <p className="tracked text-xs text-gold">Book {index + 1}</p>
-              <p className="mt-2 font-display text-xl tracking-[0.06em] text-ivory uppercase">
-                {book.title}
-              </p>
-              <p className="mt-2 font-body text-base text-muted">{book.author}</p>
+            <li key={book.title}>
+              <a
+                href={book.amazonUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label={`View "${book.title}" on Amazon (opens in new tab)`}
+                className="group flex items-start justify-between gap-4 border border-line bg-obsidian-raised px-6 py-5 transition hover:border-gold"
+              >
+                <div>
+                  <p className="tracked text-xs text-gold">Book {index + 1}</p>
+                  <p className="mt-2 font-display text-xl tracking-[0.06em] text-ivory uppercase transition-colors group-hover:text-gold-bright">
+                    {book.title}
+                  </p>
+                  <p className="mt-2 font-body text-base text-muted">{book.author}</p>
+                </div>
+                <span className="tracked mt-1 shrink-0 text-xs text-gold transition-colors group-hover:text-gold-bright">
+                  Amazon ↗
+                </span>
+              </a>
             </li>
           ))}
         </ol>

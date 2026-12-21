@@ -338,10 +338,36 @@ export const directingShortlist = [
   },
 ];
 
-export const readingList = [
-  { title: "The Lord of the Rings", author: "J.R.R. Tolkien" },
-  { title: "Divine Comedy", author: "Dante Alighieri, illustrated by Gustave Doré" },
-  { title: "Frankenstein (1818 Text)", author: "Mary Shelley" },
-  { title: "The Complete Works of William Blake", author: "William Blake" },
-  { title: "Fairy Tales", author: "Hans Christian Andersen" },
+export interface ReadingListBook {
+  title: string;
+  author: string;
+  amazonUrl: string;
+}
+
+export const readingList: ReadingListBook[] = [
+  {
+    title: "The Lord of the Rings",
+    author: "J.R.R. Tolkien",
+    amazonUrl: "https://www.amazon.com/dp/0618640150",
+  },
+  {
+    title: "Divine Comedy",
+    author: "Dante Alighieri, illustrated by Gustave Doré",
+    amazonUrl: "https://www.amazon.com/dp/1398848743",
+  },
+  {
+    title: "Frankenstein (1818 Text)",
+    author: "Mary Shelley",
+    amazonUrl: "https://www.amazon.com/dp/0143131842",
+  },
+  {
+    title: "The Complete Works of William Blake",
+    author: "William Blake",
+    amazonUrl: "https://www.amazon.com/dp/0385152132",
+  },
+  {
+    title: "Fairy Tales",
+    author: "Hans Christian Andersen",
+    amazonUrl: "https://www.amazon.com/dp/0143039520",
+  },
 ];
