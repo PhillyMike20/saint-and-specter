@@ -1,6 +1,6 @@
 # Saint & Specter
 
-Film-first website for [saintandspecter.com](https://saintandspecter.com). Mythic Gothic Cinema: cinematic AI short films, flagship series, a directing portfolio, Old Masters AI, Marginalia, and support.
+Film-first website for [saintandspecter.com](https://saintandspecter.com). Mythic Gothic Cinema: cinematic AI short films, flagship series, a directing portfolio, a gallery of AI-assisted artworks, Old Masters AI, Marginalia, and support.
 
 ## Stack
 
@@ -32,7 +32,7 @@ Netlify settings are in `netlify.toml`:
 
 ## Media
 
-All images live under `public/media/`. Film thumbnails are stored locally in `public/media/films/`.
+All images live under `public/media/` and `public/gallery/`. Film thumbnails are stored locally in `public/media/films/`. Gallery artworks are listed in `src/data/gallery.ts`.
 
 WebP files that originally shipped with a `.png` extension are served as `.webp` so browsers receive the correct type:
 
