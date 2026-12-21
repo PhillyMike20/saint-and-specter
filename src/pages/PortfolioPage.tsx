@@ -149,6 +149,9 @@ export function PortfolioPage() {
                   <h3 className="mt-3 font-display text-2xl tracking-[0.06em] text-ivory uppercase group-hover:text-gold-bright">
                     {film.title}
                   </h3>
+                  {item.stats && (
+                    <p className="mt-3 tracked text-xs text-gold/90">{item.stats}</p>
+                  )}
                   {isFanTreatment(film) && film.identification && (
                     <p className="mt-3 font-body text-sm text-muted">{film.identification}</p>
                   )}
