@@ -1,9 +1,15 @@
+import { laterLeaves } from "./marginaliaLeaves";
+
 export type MarginaliaCategory =
   | "AI & the Image"
   | "Myth & Memory"
   | "Art & the Sacred"
   | "The Strange & Sublime"
-  | "Studio Notes";
+  | "Studio Notes"
+  | "Directorial Craft"
+  | "Philosophy"
+  | "Craft"
+  | "Cinematic Influences";
 
 export type EssayBlock =
   | { type: "paragraph"; text: string }
@@ -18,6 +24,8 @@ export interface Essay {
   slug: string;
   subtitle: string;
   category?: MarginaliaCategory;
+  /** Thematic tag shown on the index and article header */
+  thematicTag: string;
   author?: string;
   /** Display date, e.g. "September 2026" */
   publicationDate: string;
@@ -32,7 +40,7 @@ export interface Essay {
 }
 
 /**
- * Marginalia leaves, newest first in presentation but stored in publication order.
+ * Marginalia leaves, stored in publication order.
  * Add a new object here to publish a leaf — the landing page, the article
  * template and previous/next navigation all follow automatically.
  */
@@ -43,6 +51,7 @@ export const essays: Essay[] = [
     slug: "the-image-before-the-image",
     subtitle: "On imagination, intention, and AI-assisted creation",
     category: "AI & the Image",
+    thematicTag: "Imagination · Intention",
     author: "Michael Stirm II",
     publicationDate: "September 2026",
     readingTime: 7,
@@ -223,6 +232,7 @@ export const essays: Essay[] = [
       },
     ],
   },
+  ...laterLeaves,
 ];
 
 export const romanNumeral = (n: number): string => {
@@ -267,9 +277,9 @@ export const formatEssayDate = (value: string): string => {
     .toUpperCase();
 };
 
-/** Essays ordered for display: most recent essay number first. */
+/** Essays ordered for the journal index: Leaf I through the latest leaf. */
 export const essaysInReadingOrder = (): Essay[] =>
-  [...essays].sort((a, b) => b.essayNumber - a.essayNumber);
+  [...essays].sort((a, b) => a.essayNumber - b.essayNumber);
 
 export const getEssay = (slug: string): Essay | undefined =>
   essays.find((e) => e.slug === slug);

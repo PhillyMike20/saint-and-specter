@@ -122,8 +122,8 @@ export function HomePage() {
             Notes from the Edge
           </h2>
           <p className="mx-auto mt-5 max-w-sm font-body text-base leading-relaxed text-muted">
-            Essays on imagination, intention, and the image that exists before
-            the image.
+            A director’s journal: atmosphere, the Sublime, living images, and
+            the films that taught me how to look.
           </p>
         </Link>
       </section>

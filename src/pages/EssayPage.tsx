@@ -104,7 +104,7 @@ export function EssayPage() {
         <p className="tracked text-sm text-gold">Marginalia</p>
         <p className="tracked mt-4 text-xs text-muted">
           Leaf {romanNumeral(essay.essayNumber)}
-          {essay.category ? ` · ${essay.category}` : ""}
+          {` · ${essay.thematicTag}`}
         </p>
         <h1 className="silver-text mt-6 font-display text-3xl leading-tight tracking-[0.1em] uppercase sm:text-4xl">
           {essay.title}

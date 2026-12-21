@@ -2,6 +2,7 @@ import { Link, useParams } from "react-router-dom";
 import { DocumentTitle } from "../components/DocumentTitle";
 import { Divider, Star } from "../components/Ornament";
 import { getCraftNote } from "../data/craft";
+import { getRelatedCraft } from "../data/relatedCraft";
 import {
   filmSynopsis,
   filmYear,
@@ -27,6 +28,7 @@ export function FilmDetailPage() {
   }
 
   const craft = getCraftNote(film.id);
+  const related = getRelatedCraft(film.id);
 
   return (
     <main className="pb-24">
@@ -117,6 +119,44 @@ export function FilmDetailPage() {
               <CraftItem label="Sound Design" body={craft.sound} />
               <CraftItem label="Editing" body={craft.editing} />
             </dl>
+          </section>
+        </>
+      )}
+
+      {related && (
+        <>
+          <Divider className="mx-auto mt-14 max-w-3xl px-6" />
+          <section className="mx-auto mt-12 max-w-3xl px-6">
+            <p className="tracked text-sm text-gold">Related Craft &amp; Influences</p>
+            <h2 className="silver-text mt-4 font-display text-2xl tracking-[0.08em] uppercase">
+              Continue the Journal
+            </h2>
+            <p className="mt-4 font-body text-base leading-relaxed text-muted">
+              These Marginalia leaves and the director’s cinematic lineage sit
+              beside the craft of this film.
+            </p>
+            <ul className="mt-8 flex flex-wrap gap-3">
+              {related.leaves.map((item) => (
+                <li key={item.slug}>
+                  <Link
+                    to={`/marginalia/${item.slug}`}
+                    className="inline-flex min-h-11 items-center border border-line bg-obsidian-raised px-4 py-3 font-body text-sm text-ivory transition hover:border-gold hover:text-gold-bright"
+                  >
+                    {item.label}
+                  </Link>
+                </li>
+              ))}
+              {related.includeInfluences && (
+                <li>
+                  <Link
+                    to="/portfolio#cinematic-influences"
+                    className="inline-flex min-h-11 items-center border border-line bg-gold/15 px-4 py-3 font-body text-sm text-gold-bright transition hover:bg-gold/25"
+                  >
+                    Cinematic &amp; Horror Influences
+                  </Link>
+                </li>
+              )}
+            </ul>
           </section>
         </>
       )}
