@@ -127,6 +127,16 @@ export const originalWorlds: OriginalWorld[] = [
         width: 2048,
         height: 3072,
       },
+      {
+        id: "blackwell-lot-94",
+        src: "/media/worlds/auction-house-05.jpg",
+        alt: "Aged Blackwell Auction House catalogue page, Catalogue No. XII, October 1893: Lot 94, The Solstice Bell, recovered from a frozen abbey, showing a tarnished silver handbell with a frieze of hunting hounds and a cloaked rider beneath a rising moon, set on crimson velvet beside a candle, travel chest, and fragmentary abbey transcript in a moonlit Gothic ruin, with three detail sketches below.",
+        title: "LOT 94 — The Solstice Bell",
+        caption:
+          "LOT 94 — The Solstice Bell · Some bells summon prayer. Others, a more ancient company.",
+        width: 2048,
+        height: 3072,
+      },
     ],
   },
   {

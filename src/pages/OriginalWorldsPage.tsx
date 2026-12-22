@@ -103,7 +103,12 @@ function WorldSection({
   world: OriginalWorld;
   onOpenPlate: (plate: WorldPlate) => void;
 }) {
-  const pairedLayout = world.id === "call-of-liberty" || world.plates.length === 4;
+  // Catalogue plates stay two-up. An odd last lot is centered at the same
+  // width as the others, so five lots do not collapse into a ragged three-column row.
+  const pairedLayout =
+    world.id === "call-of-liberty" ||
+    world.id === "blackwell-auction-house" ||
+    world.plates.length === 4;
   const gridClass = pairedLayout
     ? "grid grid-cols-1 gap-8 md:grid-cols-2"
     : "grid grid-cols-1 gap-8 sm:grid-cols-2 lg:grid-cols-3";
@@ -159,13 +164,25 @@ function WorldSection({
       <div className="mt-12">
         <p className="tracked text-sm text-gold">{world.showcaseLabel}</p>
         <div className={`mt-6 ${gridClass}`}>
-          {world.plates.map((plate) => (
-            <WorldPlateCard
-              key={plate.id}
-              plate={plate}
-              onOpen={() => onOpenPlate(plate)}
-            />
-          ))}
+          {world.plates.map((plate, index) => {
+            const centerInPairedRow =
+              pairedLayout &&
+              world.plates.length % 2 === 1 &&
+              index === world.plates.length - 1;
+
+            return (
+              <WorldPlateCard
+                key={plate.id}
+                plate={plate}
+                className={
+                  centerInPairedRow
+                    ? "md:col-span-2 md:mx-auto md:w-[calc(50%-1rem)]"
+                    : undefined
+                }
+                onOpen={() => onOpenPlate(plate)}
+              />
+            );
+          })}
         </div>
         {world.pendingNote && (
           <p className="mt-8 border border-line/70 px-5 py-4 text-center font-body text-base text-muted">
@@ -180,12 +197,14 @@ function WorldSection({
 function WorldPlateCard({
   plate,
   onOpen,
+  className,
 }: {
   plate: WorldPlate;
   onOpen: () => void;
+  className?: string;
 }) {
   return (
-    <figure className="plate overflow-hidden bg-charcoal">
+    <figure className={`plate overflow-hidden bg-charcoal ${className ?? ""}`}>
       <button
         type="button"
         onClick={onOpen}
