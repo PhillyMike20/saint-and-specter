@@ -184,15 +184,7 @@ export const craftNotes: CraftNote[] = [
     logline:
       "Midway upon the journey of life, the straightforward pathway had been lost.",
     directorNote:
-      "Canto I: The Dark Wood of Error is a ten-second living engraving that animates an archival reproduction of Doré’s Dante Lost in the Dark Wood under a strict formal constraint: keep the print recognizable and let it barely move. Voice auditions were handled with the same care. The Dark Wood of Error is the subtitle of Canto I, not a separate film.",
-    visualDirection:
-      "The archival engraving remains itself. Motion is a breath inside the print, not a reinvention of it.",
-    cinematography:
-      "The plate is preserved: line, forest, and lost path stay readable while the image barely stirs.",
-    sound:
-      "Voice was auditioned so the opening tercet could sit on the engraving without overwhelming it.",
-    editing:
-      "Ten seconds, one constraint: the print stays recognizable, and the descent has begun.",
+      "INFERNO — Doré Brought to Life | Canto I: The Dark Wood of Error is the inaugural installment in my ambitious Saint & Specter Films project to animate all thirty-four cantos of Dante Alighieri’s Inferno through Gustave Doré’s original nineteenth-century engravings. I conceived the project as a series of short, cinematic living masterpieces, prioritizing literary fidelity, artistic preservation, and atmospheric storytelling over conventional narrative adaptation. As creative director, I established the series format, determined its aesthetic direction, supervised animation and voice casting, and exercised final editorial control. I collaborated with ChatGPT on literary interpretation, conceptual development, cinematic direction, animation prompting, narration, and series branding. The production utilized a high-resolution public-domain reproduction of Doré’s original engraving sourced through Wikimedia Commons, Runway’s Seedance 2.5 model for image-to-video animation, and ElevenLabs for AI-generated narration. After auditioning six distinct voices, including an Italian-accented narrator and a haunting Scottish storyteller, I ultimately selected Edward, the established narrator of my Field Notes from Beyond the Veil series, for his dark, atmospheric vocal qualities and suitability for Henry Wadsworth Longfellow’s English translation of Dante’s poetry. My overarching goal is to bring one of Western literature’s greatest works to life through contemporary generative filmmaking while preserving the artistic integrity of Doré’s illustrations and the spiritual, psychological, and allegorical dimensions of Dante’s poetry.",
   },
   {
     filmId: "2135831925608567133",
