@@ -96,15 +96,7 @@ export const craftNotes: CraftNote[] = [
     logline:
       "In 1928, a solitary scholar began documenting encounters beyond human understanding.",
     directorNote:
-      "A found-artifact 1928 journal teaser was chosen over a protagonist-led opening, while investigator Elias Wakeley remains the connecting thread. The page turn had to reveal the original Cthulhu artwork cleanly. A rotating concentric-ring celestial climax was earned by keeping the earlier shots quiet. Narrators were auditioned, and Edward was selected for the 27.6-second cut.",
-    visualDirection:
-      "Aged paper, a turning page, and recovered images. The series begins as a document, not a hero shot.",
-    cinematography:
-      "Early shots stay quiet so the later celestial rings can arrive as a true climax.",
-    sound:
-      "Edward’s narration and a restrained bed of sound make the introduction feel like a found recording.",
-    editing:
-      "The 27.6-second assembly moves from journal to revelation, with the page turn timed to uncover the Cthulhu artwork cleanly.",
+      "Field Notes from Beyond the Veil — Series Introduction is a cinematic short film that establishes the narrative framework, visual identity, and atmosphere of an original Lovecraftian cosmic horror anthology produced under my Saint & Specter brand. Set in 1928, the film introduces a mysterious investigator whose illustrated journal chronicles encounters with incomprehensible entities and forbidden knowledge, including Cthulhu, the King in Yellow, and other eldritch beings. Serving as creator, writer, and creative director, I developed the overarching concept, established the series’ Gothic aesthetic, shaped the narrative, directed the visual compositions and camera movements, selected the narrator, and supervised the iterative refinement of the imagery, animation, and musical score. ChatGPT served as a collaborative creative and technical partner, assisting with storyboarding, script development, prompt engineering, visual generation, and production planning while I retained final creative and editorial control. The production utilized ChatGPT for image generation and creative development, Runway with Kling and Gen-4 for cinematic animation, ElevenLabs for Edward’s distinctive British narration and an original Gothic orchestral score, and CapCut for editing, sequencing, audio mixing, and final assembly. The resulting film established a cohesive audiovisual language and a repeatable production framework for subsequent episodes, attracting more than 18,000 views on X.",
   },
   {
     filmId: "2127792703970680858",
@@ -112,15 +104,7 @@ export const craftNotes: CraftNote[] = [
     logline:
       "On May 14, 1928, a solitary scholar witnessed a forbidden ritual at the Whateley Farm.",
     directorNote:
-      "This Lovecraft adaptation is set at Whateley Farm in 1928 with first-person narration. Geographic continuity on the third shot was fixed so viewers return to the same ritual site. Overly relaxing music was rejected, and a revised climax was timed to land precisely on “existence itself” and the score’s peak before returning to the journal.",
-    visualDirection:
-      "The farm, the ritual ground, and the breach are treated as one continuous place.",
-    cinematography:
-      "The third shot was corrected so the camera returns to the same ritual site rather than drifting to a new location.",
-    sound:
-      "The score was chosen for pressure rather than calm, with the climax landing on the spoken phrase and the musical peak together.",
-    editing:
-      "The film returns to the journal after the climax, closing the account as a record.",
+      "Field Notes from Beyond the Veil — Entry I: Yog-Sothoth — The Key and the Gate is a cinematic cosmic horror short film inspired by H. P. Lovecraft’s mythology, following investigator Dr. Elias R. Wakeley as his investigation of the Whateley Farm in 1928 leads to an encounter with an incomprehensible entity that exists beyond the boundaries of space and time. As creator, writer, and creative director, I shaped the narrative, established the visual interpretation of Yog-Sothoth, and directed the film’s composition, atmospheric lighting, camera movements, pacing, and escalating sense of cosmic dread. Particular attention was given to portraying Yog-Sothoth as an otherworldly manifestation of interconnected celestial spheres, independently rotating concentric rings, and luminous spectral energy rather than a conventional monster. ChatGPT served as a collaborative creative and technical partner, assisting with script development, storyboarding, image generation, animation prompting, and iterative refinements, while I retained final creative and editorial control over each scene. The production utilized ChatGPT for creative development and visual generation, Runway with Kling for cinematic animation, ElevenLabs for Edward’s distinctive narration and an original Gothic orchestral score, and CapCut for editing, audio mixing, and final assembly. The film successfully extended the series’ established audiovisual identity while exploring the intersection of cosmic wonder, forbidden knowledge, and existential horror, attracting more than 20,700 views and 1,300 likes on X.",
   },
   {
     filmId: "2129355556972298546",
@@ -128,15 +112,7 @@ export const craftNotes: CraftNote[] = [
     logline:
       "Some doors are opened not by keys, but by words.",
     directorNote:
-      "This Chambers adaptation makes the forbidden book a tangible in-world object featuring “Cassilda’s Song,” with modern citation text stripped from the frame. Wakeley’s hand was directed to tremble visibly in candlelight upon returning to the study, leaving the boundary between dream and reality hauntingly open.",
-    visualDirection:
-      "The play is a physical book, candlelit and readable, not a graphic overlay of modern quotation.",
-    cinematography:
-      "The trembling hand in candlelight is the human evidence that the reading has not ended.",
-    sound:
-      "Page, whisper, and a thin musical line keep the danger in the text itself.",
-    editing:
-      "The cut follows the act of reading, then returns to the study without resolving what was real.",
+      "Field Notes from Beyond the Veil — Entry II: The King in Yellow — The Forbidden Play is a cinematic cosmic horror short film inspired by Robert W. Chambers’ mythology, following investigator Dr. Elias R. Wakeley as his curiosity compels him to read a forbidden play that gradually dissolves the boundaries between reality, dreams, and madness. As creator, writer, and creative director, I shaped the narrative progression, established the haunting visual interpretation of Carcosa and the King in Yellow, and directed the film’s composition, color palette, atmospheric lighting, camera movements, and psychological tension. Particular attention was given to the gradual distortion of reality, the disturbing revelation of the entity beneath its tattered yellow hood, and the protagonist’s visibly trembling hand in the closing scene, suggesting that his encounter has left a lasting psychological imprint. ChatGPT served as a collaborative creative and technical partner, assisting with script development, storyboarding, image generation, animation prompting, and iterative refinements, while I retained final creative and editorial control. The production utilized ChatGPT for creative development and visual generation, Runway with Kling for cinematic animation, ElevenLabs for Edward’s distinctive narration and a custom Gothic orchestral score infused with surreal, dissonant textures, and CapCut for editing, audio mixing, and final assembly. The film expanded the series’ established audiovisual identity by emphasizing dreamlike imagery, psychological disintegration, and the terrifying possibility that forbidden knowledge can permanently alter one’s perception of reality.",
   },
   {
     filmId: "2131456325938827716",
@@ -144,15 +120,7 @@ export const craftNotes: CraftNote[] = [
     logline:
       "An expedition reaches R’lyeh, and a scholar’s understanding of humanity collapses.",
     directorNote:
-      "This Lovecraft adaptation is a seven-scene 1928 Pacific expedition that builds dread through distance, drowned impossible geometry, and a staged awakening before returning to the journal. The entry also established a portable series production framework for visual and narrative continuity.",
-    visualDirection:
-      "Wet stone, impossible angles, and a presence too large for the frame. Distance does the first work of dread.",
-    cinematography:
-      "The camera stays human-scaled until the city appears; then architecture itself becomes the antagonist.",
-    sound:
-      "Water, hull, and submerged pressure carry the sense of something dreaming beneath.",
-    editing:
-      "Seven scenes: approach, drowned geometry, staged awakening, and a return to the journal.",
+      "Field Notes from Beyond the Veil — Entry III: Cthulhu — The Dreamer Beneath R’lyeh is a cinematic cosmic horror short film inspired by H. P. Lovecraft’s The Call of Cthulhu, exploring humanity’s insignificance in the presence of an ancient, incomprehensible cosmic entity through the experiences of investigator Dr. Elias R. Wakeley. As creator, writer, and creative director, I developed the narrative, established Cthulhu’s visual design, and directed the film’s composition, atmospheric lighting, camera movements, environmental storytelling, and escalating sense of cosmic dread. Particular attention was given to conveying the entity’s monumental scale, maintaining visual realism and character continuity, and depicting a supernatural vortex of tormented souls that suggests a metaphysical threat extending beyond physical destruction. ChatGPT served as a collaborative creative and technical partner, assisting with script development, storyboarding, image generation, animation prompting, and iterative refinements, while I retained final creative and editorial control over the production. The film utilized ChatGPT for creative development and visual generation, Runway with Kling for cinematic animation, ElevenLabs for Edward’s distinctive narration and an original Gothic orchestral score, and CapCut for editing, audio mixing, and final assembly. The project further developed the series’ established audiovisual identity while emphasizing the sublime, existential terror, and the overwhelming psychological impact of confronting something so ancient and immense that it defies human comprehension.",
   },
   {
     filmId: "2134718061714522405",
@@ -160,15 +128,7 @@ export const craftNotes: CraftNote[] = [
     logline:
       "Forty-six years after the fall, something beneath the well is still feeding.",
     directorNote:
-      "This Lovecraft adaptation chose an intimate aftermath over another spectacular eruption from the well. The Colour follows Wakeley home inside his own body. The opening was reworked for stronger violet atmosphere, and the closing shot was directed so the violet trace emerges organically beneath the skin rather than flashing like electricity — trading spectacle for lasting emotional consequence.",
-    visualDirection:
-      "Blighted soil, a well, and a colour that should not exist. The horror finishes in the body, not in a blast.",
-    cinematography:
-      "The opening was rebuilt around violet atmosphere. The last shot lets the trace rise under the skin rather than strobe.",
-    sound:
-      "Wind and a thin unnatural tone sit under the account of a land that should be dead.",
-    editing:
-      "The cut withholds eruption and ends on consequence: the investigator carries the Colour home.",
+      "Field Notes from Beyond the Veil — Entry IV: The Colour Out of Space — The Last Remnant is a cinematic cosmic horror short film inspired by H. P. Lovecraft’s The Colour Out of Space, following investigator Dr. Elias R. Wakeley as his exploration of an abandoned farm reveals the lingering presence of an extraterrestrial intelligence that feeds upon and corrupts organic life. As creator, writer, and creative director, I developed an original narrative that extends Lovecraft’s mythology, established the entity’s distinctive visual language, and directed the film’s composition, atmospheric lighting, spectral color palette, camera movements, and escalating psychological tension. Particular attention was given to juxtaposing unnatural beauty with biological decay, portraying the Colour as a living, noncorporeal cosmic phenomenon rather than a conventional monster, and crafting a disturbing final revelation in which luminous veins beneath the investigator’s skin suggest that he has become its latest host. ChatGPT served as a collaborative creative and technical partner, assisting with narrative development, storyboarding, image generation, animation prompting, and iterative refinements, while I retained final creative and editorial control over each scene. The production utilized ChatGPT for creative development and visual generation, Runway with Kling 3.0 Pro for cinematic animation, ElevenLabs for Edward’s distinctive narration and a custom musical score blending Gothic orchestration with surreal extraterrestrial soundscapes, and CapCut for editing, audio mixing, and final assembly. The film expanded the series’ established audiovisual identity by exploring the intersection of cosmic wonder, biological horror, and the terrifying realization that an encounter with the unknown may result in an irreversible transformation of the self.",
   },
   {
     filmId: "2128297704686281001",
@@ -224,15 +184,7 @@ export const craftNotes: CraftNote[] = [
     logline:
       "Midway upon the journey of life, the straightforward pathway had been lost.",
     directorNote:
-      "Canto I: The Dark Wood of Error is a ten-second living engraving that animates an archival reproduction of Doré’s Dante Lost in the Dark Wood under a strict formal constraint: keep the print recognizable and let it barely move. Voice auditions were handled with the same care. The Dark Wood of Error is the subtitle of Canto I, not a separate film.",
-    visualDirection:
-      "The archival engraving remains itself. Motion is a breath inside the print, not a reinvention of it.",
-    cinematography:
-      "The plate is preserved: line, forest, and lost path stay readable while the image barely stirs.",
-    sound:
-      "Voice was auditioned so the opening tercet could sit on the engraving without overwhelming it.",
-    editing:
-      "Ten seconds, one constraint: the print stays recognizable, and the descent has begun.",
+      "INFERNO — Doré Brought to Life | Canto I: The Dark Wood of Error is the inaugural installment in my ambitious Saint & Specter Films project to animate all thirty-four cantos of Dante Alighieri’s Inferno through Gustave Doré’s original nineteenth-century engravings. I conceived the project as a series of short, cinematic living masterpieces, prioritizing literary fidelity, artistic preservation, and atmospheric storytelling over conventional narrative adaptation. As creative director, I established the series format, determined its aesthetic direction, supervised animation and voice casting, and exercised final editorial control. I collaborated with ChatGPT on literary interpretation, conceptual development, cinematic direction, animation prompting, narration, and series branding. The production utilized a high-resolution public-domain reproduction of Doré’s original engraving sourced through Wikimedia Commons, Runway’s Seedance 2.5 model for image-to-video animation, and ElevenLabs for AI-generated narration. After auditioning six distinct voices, including an Italian-accented narrator and a haunting Scottish storyteller, I ultimately selected Edward, the established narrator of my Field Notes from Beyond the Veil series, for his dark, atmospheric vocal qualities and suitability for Henry Wadsworth Longfellow’s English translation of Dante’s poetry. My overarching goal is to bring one of Western literature’s greatest works to life through contemporary generative filmmaking while preserving the artistic integrity of Doré’s illustrations and the spiritual, psychological, and allegorical dimensions of Dante’s poetry.",
   },
   {
     filmId: "2135831925608567133",
