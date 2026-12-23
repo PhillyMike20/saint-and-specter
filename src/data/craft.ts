@@ -176,15 +176,7 @@ export const craftNotes: CraftNote[] = [
     logline:
       "Before the first empires, humanity dreamed of dragons — worshipped, feared, and remembered.",
     directorNote:
-      "The series launch is a twelve-board cinematic widescreen piece marrying monumental Romantic landscapes with a painterly bestiary. The film is bookended by an eye emerging from darkness and a human reflected inside it, and the closing title was directed onto the physical book cover to honor the discovered-artifact ethos. Bjorn’s dramatic narration register was selected.",
-    visualDirection:
-      "Monumental landscape and painterly creature plates, framed as a chronicle opening rather than a creature feature.",
-    cinematography:
-      "Twelve widescreen boards move from darkness and an eye to reflected humanity and the physical book.",
-    sound:
-      "Bjorn’s dramatic narration gives the launch a ceremonial register.",
-    editing:
-      "The piece is bookended: eye from darkness, human in the reflection, title on the cover.",
+      "Codex Draconis: Of Scale and Shadow — Series Introduction is a 60-second cinematic dark fantasy film introducing an original anthology dedicated to dragons across world mythology, folklore, and literature. Inspired by my existing illustrated dragon bestiary and the narrative format of my Field Notes from Beyond the Veil series, I conceived the project as an exploration of dragons not merely as fantastical creatures, but as manifestations of humanity’s deepest fears, ambitions, spiritual beliefs, and moral struggles. As creator, director, and editor, I established the anthology’s overarching artistic identity, narrative philosophy, and cinematic language, emphasizing monumental creature design, dramatic chiaroscuro, ancient landscapes, and an atmosphere of mythological grandeur. Through an iterative collaboration with ChatGPT, I developed the narration, twelve-scene storyboard, visual compositions, animation direction, and musical concept, carefully orchestrating the progression from primordial mystery to philosophical reflection. My creative decisions included representing dragons from diverse cultural traditions, juxtaposing their destructive and sacred qualities, and using the imagery of an ancient illuminated codex as a unifying narrative device. The production workflow utilized ChatGPT for conceptual development, scriptwriting, and image generation; Runway with Kling 3.0 Standard for cinematic animation; ElevenLabs for narration using the deep, authoritative Bjorn voice and original orchestral music; and CapCut for editing, sequencing, and audio synchronization. Beyond serving as a standalone short film, the introduction establishes a cohesive creative framework for an ongoing cinematic anthology, demonstrating my approach to human-directed, AI-assisted filmmaking through worldbuilding, comparative mythology, visual symbolism, and deliberate artistic direction.",
   },
   {
     filmId: "2130759182970470462",
