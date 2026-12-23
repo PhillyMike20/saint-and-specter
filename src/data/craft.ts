@@ -112,15 +112,7 @@ export const craftNotes: CraftNote[] = [
     logline:
       "Some doors are opened not by keys, but by words.",
     directorNote:
-      "This Chambers adaptation makes the forbidden book a tangible in-world object featuring “Cassilda’s Song,” with modern citation text stripped from the frame. Wakeley’s hand was directed to tremble visibly in candlelight upon returning to the study, leaving the boundary between dream and reality hauntingly open.",
-    visualDirection:
-      "The play is a physical book, candlelit and readable, not a graphic overlay of modern quotation.",
-    cinematography:
-      "The trembling hand in candlelight is the human evidence that the reading has not ended.",
-    sound:
-      "Page, whisper, and a thin musical line keep the danger in the text itself.",
-    editing:
-      "The cut follows the act of reading, then returns to the study without resolving what was real.",
+      "Field Notes from Beyond the Veil — Entry II: The King in Yellow — The Forbidden Play is a cinematic cosmic horror short film inspired by Robert W. Chambers’ mythology, following investigator Dr. Elias R. Wakeley as his curiosity compels him to read a forbidden play that gradually dissolves the boundaries between reality, dreams, and madness. As creator, writer, and creative director, I shaped the narrative progression, established the haunting visual interpretation of Carcosa and the King in Yellow, and directed the film’s composition, color palette, atmospheric lighting, camera movements, and psychological tension. Particular attention was given to the gradual distortion of reality, the disturbing revelation of the entity beneath its tattered yellow hood, and the protagonist’s visibly trembling hand in the closing scene, suggesting that his encounter has left a lasting psychological imprint. ChatGPT served as a collaborative creative and technical partner, assisting with script development, storyboarding, image generation, animation prompting, and iterative refinements, while I retained final creative and editorial control. The production utilized ChatGPT for creative development and visual generation, Runway with Kling for cinematic animation, ElevenLabs for Edward’s distinctive narration and a custom Gothic orchestral score infused with surreal, dissonant textures, and CapCut for editing, audio mixing, and final assembly. The film expanded the series’ established audiovisual identity by emphasizing dreamlike imagery, psychological disintegration, and the terrifying possibility that forbidden knowledge can permanently alter one’s perception of reality.",
   },
   {
     filmId: "2131456325938827716",
