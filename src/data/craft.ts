@@ -96,15 +96,7 @@ export const craftNotes: CraftNote[] = [
     logline:
       "In 1928, a solitary scholar began documenting encounters beyond human understanding.",
     directorNote:
-      "A found-artifact 1928 journal teaser was chosen over a protagonist-led opening, while investigator Elias Wakeley remains the connecting thread. The page turn had to reveal the original Cthulhu artwork cleanly. A rotating concentric-ring celestial climax was earned by keeping the earlier shots quiet. Narrators were auditioned, and Edward was selected for the 27.6-second cut.",
-    visualDirection:
-      "Aged paper, a turning page, and recovered images. The series begins as a document, not a hero shot.",
-    cinematography:
-      "Early shots stay quiet so the later celestial rings can arrive as a true climax.",
-    sound:
-      "Edward’s narration and a restrained bed of sound make the introduction feel like a found recording.",
-    editing:
-      "The 27.6-second assembly moves from journal to revelation, with the page turn timed to uncover the Cthulhu artwork cleanly.",
+      "Field Notes from Beyond the Veil — Series Introduction is a cinematic short film that establishes the narrative framework, visual identity, and atmosphere of an original Lovecraftian cosmic horror anthology produced under my Saint & Specter brand. Set in 1928, the film introduces a mysterious investigator whose illustrated journal chronicles encounters with incomprehensible entities and forbidden knowledge, including Cthulhu, the King in Yellow, and other eldritch beings. Serving as creator, writer, and creative director, I developed the overarching concept, established the series’ Gothic aesthetic, shaped the narrative, directed the visual compositions and camera movements, selected the narrator, and supervised the iterative refinement of the imagery, animation, and musical score. ChatGPT served as a collaborative creative and technical partner, assisting with storyboarding, script development, prompt engineering, visual generation, and production planning while I retained final creative and editorial control. The production utilized ChatGPT for image generation and creative development, Runway with Kling and Gen-4 for cinematic animation, ElevenLabs for Edward’s distinctive British narration and an original Gothic orchestral score, and CapCut for editing, sequencing, audio mixing, and final assembly. The resulting film established a cohesive audiovisual language and a repeatable production framework for subsequent episodes, attracting more than 18,000 views on X.",
   },
   {
     filmId: "2127792703970680858",
