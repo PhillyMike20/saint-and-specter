@@ -128,15 +128,7 @@ export const craftNotes: CraftNote[] = [
     logline:
       "Forty-six years after the fall, something beneath the well is still feeding.",
     directorNote:
-      "This Lovecraft adaptation chose an intimate aftermath over another spectacular eruption from the well. The Colour follows Wakeley home inside his own body. The opening was reworked for stronger violet atmosphere, and the closing shot was directed so the violet trace emerges organically beneath the skin rather than flashing like electricity — trading spectacle for lasting emotional consequence.",
-    visualDirection:
-      "Blighted soil, a well, and a colour that should not exist. The horror finishes in the body, not in a blast.",
-    cinematography:
-      "The opening was rebuilt around violet atmosphere. The last shot lets the trace rise under the skin rather than strobe.",
-    sound:
-      "Wind and a thin unnatural tone sit under the account of a land that should be dead.",
-    editing:
-      "The cut withholds eruption and ends on consequence: the investigator carries the Colour home.",
+      "Field Notes from Beyond the Veil — Entry IV: The Colour Out of Space — The Last Remnant is a cinematic cosmic horror short film inspired by H. P. Lovecraft’s The Colour Out of Space, following investigator Dr. Elias R. Wakeley as his exploration of an abandoned farm reveals the lingering presence of an extraterrestrial intelligence that feeds upon and corrupts organic life. As creator, writer, and creative director, I developed an original narrative that extends Lovecraft’s mythology, established the entity’s distinctive visual language, and directed the film’s composition, atmospheric lighting, spectral color palette, camera movements, and escalating psychological tension. Particular attention was given to juxtaposing unnatural beauty with biological decay, portraying the Colour as a living, noncorporeal cosmic phenomenon rather than a conventional monster, and crafting a disturbing final revelation in which luminous veins beneath the investigator’s skin suggest that he has become its latest host. ChatGPT served as a collaborative creative and technical partner, assisting with narrative development, storyboarding, image generation, animation prompting, and iterative refinements, while I retained final creative and editorial control over each scene. The production utilized ChatGPT for creative development and visual generation, Runway with Kling 3.0 Pro for cinematic animation, ElevenLabs for Edward’s distinctive narration and a custom musical score blending Gothic orchestration with surreal extraterrestrial soundscapes, and CapCut for editing, audio mixing, and final assembly. The film expanded the series’ established audiovisual identity by exploring the intersection of cosmic wonder, biological horror, and the terrifying realization that an encounter with the unknown may result in an irreversible transformation of the self.",
   },
   {
     filmId: "2128297704686281001",
