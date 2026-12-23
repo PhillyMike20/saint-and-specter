@@ -120,15 +120,7 @@ export const craftNotes: CraftNote[] = [
     logline:
       "An expedition reaches R’lyeh, and a scholar’s understanding of humanity collapses.",
     directorNote:
-      "This Lovecraft adaptation is a seven-scene 1928 Pacific expedition that builds dread through distance, drowned impossible geometry, and a staged awakening before returning to the journal. The entry also established a portable series production framework for visual and narrative continuity.",
-    visualDirection:
-      "Wet stone, impossible angles, and a presence too large for the frame. Distance does the first work of dread.",
-    cinematography:
-      "The camera stays human-scaled until the city appears; then architecture itself becomes the antagonist.",
-    sound:
-      "Water, hull, and submerged pressure carry the sense of something dreaming beneath.",
-    editing:
-      "Seven scenes: approach, drowned geometry, staged awakening, and a return to the journal.",
+      "Field Notes from Beyond the Veil — Entry III: Cthulhu — The Dreamer Beneath R’lyeh is a cinematic cosmic horror short film inspired by H. P. Lovecraft’s The Call of Cthulhu, exploring humanity’s insignificance in the presence of an ancient, incomprehensible cosmic entity through the experiences of investigator Dr. Elias R. Wakeley. As creator, writer, and creative director, I developed the narrative, established Cthulhu’s visual design, and directed the film’s composition, atmospheric lighting, camera movements, environmental storytelling, and escalating sense of cosmic dread. Particular attention was given to conveying the entity’s monumental scale, maintaining visual realism and character continuity, and depicting a supernatural vortex of tormented souls that suggests a metaphysical threat extending beyond physical destruction. ChatGPT served as a collaborative creative and technical partner, assisting with script development, storyboarding, image generation, animation prompting, and iterative refinements, while I retained final creative and editorial control over the production. The film utilized ChatGPT for creative development and visual generation, Runway with Kling for cinematic animation, ElevenLabs for Edward’s distinctive narration and an original Gothic orchestral score, and CapCut for editing, audio mixing, and final assembly. The project further developed the series’ established audiovisual identity while emphasizing the sublime, existential terror, and the overwhelming psychological impact of confronting something so ancient and immense that it defies human comprehension.",
   },
   {
     filmId: "2134718061714522405",
