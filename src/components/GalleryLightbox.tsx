@@ -121,16 +121,18 @@ export function GalleryLightbox({
             >
               {item.title}
             </h2>
-            <div className="mt-3 space-y-3">
-              {item.note.split(/\n{2,}/).map((paragraph, paragraphIndex) => (
-                <p
-                  key={`${item.id}-${paragraphIndex}`}
-                  className="whitespace-pre-line font-body text-base leading-relaxed text-muted"
-                >
-                  {paragraph}
-                </p>
-              ))}
-            </div>
+            {item.note.trim() ? (
+              <div className="mt-3 space-y-3">
+                {item.note.split(/\n{2,}/).map((paragraph, paragraphIndex) => (
+                  <p
+                    key={`${item.id}-${paragraphIndex}`}
+                    className="whitespace-pre-line font-body text-base leading-relaxed text-muted"
+                  >
+                    {paragraph}
+                  </p>
+                ))}
+              </div>
+            ) : null}
           </div>
           {captionHasMore && (
             <p className="tracked mt-2 text-center text-[0.65rem] text-gold">

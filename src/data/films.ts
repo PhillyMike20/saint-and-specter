@@ -41,7 +41,7 @@ export interface Film {
   orientation: "landscape" | "portrait";
   posted_at_et: string;
   posted_display_et: string;
-  metrics: FilmMetrics;
+  metrics?: FilmMetrics;
   thumbnail: string;
   status: string;
   note?: string;

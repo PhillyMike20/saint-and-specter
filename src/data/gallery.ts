@@ -452,6 +452,33 @@ const artworks: ArtworkRecord[] = [
     width: 1199,
     height: 1312,
   },
+  {
+    slug: "skoll-the-devourer-of-the-sun",
+    title: "Sköll - The Devourer of the Sun",
+    category: "Myth & Legend",
+    note: "In Norse mythology, Sköll relentlessly pursues Sól, the goddess who carries the sun across the heavens. His brother Hati hunts the moon. Neither wolf shall abandon the chase until Ragnarök, when the celestial lights are swallowed and the world descends into darkness.\n\nOn the Winter Solstice, when the sun is at its weakest and the night at its longest, one might imagine Sköll drawing closer to his quarry, his jaws closing around the last light of the world.\n\nYet Ragnarök has not come. The sun shall rise again, and the eternal hunt shall continue.\n\nEven on the longest night, the wolf must wait.",
+    alt: "A colossal wolf filling a storm sky, jaws open around a pale moon above a snowbound ridge of standing stones",
+    width: 960,
+    height: 1200,
+  },
+  {
+    slug: "the-winter-queen-and-the-dying-sun",
+    title: "The Winter Queen and the Dying Sun",
+    category: "Dark Fantasy",
+    note: "",
+    alt: "A pale winter queen in an antlered ice crown holding a small dying sun above a frozen lotus pool",
+    width: 960,
+    height: 1200,
+  },
+  {
+    slug: "the-christmas-patronus",
+    title: "The Christmas Patronus",
+    category: "Dark Fantasy",
+    note: "",
+    alt: "A luminous swan Patronus rising above a snowy nativity, with a wand raised toward a Christmas star",
+    width: 896,
+    height: 1344,
+  },
 ];
 
 export const galleryItems: GalleryItem[] = artworks.map((artwork) => ({

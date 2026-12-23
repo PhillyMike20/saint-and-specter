@@ -99,7 +99,6 @@ export const influenceGroups: InfluenceGroup[] = [
       "Castle Freak",
       "The Texas Chain Saw Massacre",
       "Longlegs",
-      "Freddy vs. Jason",
     ],
     image: "/media/influences/pitiable-spectacle.jpg",
     imageAlt:

@@ -75,22 +75,6 @@ export const craftNotes: CraftNote[] = [
       "Watch, look up, reveal. The middle shot was rebuilt so the dragon arrived as a horizon, not a close threat.",
   },
   {
-    filmId: "2105129417185845430",
-    identification: "Fan Treatment — non-commercial Doré-language study inspired by J.R.R. Tolkien",
-    logline:
-      "A lone wizard advances across the bridge as darkness and fire gather ahead.",
-    directorNote:
-      "This is a non-commercial fan treatment in Doré engraving language: a newly composed engraving inspired by Tolkien, brought to life rather than an archival Doré plate. Motion was directed around Gandalf advancing alone with his cloak billowing, putting the emotional center on the lone wizard’s resolve rather than generic smoke and fire.",
-    visualDirection:
-      "Engraved line, plunging depth, and a small figure against overwhelming dark. The cloak and stride carry the scene.",
-    cinematography:
-      "The newly composed engraving is animated so the print stays readable while Gandalf’s advance becomes the action.",
-    sound:
-      "The short is built for the confrontation’s hush and the weight of “You cannot pass.”",
-    editing:
-      "One approach, one stand. The cut stays with the wizard rather than cutting away to fire.",
-  },
-  {
     filmId: "2128590294073667894",
     identification: "Fan Treatment — non-commercial study inspired by J.R.R. Tolkien",
     logline:
