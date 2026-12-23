@@ -104,15 +104,7 @@ export const craftNotes: CraftNote[] = [
     logline:
       "On May 14, 1928, a solitary scholar witnessed a forbidden ritual at the Whateley Farm.",
     directorNote:
-      "This Lovecraft adaptation is set at Whateley Farm in 1928 with first-person narration. Geographic continuity on the third shot was fixed so viewers return to the same ritual site. Overly relaxing music was rejected, and a revised climax was timed to land precisely on “existence itself” and the score’s peak before returning to the journal.",
-    visualDirection:
-      "The farm, the ritual ground, and the breach are treated as one continuous place.",
-    cinematography:
-      "The third shot was corrected so the camera returns to the same ritual site rather than drifting to a new location.",
-    sound:
-      "The score was chosen for pressure rather than calm, with the climax landing on the spoken phrase and the musical peak together.",
-    editing:
-      "The film returns to the journal after the climax, closing the account as a record.",
+      "Field Notes from Beyond the Veil — Entry I: Yog-Sothoth — The Key and the Gate is a cinematic cosmic horror short film inspired by H. P. Lovecraft’s mythology, following investigator Dr. Elias R. Wakeley as his investigation of the Whateley Farm in 1928 leads to an encounter with an incomprehensible entity that exists beyond the boundaries of space and time. As creator, writer, and creative director, I shaped the narrative, established the visual interpretation of Yog-Sothoth, and directed the film’s composition, atmospheric lighting, camera movements, pacing, and escalating sense of cosmic dread. Particular attention was given to portraying Yog-Sothoth as an otherworldly manifestation of interconnected celestial spheres, independently rotating concentric rings, and luminous spectral energy rather than a conventional monster. ChatGPT served as a collaborative creative and technical partner, assisting with script development, storyboarding, image generation, animation prompting, and iterative refinements, while I retained final creative and editorial control over each scene. The production utilized ChatGPT for creative development and visual generation, Runway with Kling for cinematic animation, ElevenLabs for Edward’s distinctive narration and an original Gothic orchestral score, and CapCut for editing, audio mixing, and final assembly. The film successfully extended the series’ established audiovisual identity while exploring the intersection of cosmic wonder, forbidden knowledge, and existential horror, attracting more than 20,700 views and 1,300 likes on X.",
   },
   {
     filmId: "2129355556972298546",
