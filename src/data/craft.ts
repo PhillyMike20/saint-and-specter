@@ -192,15 +192,7 @@ export const craftNotes: CraftNote[] = [
     logline:
       "In ancient Persia, darkness took the form of a dragon that even chains could not end.",
     directorNote:
-      "This Persian mythology adaptation is a roughly thirty-second episode moving from storm dragon to serpent king to confinement beneath Mount Damavand, closing on an unsettling provisional prophecy. Unnatural synchronized tongue motion was corrected, and a seven-second opening shot was generated natively rather than stretched in the edit.",
-    visualDirection:
-      "Storm, crown, mountain prison. The dragon is tyranny made visible, then chained without being ended.",
-    cinematography:
-      "The opening seven seconds were generated at native duration so the first image did not have to be stretched.",
-    sound:
-      "Weight, wind, and a low ceremonial pulse carry legend into imprisonment.",
-    editing:
-      "Storm dragon, serpent king, confinement, prophecy. Creature motion was corrected before the cut was locked.",
+      "Codex Draconis: Of Scale and Shadow — Entry I: Aži Dahāka, the Dragon of Darkness is a cinematic dark fantasy short film exploring the ancient Persian myth of Aži Dahāka, the three-headed dragon of ruin, his association with the serpent-crowned tyrant Zahhāk, and his eventual imprisonment beneath Mount Damavand by the legendary hero Fereydun. As creator, director, and editor, I sought to translate Persian mythology into a visually immersive cinematic experience while establishing the storytelling framework for subsequent entries in the Codex Draconis anthology. Through an iterative collaboration with ChatGPT, I developed the narrative, storyboard, creature design, visual compositions, and animation choreography, drawing upon ancient Persian architecture, Zoroastrian cosmology, and the symbolic struggle between creation and destruction. I directed the film’s distinctive aesthetic through a palette of obsidian black, burnished bronze, blood red, and antique gold, while emphasizing monumental scale, dramatic chiaroscuro, and an atmosphere of supernatural dread. The production workflow utilized ChatGPT for mythological exploration, scriptwriting, and image generation; Runway and Kling for cinematic animation; ElevenLabs for narration using the series’ established Bjorn voice and an original orchestral score incorporating traditional Persian instrumentation; and CapCut for editing, pacing, and audio synchronization. The project demonstrates my approach to human-directed, AI-assisted filmmaking, combining cultural mythology, visual storytelling, and iterative creative experimentation to explore the enduring nature of evil and humanity’s attempts to contain it.",
   },
   {
     filmId: "2132208164053434413",
