@@ -58,11 +58,6 @@ const relatedByFilmId: Record<string, RelatedCraft> = {
     leaves: [LEAF_IV, LEAF_I],
     includeInfluences: true,
   },
-  // Gandalf vs the Balrog — fan treatment
-  "2105129417185845430": {
-    leaves: [LEAF_IV, LEAF_III],
-    includeInfluences: true,
-  },
   // Tolkien-inspired fan treatments, kept as living-image craft studies
   "2115451142628941946": {
     leaves: [LEAF_IV, LEAF_II, LEAF_V],
@@ -89,6 +84,10 @@ const relatedByFilmId: Record<string, RelatedCraft> = {
     leaves: [LEAF_III, LEAF_IV],
     includeInfluences: true,
   },
+  "2135831925608567133": {
+    leaves: [LEAF_III, LEAF_IV],
+    includeInfluences: true,
+  },
   // Lucia's Night
   "2132208164053434413": {
     leaves: [LEAF_VI, LEAF_IV],
@@ -101,11 +100,6 @@ const relatedByFilmId: Record<string, RelatedCraft> = {
   },
   "2102829713978786025": {
     leaves: [LEAF_VII, LEAF_V],
-    includeInfluences: true,
-  },
-  // Fathomless Friday — cosmic invitation, not listed separately in the brief
-  "2129047215830098013": {
-    leaves: [LEAF_II, LEAF_III],
     includeInfluences: true,
   },
 };

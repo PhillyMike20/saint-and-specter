@@ -3,10 +3,10 @@ export interface CraftNote {
   identification: string;
   logline: string;
   directorNote: string;
-  visualDirection: string;
-  cinematography: string;
-  sound: string;
-  editing: string;
+  visualDirection?: string;
+  cinematography?: string;
+  sound?: string;
+  editing?: string;
 }
 
 export const craftNotes: CraftNote[] = [
@@ -73,22 +73,6 @@ export const craftNotes: CraftNote[] = [
       "Music and storm atmosphere support the reveal without crowding the silence before it.",
     editing:
       "Watch, look up, reveal. The middle shot was rebuilt so the dragon arrived as a horizon, not a close threat.",
-  },
-  {
-    filmId: "2105129417185845430",
-    identification: "Fan Treatment — non-commercial Doré-language study inspired by J.R.R. Tolkien",
-    logline:
-      "A lone wizard advances across the bridge as darkness and fire gather ahead.",
-    directorNote:
-      "This is a non-commercial fan treatment in Doré engraving language: a newly composed engraving inspired by Tolkien, brought to life rather than an archival Doré plate. Motion was directed around Gandalf advancing alone with his cloak billowing, putting the emotional center on the lone wizard’s resolve rather than generic smoke and fire.",
-    visualDirection:
-      "Engraved line, plunging depth, and a small figure against overwhelming dark. The cloak and stride carry the scene.",
-    cinematography:
-      "The newly composed engraving is animated so the print stays readable while Gandalf’s advance becomes the action.",
-    sound:
-      "The short is built for the confrontation’s hush and the weight of “You cannot pass.”",
-    editing:
-      "One approach, one stand. The cut stays with the wizard rather than cutting away to fire.",
   },
   {
     filmId: "2128590294073667894",
@@ -192,15 +176,7 @@ export const craftNotes: CraftNote[] = [
     logline:
       "Before the first empires, humanity dreamed of dragons — worshipped, feared, and remembered.",
     directorNote:
-      "The series launch is a twelve-board cinematic widescreen piece marrying monumental Romantic landscapes with a painterly bestiary. The film is bookended by an eye emerging from darkness and a human reflected inside it, and the closing title was directed onto the physical book cover to honor the discovered-artifact ethos. Bjorn’s dramatic narration register was selected.",
-    visualDirection:
-      "Monumental landscape and painterly creature plates, framed as a chronicle opening rather than a creature feature.",
-    cinematography:
-      "Twelve widescreen boards move from darkness and an eye to reflected humanity and the physical book.",
-    sound:
-      "Bjorn’s dramatic narration gives the launch a ceremonial register.",
-    editing:
-      "The piece is bookended: eye from darkness, human in the reflection, title on the cover.",
+      "Codex Draconis: Of Scale and Shadow — Series Introduction is a 60-second cinematic dark fantasy film introducing an original anthology dedicated to dragons across world mythology, folklore, and literature. Inspired by my existing illustrated dragon bestiary and the narrative format of my Field Notes from Beyond the Veil series, I conceived the project as an exploration of dragons not merely as fantastical creatures, but as manifestations of humanity’s deepest fears, ambitions, spiritual beliefs, and moral struggles. As creator, director, and editor, I established the anthology’s overarching artistic identity, narrative philosophy, and cinematic language, emphasizing monumental creature design, dramatic chiaroscuro, ancient landscapes, and an atmosphere of mythological grandeur. Through an iterative collaboration with ChatGPT, I developed the narration, twelve-scene storyboard, visual compositions, animation direction, and musical concept, carefully orchestrating the progression from primordial mystery to philosophical reflection. My creative decisions included representing dragons from diverse cultural traditions, juxtaposing their destructive and sacred qualities, and using the imagery of an ancient illuminated codex as a unifying narrative device. The production workflow utilized ChatGPT for conceptual development, scriptwriting, and image generation; Runway with Kling 3.0 Standard for cinematic animation; ElevenLabs for narration using the deep, authoritative Bjorn voice and original orchestral music; and CapCut for editing, sequencing, and audio synchronization. Beyond serving as a standalone short film, the introduction establishes a cohesive creative framework for an ongoing cinematic anthology, demonstrating my approach to human-directed, AI-assisted filmmaking through worldbuilding, comparative mythology, visual symbolism, and deliberate artistic direction.",
   },
   {
     filmId: "2130759182970470462",
@@ -208,15 +184,7 @@ export const craftNotes: CraftNote[] = [
     logline:
       "In ancient Persia, darkness took the form of a dragon that even chains could not end.",
     directorNote:
-      "This Persian mythology adaptation is a roughly thirty-second episode moving from storm dragon to serpent king to confinement beneath Mount Damavand, closing on an unsettling provisional prophecy. Unnatural synchronized tongue motion was corrected, and a seven-second opening shot was generated natively rather than stretched in the edit.",
-    visualDirection:
-      "Storm, crown, mountain prison. The dragon is tyranny made visible, then chained without being ended.",
-    cinematography:
-      "The opening seven seconds were generated at native duration so the first image did not have to be stretched.",
-    sound:
-      "Weight, wind, and a low ceremonial pulse carry legend into imprisonment.",
-    editing:
-      "Storm dragon, serpent king, confinement, prophecy. Creature motion was corrected before the cut was locked.",
+      "Codex Draconis: Of Scale and Shadow — Entry I: Aži Dahāka, the Dragon of Darkness is a cinematic dark fantasy short film exploring the ancient Persian myth of Aži Dahāka, the three-headed dragon of ruin, his association with the serpent-crowned tyrant Zahhāk, and his eventual imprisonment beneath Mount Damavand by the legendary hero Fereydun. As creator, director, and editor, I sought to translate Persian mythology into a visually immersive cinematic experience while establishing the storytelling framework for subsequent entries in the Codex Draconis anthology. Through an iterative collaboration with ChatGPT, I developed the narrative, storyboard, creature design, visual compositions, and animation choreography, drawing upon ancient Persian architecture, Zoroastrian cosmology, and the symbolic struggle between creation and destruction. I directed the film’s distinctive aesthetic through a palette of obsidian black, burnished bronze, blood red, and antique gold, while emphasizing monumental scale, dramatic chiaroscuro, and an atmosphere of supernatural dread. The production workflow utilized ChatGPT for mythological exploration, scriptwriting, and image generation; Runway and Kling for cinematic animation; ElevenLabs for narration using the series’ established Bjorn voice and an original orchestral score incorporating traditional Persian instrumentation; and CapCut for editing, pacing, and audio synchronization. The project demonstrates my approach to human-directed, AI-assisted filmmaking, combining cultural mythology, visual storytelling, and iterative creative experimentation to explore the enduring nature of evil and humanity’s attempts to contain it.",
   },
   {
     filmId: "2132208164053434413",
@@ -265,6 +233,14 @@ export const craftNotes: CraftNote[] = [
       "Voice was auditioned so the opening tercet could sit on the engraving without overwhelming it.",
     editing:
       "Ten seconds, one constraint: the print stays recognizable, and the descent has begun.",
+  },
+  {
+    filmId: "2135831925608567133",
+    identification: "Fan Treatment — non-commercial study inspired by J.R.R. Tolkien",
+    logline:
+      "In the War of Wrath, Eärendil faced Morgoth’s mightiest dragon—and broke a mountain range bringing him down.",
+    directorNote:
+      "Codex Draconis: Of Scale and Shadow — Entry II: Ancalagon the Black is a cinematic dark fantasy short film adapting the climactic confrontation between Eärendil and Morgoth’s mightiest dragon during the War of Wrath in J.R.R. Tolkien’s The Silmarillion. As creator, director, and editor, I established the film’s visual identity, narrative structure, creature design, cinematography, and emotional progression, balancing fidelity to Tolkien’s mythology with creative interpretations that heightened the spectacle of the aerial battle. Through an iterative collaboration with ChatGPT, I developed the storyboard, refined visual compositions, maintained character and creature consistency, choreographed action sequences, and synchronized narration with the evolving edit. I exercised creative oversight throughout production, rejecting unsatisfactory generations and refining details ranging from sword-strike choreography and camera perspective to atmospheric movement and the physical aftermath of Ancalagon’s fall. The production workflow utilized ChatGPT for creative development and image generation, Runway with Kling 3.0 Pro for image-to-video animation, ElevenLabs for narration using the series’ established Bjorn voice and orchestral score development, and CapCut for editing, sequencing, and audio synchronization. The project demonstrates a human-directed, AI-assisted filmmaking process that combines mythological storytelling, cinematic worldbuilding, technical experimentation, and deliberate artistic decision-making to explore the enduring Tolkienian theme of light overcoming darkness.",
   },
 ];
 

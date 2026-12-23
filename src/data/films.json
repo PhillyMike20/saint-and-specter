@@ -1,5 +1,33 @@
 [
   {
+    "id": "2135831925608567133",
+    "title": "Codex Draconis: Of Scale and Shadow — Entry II: Ancalagon the Black",
+    "series": "Codex Draconis",
+    "entry": "Entry II",
+    "kind": "flagship",
+    "post_url": "https://x.com/SaintandSpecter/status/2135831925608567133",
+    "caption": "Before Smaug, there was darkness with wings.\n\nIn the War of Wrath, Eärendil faced Morgoth’s mightiest dragon—and broke a mountain range bringing him down.\n\nCODEX DRACONIS: Of Scale and Shadow\nEntry II — Ancalagon the Black\n\nTolkien tribute · 🔊 Sound on.\n\n#Tolkien #Dragons",
+    "duration_seconds": 28.17,
+    "aspect": "1916x1080",
+    "orientation": "landscape",
+    "posted_at_et": "2026-12-23T15:16:27-05:00",
+    "posted_display_et": "Wed Dec 23, 2026 3:16 PM ET",
+    "thumbnail": "/media/films/2135831925608567133.jpg",
+    "status": "published",
+    "note": "Non-commercial fan treatment. Saint & Specter does not own rights to J.R.R. Tolkien’s legendarium.",
+    "identification": "Fan Treatment — non-commercial study inspired by J.R.R. Tolkien",
+    "fanTreatment": true,
+    "archivalArtifacts": [
+      {
+        "kind": "conceptArt",
+        "src": "/media/artifacts/dragon-day-ancalagon-the-black-bestiary-page.jpg",
+        "alt": "Illustrated Dragon Day bestiary page for Ancalagon the Black",
+        "title": "Original Dragon Day Bestiary Page — Ancalagon the Black",
+        "directorNote": "This illustrated Dragon Day bestiary page for Ancalagon the Black was first posted on October 28, 2026. It is the matching archival plate for this Codex Draconis fan treatment of Ancalagon the Black."
+      }
+    ]
+  },
+  {
     "id": "2134718061714522405",
     "title": "Field Notes from Beyond the Veil — Entry IV: The Colour Out of Space — The Last Remnant",
     "series": "Field Notes from Beyond the Veil",
@@ -221,32 +249,6 @@
         "directorNote": "This is Field Notes No. 002: The King in Yellow, first posted as a Fathomless Friday entry on October 30, 2026. On December 5, 2026, Michael shared it again in a reply to this film as “the illustrated field notes accompanying Entry II — The King in Yellow: The Forbidden Play,” with the scholar’s observations of Carcosa, the Yellow Sign, and the mysterious figure that haunts his visions."
       }
     ]
-  },
-  {
-    "id": "2129047215830098013",
-    "title": "Fathomless Friday — Name This Cosmic Being",
-    "series": "Fathomless Friday",
-    "entry": null,
-    "kind": "short clip",
-    "post_url": "https://x.com/SaintandSpecter/status/2129047215830098013",
-    "caption": "I thought it would be fun to let you all name this one.\n\nIf you encountered this mysterious cosmic being beyond the edges of our universe, what would you call it?\n\n#FathomlessFriday #CosmicHorror #Lovecraftian #SaintAndSpecter",
-    "duration_seconds": 5.04,
-    "aspect": "836x1116",
-    "orientation": "portrait",
-    "posted_at_et": "2026-12-04T21:56:26-05:00",
-    "posted_display_et": "Fri Dec 04, 2026 9:56 PM ET",
-    "metrics": {
-      "views": 347,
-      "likes": 12,
-      "bookmarks": 4,
-      "reposts": 2,
-      "replies": 2,
-      "quotes": 0
-    },
-    "thumbnail": "/media/films/2129047215830098013.jpg",
-    "status": "published",
-    "note": "5s clip; viewer naming prompt.",
-    "identification": "Short cosmic-horror clip"
   },
   {
     "id": "2128590294073667894",
@@ -543,33 +545,6 @@
     "status": "published",
     "note": "Personal tribute to Guillermo del Toro, posted on his birthday, Oct 9, 2026.",
     "identification": "A thank-you film to Guillermo del Toro for Pan’s Labyrinth"
-  },
-  {
-    "id": "2105129417185845430",
-    "title": "Gandalf vs. the Balrog as a Gustave Doré Engraving",
-    "series": "Fan Treatment",
-    "entry": null,
-    "kind": "cinematic short",
-    "post_url": "https://x.com/SaintandSpecter/status/2105129417185845430",
-    "caption": "TOLKIEN TUESDAY\n\nI thought it would be interesting to imagine Gandalf’s confrontation with the Balrog as a Gustave Doré engraving—and then take it one step further by bringing the engraving to life.\n\nThe animation really comes alive in Gandalf’s approach—the lone wizard moving deliberately across the bridge, his cloak whipping behind him as the darkness and fire gather ahead. There’s something almost mythic about that solitary figure walking toward an overwhelming force. It gives the whole scene a distinctly Doré-like grandeur.\n\nFor a moment, it feels less like an illustration being animated and more like stepping inside one of Doré’s engravings.\n\nLight against shadow in the depths of Moria.\n\n“You cannot pass.”\n\n#TolkienTuesday #GustaveDore #LordOfTheRings #AIArt",
-    "duration_seconds": 11.77,
-    "aspect": "1080x1352",
-    "orientation": "portrait",
-    "posted_at_et": "2026-09-29T22:55:39-05:00",
-    "posted_display_et": "Tue Sep 29, 2026 10:55 PM ET",
-    "metrics": {
-      "views": 16424,
-      "likes": 930,
-      "bookmarks": 110,
-      "reposts": 100,
-      "replies": 6,
-      "quotes": 2
-    },
-    "thumbnail": "/media/films/2105129417185845430.jpg",
-    "status": "published",
-    "identification": "Fan Treatment — non-commercial Doré-language study inspired by J.R.R. Tolkien",
-    "fanTreatment": true,
-    "note": "Non-commercial fan treatment. Saint & Specter does not own rights to J.R.R. Tolkien’s legendarium."
   },
   {
     "id": "2102829713978786025",

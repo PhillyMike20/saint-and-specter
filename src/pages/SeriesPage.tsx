@@ -1,8 +1,9 @@
 import { Link } from "react-router-dom";
 import { DocumentTitle } from "../components/DocumentTitle";
+import { FanTreatmentBadge } from "../components/FanTreatmentBadge";
 import { Divider, Star } from "../components/Ornament";
 import { PageHeader } from "../components/PageHeader";
-import { formatRuntime, getFilm } from "../data/films";
+import { formatRuntime, getFilm, isFanTreatment } from "../data/films";
 import { flagshipSeries } from "../data/series";
 
 export function SeriesPage() {
@@ -48,6 +49,11 @@ export function SeriesPage() {
                       <h3 className="mt-3 font-display text-2xl tracking-[0.06em] text-ivory uppercase group-hover:text-gold-bright">
                         {film.title}
                       </h3>
+                      {isFanTreatment(film) && (
+                        <p className="mt-3">
+                          <FanTreatmentBadge />
+                        </p>
+                      )}
                       {film.identification && (
                         <p className="mt-3 font-body text-base text-muted">
                           {film.identification}

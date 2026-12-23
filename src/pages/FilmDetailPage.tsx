@@ -7,12 +7,10 @@ import { getCraftNote } from "../data/craft";
 import { getRelatedCraft } from "../data/relatedCraft";
 import {
   FAN_TREATMENT_NOTICE,
-  filmSynopsis,
   filmYear,
   formatRuntime,
   getFilm,
   isFanTreatment,
-  thematicFocus,
 } from "../data/films";
 
 export function FilmDetailPage() {
@@ -104,19 +102,24 @@ export function FilmDetailPage() {
         </div>
       </section>
 
-      <section className="mx-auto mt-16 max-w-3xl px-6">
-        <p className="tracked text-sm text-gold">Synopsis</p>
-        <p className="mt-4 font-serif text-xl leading-relaxed text-ivory italic">
-          {filmSynopsis(film)}
-        </p>
-        <p className="mt-6 font-body text-base leading-relaxed text-muted">
-          Thematic focus: {thematicFocus(film)}
-        </p>
-      </section>
+      {craft && (
+        <section className="mx-auto mt-16 max-w-3xl px-6">
+          <p className="tracked text-sm text-gold">Director&rsquo;s Notes &amp; Craft</p>
+          <h2 className="silver-text mt-4 font-display text-2xl tracking-[0.08em] uppercase">
+            How the Film Was Directed
+          </h2>
+          <p className="mt-4 font-body text-base text-muted">{craft.identification}</p>
+          <p className="mt-5 font-serif text-xl text-ivory italic">{craft.logline}</p>
+          <p className="mt-6 font-body text-lg leading-relaxed text-ivory">
+            {craft.directorNote}
+          </p>
+          <CraftDetails craft={craft} />
+        </section>
+      )}
 
-      <Divider className="mx-auto mt-14 max-w-3xl px-6" />
+      {craft && <Divider className="mx-auto mt-14 max-w-3xl px-6" />}
 
-      <section className="mx-auto mt-12 max-w-3xl px-6">
+      <section className={`mx-auto max-w-3xl px-6 ${craft ? "mt-12" : "mt-16"}`}>
         <p className="tracked text-sm text-gold">Full Caption</p>
         <div className="mt-5 whitespace-pre-wrap font-body text-lg leading-relaxed text-ivory">
           {film.caption}
@@ -130,29 +133,6 @@ export function FilmDetailPage() {
         )}
         <p className="mt-6 font-body text-base text-muted">{film.posted_display_et}</p>
       </section>
-
-      {craft && (
-        <>
-          <Divider className="mx-auto mt-14 max-w-3xl px-6" />
-          <section className="mx-auto mt-12 max-w-3xl px-6">
-            <p className="tracked text-sm text-gold">Director&rsquo;s Notes &amp; Craft</p>
-            <h2 className="silver-text mt-4 font-display text-2xl tracking-[0.08em] uppercase">
-              How the Film Was Directed
-            </h2>
-            <p className="mt-4 font-body text-base text-muted">{craft.identification}</p>
-            <p className="mt-5 font-serif text-xl text-ivory italic">{craft.logline}</p>
-            <p className="mt-6 font-body text-lg leading-relaxed text-ivory">
-              {craft.directorNote}
-            </p>
-            <dl className="mt-10 space-y-8">
-              <CraftItem label="Visual Direction" body={craft.visualDirection} />
-              <CraftItem label="AI-Assisted Cinematography" body={craft.cinematography} />
-              <CraftItem label="Sound Design" body={craft.sound} />
-              <CraftItem label="Editing" body={craft.editing} />
-            </dl>
-          </section>
-        </>
-      )}
 
       {archivalArtifacts.length > 0 && (
         <>
@@ -209,6 +189,34 @@ export function FilmDetailPage() {
         </>
       )}
     </main>
+  );
+}
+
+function CraftDetails({
+  craft,
+}: {
+  craft: {
+    visualDirection?: string;
+    cinematography?: string;
+    sound?: string;
+    editing?: string;
+  };
+}) {
+  const items = [
+    { label: "Visual Direction", body: craft.visualDirection },
+    { label: "AI-Assisted Cinematography", body: craft.cinematography },
+    { label: "Sound Design", body: craft.sound },
+    { label: "Editing", body: craft.editing },
+  ].filter((item): item is { label: string; body: string } => Boolean(item.body?.trim()));
+
+  if (items.length === 0) return null;
+
+  return (
+    <dl className="mt-10 space-y-8">
+      {items.map((item) => (
+        <CraftItem key={item.label} label={item.label} body={item.body} />
+      ))}
+    </dl>
   );
 }
 

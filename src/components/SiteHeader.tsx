@@ -5,8 +5,8 @@ import { Star } from "./Ornament";
 const nav = [
   { label: "Home", to: "/" },
   { label: "Films", to: "/films" },
-  { label: "Flagship Series", to: "/series" },
   { label: "Plates", to: "/gallery" },
+  { label: "Flagship Series", to: "/series" },
   { label: "Original Worlds", to: "/worlds" },
   { label: "Director’s Profile", to: "/portfolio" },
   { label: "Marginalia", to: "/marginalia" },
@@ -41,14 +41,14 @@ export function SiteHeader() {
           </span>
         </Link>
 
-        <nav className="hidden min-w-0 items-center gap-0 xl:flex" aria-label="Main">
+        <nav className="hidden min-w-0 items-center gap-1 xl:flex 2xl:gap-1.5" aria-label="Main">
           {nav.map((item) => (
             <NavLink
               key={item.to}
               to={item.to}
               end={item.to === "/"}
               className={({ isActive }) =>
-                `inline-flex min-h-11 items-center whitespace-nowrap px-1.5 py-2 text-[0.85rem] font-medium tracking-wide transition-colors duration-300 xl:px-2 xl:text-[0.9rem] 2xl:px-2.5 2xl:text-[0.95rem] ${
+                `inline-flex min-h-11 items-center whitespace-nowrap px-2 py-2 text-[0.85rem] font-medium tracking-wide transition-colors duration-300 xl:px-2.5 xl:text-[0.9rem] 2xl:px-3 2xl:text-[0.95rem] ${
                   isActive ? "text-gold-bright" : "text-silver hover:text-gold-bright"
                 }`
               }

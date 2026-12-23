@@ -32,6 +32,7 @@ export const flagshipSeries: FlagshipSeries[] = [
     entries: [
       { filmId: "2128297704686281001", label: "Series Launch" },
       { filmId: "2130759182970470462", label: "Entry I: Aži Dahāka — The Dragon of Darkness" },
+      { filmId: "2135831925608567133", label: "Entry II: Ancalagon the Black" },
     ],
   },
   {
