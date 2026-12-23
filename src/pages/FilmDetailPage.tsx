@@ -144,12 +144,7 @@ export function FilmDetailPage() {
             <p className="mt-6 font-body text-lg leading-relaxed text-ivory">
               {craft.directorNote}
             </p>
-            <dl className="mt-10 space-y-8">
-              <CraftItem label="Visual Direction" body={craft.visualDirection} />
-              <CraftItem label="AI-Assisted Cinematography" body={craft.cinematography} />
-              <CraftItem label="Sound Design" body={craft.sound} />
-              <CraftItem label="Editing" body={craft.editing} />
-            </dl>
+            <CraftDetails craft={craft} />
           </section>
         </>
       )}
@@ -209,6 +204,34 @@ export function FilmDetailPage() {
         </>
       )}
     </main>
+  );
+}
+
+function CraftDetails({
+  craft,
+}: {
+  craft: {
+    visualDirection?: string;
+    cinematography?: string;
+    sound?: string;
+    editing?: string;
+  };
+}) {
+  const items = [
+    { label: "Visual Direction", body: craft.visualDirection },
+    { label: "AI-Assisted Cinematography", body: craft.cinematography },
+    { label: "Sound Design", body: craft.sound },
+    { label: "Editing", body: craft.editing },
+  ].filter((item): item is { label: string; body: string } => Boolean(item.body?.trim()));
+
+  if (items.length === 0) return null;
+
+  return (
+    <dl className="mt-10 space-y-8">
+      {items.map((item) => (
+        <CraftItem key={item.label} label={item.label} body={item.body} />
+      ))}
+    </dl>
   );
 }
 

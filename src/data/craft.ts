@@ -3,10 +3,10 @@ export interface CraftNote {
   identification: string;
   logline: string;
   directorNote: string;
-  visualDirection: string;
-  cinematography: string;
-  sound: string;
-  editing: string;
+  visualDirection?: string;
+  cinematography?: string;
+  sound?: string;
+  editing?: string;
 }
 
 export const craftNotes: CraftNote[] = [
@@ -249,6 +249,14 @@ export const craftNotes: CraftNote[] = [
       "Voice was auditioned so the opening tercet could sit on the engraving without overwhelming it.",
     editing:
       "Ten seconds, one constraint: the print stays recognizable, and the descent has begun.",
+  },
+  {
+    filmId: "2135831925608567133",
+    identification: "Fan Treatment — non-commercial study inspired by J.R.R. Tolkien",
+    logline:
+      "In the War of Wrath, Eärendil faced Morgoth’s mightiest dragon—and broke a mountain range bringing him down.",
+    directorNote:
+      "Codex Draconis: Of Scale and Shadow — Entry II: Ancalagon the Black is a cinematic dark fantasy short film adapting the climactic confrontation between Eärendil and Morgoth’s mightiest dragon during the War of Wrath in J.R.R. Tolkien’s The Silmarillion. As creator, director, and editor, I established the film’s visual identity, narrative structure, creature design, cinematography, and emotional progression, balancing fidelity to Tolkien’s mythology with creative interpretations that heightened the spectacle of the aerial battle. Through an iterative collaboration with ChatGPT, I developed the storyboard, refined visual compositions, maintained character and creature consistency, choreographed action sequences, and synchronized narration with the evolving edit. I exercised creative oversight throughout production, rejecting unsatisfactory generations and refining details ranging from sword-strike choreography and camera perspective to atmospheric movement and the physical aftermath of Ancalagon’s fall. The production workflow utilized ChatGPT for creative development and image generation, Runway with Kling 3.0 Pro for image-to-video animation, ElevenLabs for narration using the series’ established Bjorn voice and orchestral score development, and CapCut for editing, sequencing, and audio synchronization. The project demonstrates a human-directed, AI-assisted filmmaking process that combines mythological storytelling, cinematic worldbuilding, technical experimentation, and deliberate artistic decision-making to explore the enduring Tolkienian theme of light overcoming darkness.",
   },
 ];
 
