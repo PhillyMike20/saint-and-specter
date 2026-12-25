@@ -28,6 +28,13 @@ export interface FilmArchivalArtifact {
   directorNote: string;
 }
 
+export interface FilmSourceIllustration {
+  src: string;
+  alt: string;
+  title: string;
+  caption: string;
+}
+
 export interface Film {
   id: string;
   title: string;
@@ -48,6 +55,7 @@ export interface Film {
   identification?: string;
   fanTreatment?: boolean;
   archivalArtifacts?: FilmArchivalArtifact[];
+  sourceIllustrations?: FilmSourceIllustration[];
 }
 
 export const films = filmsJson as Film[];
@@ -111,7 +119,7 @@ export function thematicFocus(film: Film): string {
     return "Supernatural action cinema, mythic confrontation, and the last hunt.";
   }
   if (film.series?.includes("Inferno")) {
-    return "Dante, Doré, and the descent into a forest where the straight path is lost.";
+    return "Dante Alighieri’s Inferno, with scenes inspired by Gustave Doré’s illustrations, from the dark wood to Beatrice’s plea to Virgil.";
   }
   if (film.title.includes("Green Lantern")) {
     return "A fan-made Weird West tribute: frontier myth, strange light, and a rider facing the unknown.";

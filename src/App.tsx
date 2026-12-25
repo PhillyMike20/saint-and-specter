@@ -20,6 +20,10 @@ export function App() {
         <Route element={<Layout />}>
           <Route index element={<HomePage />} />
           <Route path="films" element={<FilmsPage />} />
+          <Route
+            path="films/2131133743381516782"
+            element={<Navigate to="/films/2136552008333099431" replace />}
+          />
           <Route path="films/:id" element={<FilmDetailPage />} />
           <Route path="gallery" element={<GalleryPage />} />
           <Route path="worlds" element={<OriginalWorldsPage />} />
