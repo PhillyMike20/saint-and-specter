@@ -54,7 +54,7 @@ const relatedByFilmId: Record<string, RelatedCraft> = {
     includeInfluences: true,
   },
   // Inferno
-  "2131133743381516782": {
+  "2136552008333099431": {
     leaves: [LEAF_IV, LEAF_I],
     includeInfluences: true,
   },

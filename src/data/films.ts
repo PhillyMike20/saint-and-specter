@@ -111,7 +111,7 @@ export function thematicFocus(film: Film): string {
     return "Supernatural action cinema, mythic confrontation, and the last hunt.";
   }
   if (film.series?.includes("Inferno")) {
-    return "Dante, Doré, and the descent into a forest where the straight path is lost.";
+    return "Dante, Doré, and a cinematic descent from the dark wood to Beatrice’s plea to Virgil.";
   }
   if (film.title.includes("Green Lantern")) {
     return "A fan-made Weird West tribute: frontier myth, strange light, and a rider facing the unknown.";

@@ -39,7 +39,7 @@ export const flagshipSeries: FlagshipSeries[] = [
     slug: "inferno",
     title: "Inferno: Doré Brought to Life",
     framing:
-      "Archival living engravings. Dante’s descent begins with a print that remains recognizable, barely moving, and newly alive.",
-    entries: [{ filmId: "2131133743381516782", label: "Canto I: The Dark Wood of Error" }],
+      "Photorealistic historical fantasy after Gustave Doré’s Inferno. Dante’s descent begins in the dark wood and continues to Beatrice’s plea to Virgil.",
+    entries: [{ filmId: "2136552008333099431", label: "Cantos I & II" }],
   },
 ];
