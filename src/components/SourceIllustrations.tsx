@@ -39,7 +39,7 @@ export function SourceIllustrations({ illustrations }: SourceIllustrationsProps)
         {SOURCE_ILLUSTRATIONS_INTRO}
       </p>
 
-      <div className="mt-10 grid grid-cols-1 gap-12 md:grid-cols-2 md:gap-x-8 md:gap-y-14">
+      <div className="mt-10 grid grid-cols-1 gap-12 md:grid-cols-2 md:grid-rows-[auto_auto_auto] md:gap-x-8 md:gap-y-0">
         {illustrations.map((illustration, index) => (
           <SourceIllustrationPlate
             key={illustration.src}
@@ -74,7 +74,7 @@ function SourceIllustrationPlate({
   onEnlarge: () => void;
 }) {
   return (
-    <article className="flex h-full flex-col">
+    <article className="grid grid-rows-[auto_auto_auto] md:row-span-3 md:grid-rows-subgrid">
       <h3 className="silver-text font-display text-xl tracking-[0.08em] uppercase sm:text-2xl">
         {illustration.title}
       </h3>
