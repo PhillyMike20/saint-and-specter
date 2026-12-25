@@ -180,7 +180,7 @@ export const craftNotes: CraftNote[] = [
   },
   {
     filmId: "2136552008333099431",
-    identification: "Dante literary adaptation of Gustave Doré’s Inferno",
+    identification: "Cinematic adaptation of Dante Alighieri’s Inferno, with scenes inspired by two of Gustave Doré’s illustrations for the text",
     logline:
       "From the dark wood to Beatrice’s plea to Virgil.",
     directorNote:

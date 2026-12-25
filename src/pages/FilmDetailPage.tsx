@@ -3,6 +3,7 @@ import { ArchivalArtifacts } from "../components/ArchivalArtifacts";
 import { DocumentTitle } from "../components/DocumentTitle";
 import { FanTreatmentBadge } from "../components/FanTreatmentBadge";
 import { Divider, Star } from "../components/Ornament";
+import { SourceIllustrations } from "../components/SourceIllustrations";
 import { getCraftNote } from "../data/craft";
 import { getRelatedCraft } from "../data/relatedCraft";
 import {
@@ -33,6 +34,7 @@ export function FilmDetailPage() {
   const related = getRelatedCraft(film.id);
   const fanTreatment = isFanTreatment(film);
   const archivalArtifacts = film.archivalArtifacts ?? [];
+  const sourceIllustrations = film.sourceIllustrations ?? [];
 
   return (
     <main className="pb-24">
@@ -133,6 +135,15 @@ export function FilmDetailPage() {
         )}
         <p className="mt-6 font-body text-base text-muted">{film.posted_display_et}</p>
       </section>
+
+      {sourceIllustrations.length > 0 && (
+        <>
+          <Divider className="mx-auto mt-14 max-w-5xl px-6" />
+          <section className="mx-auto mt-12 max-w-5xl px-6">
+            <SourceIllustrations illustrations={sourceIllustrations} />
+          </section>
+        </>
+      )}
 
       {archivalArtifacts.length > 0 && (
         <>

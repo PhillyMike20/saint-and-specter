@@ -1,8 +1,8 @@
 [
   {
     "id": "2136552008333099431",
-    "title": "Inferno: Doré Brought to Life — Cantos I & II",
-    "series": "Inferno — Doré Brought to Life",
+    "title": "Dante Alighieri’s Inferno — Cantos I & II",
+    "series": "Dante Alighieri’s Inferno (After Gustave Doré)",
     "entry": "Cantos I & II",
     "kind": "cinematic short",
     "post_url": "https://x.com/SaintandSpecter/status/2136552008333099431",
@@ -23,7 +23,21 @@
     "thumbnail": "/media/films/2136552008333099431.jpg",
     "status": "published",
     "note": "Series opener.",
-    "identification": "Dante literary adaptation of Gustave Doré’s Inferno"
+    "identification": "Cinematic adaptation of Dante Alighieri’s Inferno, with scenes inspired by two of Gustave Doré’s illustrations for the text",
+    "sourceIllustrations": [
+      {
+        "src": "/media/films/2136552008333099431-dore-canto-1.jpg",
+        "alt": "Gustave Doré’s 1861 engraving of Dante lost in the dark wood, from Canto I of Dante Alighieri’s Inferno",
+        "title": "Canto I — Dante Lost in the Dark Wood",
+        "caption": "Gustave Doré (1861), illustration for Dante Alighieri’s Inferno"
+      },
+      {
+        "src": "/media/films/2136552008333099431-dore-canto-2.jpg",
+        "alt": "Gustave Doré’s 1861 engraving of Beatrice summoning Virgil to guide Dante, from Canto II of Dante Alighieri’s Inferno",
+        "title": "Canto II — Beatrice Summoning Virgil to Guide Dante",
+        "caption": "Gustave Doré (1861), illustration for Dante Alighieri’s Inferno"
+      }
+    ]
   },
   {
     "id": "2135831925608567133",

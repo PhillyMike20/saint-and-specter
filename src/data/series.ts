@@ -37,9 +37,9 @@ export const flagshipSeries: FlagshipSeries[] = [
   },
   {
     slug: "inferno",
-    title: "Inferno: Doré Brought to Life",
+    title: "Dante Alighieri’s Inferno (After Gustave Doré)",
     framing:
-      "Photorealistic historical fantasy after Gustave Doré’s Inferno. Dante’s descent begins in the dark wood and continues to Beatrice’s plea to Virgil.",
+      "A cinematic adaptation of Dante Alighieri’s Inferno, with scenes inspired by Gustave Doré’s 1861 illustrations for the text. Dante’s descent begins in the dark wood and continues to Beatrice’s plea to Virgil.",
     entries: [{ filmId: "2136552008333099431", label: "Cantos I & II" }],
   },
 ];
