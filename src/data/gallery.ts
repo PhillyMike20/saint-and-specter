@@ -75,15 +75,6 @@ const artworks: ArtworkRecord[] = [
     height: 2048,
   },
   {
-    slug: "princess-of-barsoom",
-    title: "Dejah Thoris",
-    category: "Classical Literature",
-    note: "The incomparable Dejah Thoris.\n\nPrincess of Helium. Diplomat. Warrior. A symbol of grace and courage beneath the dying skies of Barsoom.\n\nFew heroines in science fantasy have inspired the imagination quite like Edgar Rice Burroughs' timeless creation.",
-    alt: "A regal figure in a carved golden doorway overlooking twin moons and red desert spires",
-    width: 1022,
-    height: 1536,
-  },
-  {
     slug: "threshold-of-light",
     title: "Galadriel",
     category: "Classical Literature",
@@ -208,15 +199,6 @@ const artworks: ArtworkRecord[] = [
     alt: "SPQR banners, a triumphal arch, the Pantheon dome, and a sunlit marble forum in Imperial Rome",
     width: 1363,
     height: 2048,
-  },
-  {
-    slug: "medusa",
-    title: "Medusa",
-    category: "Myth & Legend",
-    note: "A silver-draped Gorgon stands among moonlit Greek ruins, stone reliefs watching as the serpents of her hair catch the night.",
-    alt: "A silver-draped Gorgon framed by moonlit Greek ruins and stone reliefs",
-    width: 640,
-    height: 962,
   },
   {
     slug: "the-black-wyrm",
