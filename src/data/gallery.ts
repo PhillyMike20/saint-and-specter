@@ -39,6 +39,15 @@ interface ArtworkRecord {
  */
 const artworks: ArtworkRecord[] = [
   {
+    slug: "the-morrigan",
+    title: "The Morrígan",
+    category: "Myth & Legend",
+    note: "The Morrígan is often remembered as the raven goddess who circles above the battlefield, foretelling victory or doom.\n\nYet in many Irish tales, she also appears as a striking maiden—beautiful, regal, and mysterious. She can offer guidance, test a hero's character, or reveal the fate that awaits those who choose the path of war. Beauty and terror are never far apart in her presence.\n\nI wanted to capture that duality: not simply a goddess of battle, but an embodiment of fate itself, cloaked in raven feathers, crowned in twilight, and watched over by her faithful crows.\n\nOne of the most captivating figures in Celtic mythology.",
+    alt: "The Morrígan in black feathers, holding a sword among ravens and a triskelion battle standard",
+    width: 1365,
+    height: 2048,
+  },
+  {
     slug: "tyr-and-fenrir",
     title: "Man and Wolf",
     category: "Myth & Legend",
@@ -363,6 +372,15 @@ const artworks: ArtworkRecord[] = [
     height: 1448,
   },
   {
+    slug: "the-bitter-chalice",
+    title: "Alcohol — The False Angel of Oblivion",
+    category: "Allegory & Cosmic",
+    note: "🕯️ THROUGH THE VEIL THURSDAY — I\n\nShe promises peace. She offers forgetfulness. She asks only that you drink.\n\nBut look closely at her wings.\n\nToday begins a new series exploring humanity's demons—both literal and metaphorical—through dark allegorical art.\n\nFirst, we confront the spirit in the bottle.\n\nIs the greatest danger of temptation its cruelty—or its beauty?",
+    alt: "A crimson-robed dark angel offering a glowing cup to a kneeling supplicant beside an hourglass, shattered portrait, and broken watch",
+    width: 1536,
+    height: 2048,
+  },
+  {
     slug: "the-serpents-cup",
     title: "Hatred — The Poison We Drink",
     category: "Allegory & Cosmic",
@@ -377,6 +395,15 @@ const artworks: ArtworkRecord[] = [
     category: "Allegory & Cosmic",
     note: "What if heaven is more beautiful—and far stranger—than we ever imagined?",
     alt: "A radiant multi-winged seraph encircled by golden eye-studded wheels against a crimson nebula",
+    width: 1536,
+    height: 2048,
+  },
+  {
+    slug: "persephone",
+    title: "Persephone",
+    category: "Myth & Legend",
+    note: "A dual-realm portrait of the Queen of Spring and the Underworld, holding a split pomegranate between white blossoms and Cerberus.",
+    alt: "A dual-realm portrait of the Queen of Spring and the Underworld holding a split pomegranate between white blossoms and Cerberus",
     width: 1536,
     height: 2048,
   },
