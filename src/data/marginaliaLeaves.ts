@@ -30,7 +30,7 @@ export const laterLeaves: Essay[] = [
       { type: "heading", text: "Environments as Characters" },
       {
         type: "paragraph",
-        text: "I treat environments as characters, not as scenery waiting for an event. A forest can feel aware of the people who enter it. A ruined city can seem to remember a scale of ambition human history no longer possesses. A house can keep the arrangement of a chair, the stain on a threshold, the way a corridor holds sound after the people have gone. When a setting behaves this way, the camera does not need to announce danger. The audience begins to listen to the place itself.",
+        text: "I treat environments as characters, not as scenery waiting for an event. A forest can feel aware of the people who enter it. A ruined city can seem to challenge human history, as if the stones remember a scale of ambition we no longer possess. A house can keep the arrangement of a chair, the stain on a threshold, the way a corridor holds sound after the people have gone. When a setting behaves this way, the camera does not need to announce danger. The audience begins to listen to the place itself.",
       },
       {
         type: "paragraph",
@@ -70,7 +70,7 @@ export const laterLeaves: Essay[] = [
       { type: "heading", text: "Forbidden Thresholds" },
       {
         type: "paragraph",
-        text: "Descents matter to me because they are how a character enters that country with the body. A crypt, a submerged city, a sealed chamber, a passage beneath a ruined cathedral: these are not only locations. They turn physical movement into metaphysical discovery. To go down is to leave the daylight contract of ordinary life. The architecture narrows. Sound changes. The body understands, before the mind does, that a boundary has been crossed.",
+        text: "Descents matter to me because they carry a character into that country. A crypt, a submerged city, a sealed chamber, a passage beneath a ruined cathedral: these are not only locations. They turn physical movement into metaphysical discovery. To go down is to leave the daylight contract of ordinary life. The architecture narrows. Sound changes. The body understands, before the mind does, that a boundary has been crossed.",
       },
       {
         type: "paragraph",
@@ -118,7 +118,7 @@ export const laterLeaves: Essay[] = [
       },
       {
         type: "paragraph",
-        text: "The same restraint governs how such a form is shown. I am not interested in excess as proof of seriousness. A single disturbing image can be more memorable than an extended sequence of violence. Restraint, in this sense, is not timidity. It is the refusal to spend the body as spectacle when the true subject is a reality that will not stay inside familiar categories.",
+        text: "When such a form must be shown, restraint still matters. I am not interested in excess as proof of seriousness. A single disturbing image can be more memorable than an extended sequence of violence. Restraint, in this sense, is not timidity. It is the refusal to spend the body as spectacle when the true subject is a reality that will not stay inside familiar categories.",
       },
       { type: "heading", text: "The Temptation to Understand" },
       {
@@ -127,7 +127,7 @@ export const laterLeaves: Essay[] = [
       },
       {
         type: "paragraph",
-        text: "The temptation is understandable. If the entity threatens existence itself, then understanding feels like the last remaining defense. Yet cosmic horror is often cruelest to the person who looks longest. Knowledge does not restore the old map. It confirms that the old map was a local convenience. The scholar who continues anyway is not foolish in any simple sense. The need to know is human. The cost of knowing is the subject.",
+        text: "The temptation is understandable. If a cosmic entity threatens a person’s understanding of existence, then understanding feels like the last remaining defense. Yet cosmic horror is often cruelest to the person who looks longest. Knowledge does not restore the old map. It confirms that the old map was a local convenience. The scholar who continues anyway is not foolish in any simple sense. The need to know is human. The cost of knowing is the subject.",
       },
       { type: "heading", text: "What Remains After the Encounter" },
       {
@@ -136,7 +136,7 @@ export const laterLeaves: Essay[] = [
       },
       {
         type: "paragraph",
-        text: "In *Field Notes from Beyond the Veil*, that figure is the recovered journal itself as much as any single investigator: a record that continues because someone believed the encounter had to be preserved. The horror is not only that something ancient was seen. It is that seeing obliged a human mind to rearrange its account of reality, and that the rearrangement did not restore safety.",
+        text: "In *Field Notes from Beyond the Veil*, the witness is the recovered journal itself as much as any single investigator: a record that continues because someone believed the encounter had to be preserved. The horror is not only that something ancient was seen. It is that seeing obliged a human mind to rearrange its account of reality, and that the rearrangement did not restore safety.",
       },
     ],
     closingThought:
@@ -172,7 +172,7 @@ export const laterLeaves: Essay[] = [
       { type: "heading", text: "Color and Camera Discipline" },
       {
         type: "paragraph",
-        text: "Color, for me, should feel graded by a person rather than processed by a fashion. I avoid artificial sepia, orange washes, overprocessed HDR, and oversaturation. Dark horror lives more truthfully in cold blue-gray shadows, deep blacks, pale moonlight, and restrained warm accents. Sacred, mythological, Romantic, and Symbolist works may welcome luminous gold, candlelight, and richer color when the subject asks for it. Neutral-to-cool grading is a preference for certain cinematic subjects, especially atmospheric horror, not a rule for every picture. If every frame is gilded, nothing is holy; if every sacred image is forced into cold shadow, the subject has been denied its own light.",
+        text: "Color, for me, should feel graded by a person rather than processed by a fashion. I avoid artificial sepia, orange washes, overprocessed HDR, and oversaturation. Dark horror lives more truthfully in cold blue-gray shadows, deep blacks, pale moonlight, and restrained warm accents. Sacred, mythological, Romantic, and Symbolist works may welcome luminous gold, candlelight, and richer color when the subject asks for it. I often prefer a neutral-to-cool grade for atmospheric horror, without treating that preference as a rule for every picture. If every frame is gilded, nothing is holy; if every sacred image is forced into cold shadow, the subject has been denied its own light.",
       },
       {
         type: "paragraph",
@@ -305,7 +305,7 @@ export const laterLeaves: Essay[] = [
       { type: "heading", text: "The Pull of an Older World" },
       {
         type: "paragraph",
-        text: "Folk horror is not the same tradition as Flanagan’s haunted rooms, and I do not want the two collapsed into one preference. Flanagan’s work grounds the supernatural in grief, memory, family, faith, and personal moral consequence. Folk horror roots terror in place, ritual, inherited belief, and the demand a community makes of an outsider. What they share is a principle: horror becomes more meaningful when supernatural events emerge from a fully realized human world. Folk horror draws me because it can make an old custom feel beautiful right up to the point when the audience realizes what it asks of an outsider. The dread is not only in the rite. It is in the coherence of a way of life that does not need the visitor’s consent. I am pulled by that older world: its songs, its seasons, its certainty, and the loneliness of the person who cannot enter it without being used by it.",
+        text: "Folk horror is a different tradition from Flanagan’s haunted rooms. His work grounds the supernatural in grief, memory, family, faith, and personal moral consequence. Folk horror roots terror in place, ritual, inherited belief, and the demand a community makes of an outsider. They meet in a shared principle: horror becomes more meaningful when supernatural events emerge from a fully realized human world. Folk horror draws me because it can make an old custom feel beautiful right up to the point when the audience realizes what it asks of an outsider. The dread is not only in the rite. It is in the coherence of a way of life that does not need the visitor’s consent. I am pulled by that older world: its songs, its seasons, its certainty, and the loneliness of the person who cannot enter it without being used by it.",
       },
       {
         type: "paragraph",
@@ -326,7 +326,7 @@ export const laterLeaves: Essay[] = [
       },
       {
         type: "paragraph",
-        text: "From Flanagan I take the demand that the haunting belong to a life already carrying grief, faith, or unfinished moral business. From folk horror I take the demand that a communal world feel complete before it becomes fatal. They meet in that shared requirement, not in a single style. Together they keep the supernatural from becoming a costume. The hymn, the hill, the forest, the island: each must matter before the revelation, or the revelation will be only noise in a borrowed dark.",
+        text: "From Flanagan I take the demand that the haunting belong to a life. From folk horror I take the demand that a world feel complete before it becomes fatal. Together they keep the supernatural from becoming a costume. The hymn, the hill, the forest, the island: each must matter before the revelation, or the revelation will be only noise in a borrowed dark.",
       },
     ],
     closingThought:
@@ -348,7 +348,7 @@ export const laterLeaves: Essay[] = [
     content: [
       {
         type: "paragraph",
-        text: "Cinema is a record of attention, and attention can fail. The deepest craft in the films I return to is not the invention of a monster. It is the governing of what the audience can see, know, and trust. Revelation becomes powerful when looking has been made difficult, partial, or costly. I return to these films when I need to remember that a camera is not an invisible god. It is a limited witness.",
+        text: "I return to these films when I need to remember that cinema is a record of attention, and that attention can fail.",
       },
       { type: "heading", text: "Restricted Perception and Uncertainty" },
       {
@@ -375,16 +375,16 @@ export const laterLeaves: Essay[] = [
       { type: "heading", text: "Movement When Unobserved" },
       {
         type: "paragraph",
-        text: "Some of the deepest unease comes from a world that rearranges itself when no one is looking. Jan de Bont’s *The Haunting* (1999) understands moving sculpture and a house with intent. *Hell House LLC* uses the same principle inside a found-footage record: the camera looks away, and the space has already changed. *Paranormal Activity* and *Sinister*, with its forbidden recordings and grimoire mythology, make the night itself a sequence of unobserved alterations. The cut can become a kind of looking-away. What returns is almost the same, and the almost is where dread lives.",
+        text: "Some of the deepest unease comes from a world that rearranges itself when no one is looking. Jan de Bont’s *The Haunting* (1999) understands moving sculpture and a house with intent. *Hell House LLC* uses the same principle inside a found-footage record: the camera looks away, and the space has already changed. *Paranormal Activity* and *Sinister*, with its forbidden recordings and grimoire mythology, make the night itself a sequence of unobserved alterations.",
       },
       {
         type: "paragraph",
-        text: "James Wan’s *The Conjuring* remains, for me, a modern old-school classic because it understands that a house can hold attention even when nothing is fully shown. *The Grudge* (2004) lingers through unnatural motion and a horror that follows you home. These films do not treat unseen movement as a cheap jump. They treat it as a challenge to visual continuity: if the room can change while the witness blinks, then looking is no longer a guarantee.",
+        text: "James Wan’s *The Conjuring* remains, for me, a modern old-school classic because it understands that a house can hold attention even when nothing is fully shown. *The Grudge* (2004) lingers through unnatural motion and a horror that follows you home. These films use unseen movement as a deliberate disturbance, never as a cheap jump scare. If the room can change while the witness blinks, then looking is no longer a guarantee.",
       },
       { type: "heading", text: "Withholding Information and Building Anticipation" },
       {
         type: "paragraph",
-        text: "Withholding is active dramatic control, not mere hiding. The film teaches the audience how to look, then refuses the complete picture until that looking has become tense. *Longlegs* conceals evil by appearances, so that ordinary faces and rooms become untrustworthy before any large confrontation arrives. *It* (2017) pairs the unnerving scale of the projection room with friendship that gives the spectacle someone to happen to. Scale without relationship is only size. Scale that can reach a particular child, a particular house, a particular face, becomes cinema.",
+        text: "Withholding is active dramatic control, not mere hiding. The film teaches the audience how to look, then refuses the complete picture until that looking has become tense. *Longlegs* conceals evil by appearances, so that ordinary faces and rooms become untrustworthy before any large confrontation arrives.",
       },
       {
         type: "paragraph",
@@ -393,7 +393,7 @@ export const laterLeaves: Essay[] = [
       { type: "heading", text: "Earned Revelation and Spectacle" },
       {
         type: "paragraph",
-        text: "Earned spectacle is not a betrayal of suggestion. It is suggestion’s fulfillment. If a film has taught the audience how to look, the moment of seeing can feel like a judgment rather than a jump. If a film has only delayed the monster, the reveal will feel like a product demonstration. I want the first of these. I want the audience to have lived in the domain long enough that the unveiling changes the meaning of the dark they have already crossed.",
+        text: "Earned spectacle is not a betrayal of suggestion. It is suggestion’s fulfillment. If a film has taught the audience how to look, the moment of seeing can feel like a judgment rather than a jump. If a film has only delayed the monster, the reveal will feel like a product demonstration. I want the first of these. I want the audience to have lived in the domain long enough that the unveiling changes the meaning of the dark they have already crossed. *It* (2017) pairs the unnerving scale of the projection room with friendship that gives the spectacle someone to happen to. Scale without relationship is only size. Scale that can reach a particular child, a particular house, a particular face, becomes cinema.",
       },
       {
         type: "paragraph",

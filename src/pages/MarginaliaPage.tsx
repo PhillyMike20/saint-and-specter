@@ -29,8 +29,8 @@ export function MarginaliaPage() {
         <p>Not everything belongs in a frame.</p>
         <p>
           Marginalia is a director’s journal: essays on imagination, atmosphere,
-          monstrosity, living images, miniature cinema, and the films that
-          taught me how to look.
+          the Sublime, monstrosity, living images, miniature cinema, and the
+          films that taught me how to look.
         </p>
         <p>
           These are notes from the margins: questions about creativity, visual

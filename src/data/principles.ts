@@ -129,7 +129,7 @@ export const directorialPrinciples: DirectorialPrinciple[] = [
     points: [
       {
         heading: "Complete miniature stories",
-        body: "Most shorts are designed as complete miniature films, typically 15–45 seconds for social platforms, with 20–30 seconds often practical, rather than disconnected reels of pretty images. Duration serves the story. Every film needs an emotional destination: awe, dread, melancholy, grief, longing, reverence, or sacrifice.",
+        body: "The shorts are designed as complete miniature films, typically 15–45 seconds for social platforms, with 20–30 seconds often practical, rather than disconnected reels of pretty images. Duration serves the story. Every film needs an emotional destination: awe, dread, melancholy, grief, longing, reverence, or sacrifice.",
       },
       {
         heading: "The five-beat arc",

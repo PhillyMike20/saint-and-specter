@@ -36,9 +36,12 @@ export function DirectorialPrinciples() {
       const next = current === principleId ? null : principleId;
       if (next) {
         requestAnimationFrame(() => {
+          const reduceMotion = window.matchMedia(
+            "(prefers-reduced-motion: reduce)",
+          ).matches;
           accordionRefs.current[next]?.scrollIntoView({
             block: "nearest",
-            behavior: "smooth",
+            behavior: reduceMotion ? "auto" : "smooth",
           });
         });
       }

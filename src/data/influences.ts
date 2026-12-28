@@ -67,12 +67,6 @@ export const influenceGroups: InfluenceGroup[] = [
     image: "/media/influences/bargains.jpg",
     imageAlt:
       "Ink-and-gold engraving of a hooded figure kneeling with a lantern before an ornate gold box, a root-demon looming over a graveyard stair",
-    leaves: [
-      {
-        slug: "darkness-as-a-domain",
-        label: "Leaf II — descents, thresholds, and the cost of crossing",
-      },
-    ],
   },
   {
     id: "unobserved",
@@ -127,11 +121,5 @@ export const influenceGroups: InfluenceGroup[] = [
     image: "/media/influences/pitiable-spectacle.jpg",
     imageAlt:
       "Ink-and-gold engraving of a chained, hooded figure huddled beside a candle while a masked figure with a knife stands over them in a ruined hall",
-    leaves: [
-      {
-        slug: "what-moves-when-you-look-away",
-        label: "Leaf VII — withholding, and the revelation that has been earned",
-      },
-    ],
   },
 ];
