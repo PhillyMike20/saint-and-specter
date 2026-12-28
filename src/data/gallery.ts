@@ -78,6 +78,7 @@ const artworks: ArtworkRecord[] = [
     alt: "A bat-winged figure before a tarnished gold halo in a shadowed stone cavern",
     width: 1365,
     height: 2048,
+    fanTreatment: true,
   },
   {
     slug: "threshold-of-light",
@@ -87,6 +88,7 @@ const artworks: ArtworkRecord[] = [
     alt: "An ethereal maiden in ivory and gold standing inside a vaulted woodland doorway",
     width: 768,
     height: 1024,
+    fanTreatment: true,
   },
   {
     slug: "the-architect-of-spheres",
@@ -213,6 +215,7 @@ const artworks: ArtworkRecord[] = [
     alt: "A charcoal-etching dragon blotting out an eclipsed moon above a burning citadel and lone warrior",
     width: 1536,
     height: 1024,
+    fanTreatment: true,
   },
   {
     slug: "the-road-to-castle-dracula",
@@ -249,6 +252,7 @@ const artworks: ArtworkRecord[] = [
     alt: "A monochrome study of an ornate etched silver spearhead framed by calligraphic scrollwork and faint wings",
     width: 1536,
     height: 2048,
+    fanTreatment: true,
   },
   {
     slug: "archangel-michael",
@@ -303,6 +307,7 @@ const artworks: ArtworkRecord[] = [
     alt: "Red Sonja in bronze armor, holding a spear and ornate shield before a burning citadel",
     width: 960,
     height: 1200,
+    fanTreatment: true,
   },
   {
     slug: "the-golden-apple",
@@ -414,7 +419,7 @@ const artworks: ArtworkRecord[] = [
   },
   {
     slug: "the-dragons-consort",
-    title: "The Dragon's Consort",
+    title: "The Dragon's Companion",
     category: "Dark Fantasy",
     note: "One was loved by a queen.\n\nThe other was saved by a child.\n\nPerhaps dragons were never the monsters.",
     alt: "A crowned queen in black and gold touching the snout of an ancient dragon before a gilded moon",
@@ -449,24 +454,6 @@ const artworks: ArtworkRecord[] = [
     height: 1200,
   },
   {
-    slug: "the-winter-queen-and-the-dying-sun",
-    title: "The Winter Queen and the Dying Sun",
-    category: "Dark Fantasy",
-    note: "",
-    alt: "A pale winter queen in an antlered ice crown holding a small dying sun above a frozen lotus pool",
-    width: 960,
-    height: 1200,
-  },
-  {
-    slug: "the-christmas-patronus",
-    title: "The Christmas Patronus",
-    category: "Dark Fantasy",
-    note: "",
-    alt: "A luminous swan Patronus rising above a snowy nativity, with a wand raised toward a Christmas star",
-    width: 896,
-    height: 1344,
-  },
-  {
     slug: "hound-of-god",
     title: "Hound of God",
     category: "Myth & Legend",
@@ -477,7 +464,7 @@ const artworks: ArtworkRecord[] = [
   },
   {
     slug: "the-twelve-nights",
-    title: "The Twelve Nights",
+    title: "Santa Claus and the Wild Hunt",
     category: "Myth & Legend",
     note: "Before the sleigh and the chimney, winter rode out with wolves, ravens, and a crown of holly.\n\nTonight begins the Twelve Nights — when the old legends say the Wild Hunt crosses the moonlit sky.\n\nMerry Christmas from the darker side of the season.",
     alt: "A white-bearded rider in a holly crown and crimson cloak leading wolves, ravens, and a spectral hunt across a moonlit snowy mountain ridge",
@@ -492,15 +479,6 @@ const artworks: ArtworkRecord[] = [
     alt: "An Arthur Rackham-style angel with jeweled wings appearing to a kneeling shepherd and his flock beneath a star-strewn sky and a distant hill town",
     width: 896,
     height: 1344,
-  },
-  {
-    slug: "saint-nicholas-and-krampus",
-    title: "Saint Nicholas and Krampus",
-    category: "Myth & Legend",
-    note: "One brings gifts. The other brings judgment.\n\nIn the shadows of Alpine folklore, Saint Nicholas does not travel alone. Beside him walks Krampus, the horned embodiment of winter’s darker traditions.\n\nTwo figures. Two destinies. One ancient winter’s tale.",
-    alt: "Saint Nicholas in a fur-trimmed red robe holding a crozier beside the horned Krampus with chains and bells, against a pale winter moon",
-    width: 1208,
-    height: 1302,
   },
   {
     slug: "the-descent-into-hell",
@@ -522,7 +500,7 @@ const artworks: ArtworkRecord[] = [
   },
   {
     slug: "the-unchained-wolf",
-    title: "The Unchained Wolf",
+    title: "Fenrir Unleashed",
     category: "Myth & Legend",
     note: "A colossal wolf rises over the mountain host, iron chains bursting as the old hunger wakes.\n\nBelow, warriors scatter among waterfalls and broken stone, small as sparks before the storm.",
     alt: "A colossal chained wolf roaring over a mountain battlefield as warriors flee among waterfalls and shattered rock",
@@ -531,30 +509,12 @@ const artworks: ArtworkRecord[] = [
   },
   {
     slug: "the-tree-of-many-realms",
-    title: "The Tree of Many Realms",
+    title: "Odin's Tree",
     category: "Allegory & Cosmic",
     note: "A world tree joins many realms: gold halls above, fire and ice along the roots, and a hanged god keeping watch between them.\n\nTwo ravens sit the high branches as the waters fall from world to world.",
     alt: "A world tree joining many realms, with a hanged bearded figure, two ravens, waterfalls, a golden city, a burning hall, and shadowed caverns below",
     width: 1024,
     height: 1536,
-  },
-  {
-    slug: "the-sword-in-the-lake",
-    title: "The Sword in the Lake",
-    category: "Myth & Legend",
-    note: "A knight stands in the shallows while a lady of the lake lifts a shining sword toward the moon.\n\nRuined towers keep their silence across the water, and the night holds its breath.",
-    alt: "A cloaked knight standing in a moonlit lake as a flower-crowned lady rises from the water to offer a glowing sword, with ruined towers beyond",
-    width: 1024,
-    height: 1536,
-  },
-  {
-    slug: "dragon-of-the-ruined-arches",
-    title: "Dragon of the Ruined Arches",
-    category: "Dark Fantasy",
-    note: "A dragon rears upon ruined arches, wings of dusk and fire unfurled beneath a swollen moon.\n\nA crimson banner hangs from the broken stone, as if the citadel still remembered its king.",
-    alt: "A silver-scaled dragon roaring atop ruined stone arches draped with a crimson gold-embroidered banner, beneath a full moon and distant waterfalls",
-    width: 1198,
-    height: 1312,
   },
   {
     slug: "sauron-at-the-forge",
@@ -598,22 +558,12 @@ const artworks: ArtworkRecord[] = [
   },
   {
     slug: "thor-and-the-shadow",
-    title: "Thor and the Shadow",
+    title: "Thor and Cthulhu",
     category: "Dark Fantasy",
     note: "MARVEL: BEYOND THE VEIL\n\nAn alternate reality in which the characters' extraordinary abilities originate from forbidden knowledge, ancient gods, eldritch entities and supernatural bargains rather than conventional superhero science.",
     alt: "Thor in a red cloak holding Mjolnir on a rocky height, facing a tentacled shadow rising over a storm-lit golden city",
     width: 2048,
     height: 1153,
-    fanTreatment: true,
-  },
-  {
-    slug: "lothlorien",
-    title: "Lothlórien",
-    category: "Classical Literature",
-    note: "Nine realms of beauty, darkness, and legend. A journey through Middle-earth. 🌄\n\nLothlórien.",
-    alt: "A lantern-lit elven walkway through golden mallorn trees at night, with a cloaked figure overlooking a river and silver pavilions",
-    width: 1402,
-    height: 1122,
     fanTreatment: true,
   },
   {
@@ -668,7 +618,7 @@ const artworks: ArtworkRecord[] = [
   },
   {
     slug: "the-sorcerer-and-the-deep",
-    title: "The Sorcerer and the Deep",
+    title: "Doctor Doom and Cthulhu",
     category: "Allegory & Cosmic",
     note: "MARVEL: BEYOND THE VEIL\n\nAn alternate reality in which the characters' extraordinary abilities originate from forbidden knowledge, ancient gods, eldritch entities and supernatural bargains rather than conventional superhero science.",
     alt: "A green-cloaked sorcerer flying over a stormy sea toward a colossal tentacled entity, with ruined columns on the rocks below",
@@ -678,7 +628,7 @@ const artworks: ArtworkRecord[] = [
   },
   {
     slug: "meduseld",
-    title: "Meduseld",
+    title: "Rohan",
     category: "Classical Literature",
     note: "Nine realms of beauty, darkness, and legend. A journey through Middle-earth. 🌄\n\nRohan.",
     alt: "Riders crossing a stone bridge toward Meduseld on a green hill in Rohan, with horse banners, a village, and mountains beyond",
