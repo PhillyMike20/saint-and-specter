@@ -1,9 +1,11 @@
 import { useCallback, useEffect, useMemo, useState } from "react";
 import { Link } from "react-router-dom";
 import { DocumentTitle } from "../components/DocumentTitle";
+import { FanTreatmentBadge } from "../components/FanTreatmentBadge";
 import { GalleryLightbox } from "../components/GalleryLightbox";
 import { PageHeader } from "../components/PageHeader";
 import {
+  GALLERY_FAN_TREATMENT_NOTICE,
   galleryCount,
   galleryFilters,
   galleryItemsFor,
@@ -135,6 +137,12 @@ function GalleryCard({
             style={{ aspectRatio: `${item.width} / ${item.height}` }}
             className="h-auto w-full opacity-95 transition duration-700 group-hover:opacity-100"
           />
+          {item.fanTreatment ? (
+            <FanTreatmentBadge
+              className="absolute top-3 left-3"
+              title={GALLERY_FAN_TREATMENT_NOTICE}
+            />
+          ) : null}
         </span>
         <span className="block px-4 py-4">
           <span className="tracked block text-xs text-gold">{item.category}</span>
