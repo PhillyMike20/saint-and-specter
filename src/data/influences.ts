@@ -1,6 +1,11 @@
 export const cinematicStatement =
   "Mike Flanagan is my favorite horror director because he makes the supernatural part of what a character is already struggling with. I'm also drawn to the way folk horror can make an old custom feel beautiful right up to the point when you realize what it asks of an outsider. In my own shorts, I try to give the audience a concrete thing to notice: a sound with no source in the frame, a page that seems to preserve more than it should, or a faint glow that makes the ending mean something different.";
 
+export interface InfluenceLeafLink {
+  slug: string;
+  label: string;
+}
+
 export interface InfluenceGroup {
   id: string;
   title: string;
@@ -8,21 +13,24 @@ export interface InfluenceGroup {
   works: string[];
   image: string;
   imageAlt: string;
-  leafSlug?: string;
-  leafLabel?: string;
+  leaves?: InfluenceLeafLink[];
 }
 
 export const influenceGroups: InfluenceGroup[] = [
   {
     id: "flanagan",
     title: "Mike Flanagan — Make the Haunting Matter",
-    note: "Michael’s explicitly named favorite horror director. The supernatural belongs to what a character is already carrying.",
+    note: "My favorite horror director. The supernatural belongs to what a character is already carrying.",
     works: ["Midnight Mass", "The Haunting of Hill House", "Doctor Sleep"],
     image: "/media/influences/flanagan.jpg",
     imageAlt:
       "Ink-and-gold engraving of a candlelit woman writing at a window while a pale face watches from the dark, and a moonlit church mirrored on still water",
-    leafSlug: "making-the-haunting-matter",
-    leafLabel: "Read Leaf VI",
+    leaves: [
+      {
+        slug: "making-the-haunting-matter",
+        label: "Leaf VI — how a haunting belongs to a life already in progress",
+      },
+    ],
   },
   {
     id: "folk-horror",
@@ -38,8 +46,12 @@ export const influenceGroups: InfluenceGroup[] = [
     image: "/media/influences/folk-horror.jpg",
     imageAlt:
       "Ink-and-gold engraving of a cloaked figure approaching a towering wicker stag among standing stones at sunset",
-    leafSlug: "making-the-haunting-matter",
-    leafLabel: "Read Leaf VI",
+    leaves: [
+      {
+        slug: "making-the-haunting-matter",
+        label: "Leaf VI — older worlds that remain beautiful until they make their demand",
+      },
+    ],
   },
   {
     id: "bargains",
@@ -55,8 +67,6 @@ export const influenceGroups: InfluenceGroup[] = [
     image: "/media/influences/bargains.jpg",
     imageAlt:
       "Ink-and-gold engraving of a hooded figure kneeling with a lantern before an ornate gold box, a root-demon looming over a graveyard stair",
-    leafSlug: "what-moves-when-you-look-away",
-    leafLabel: "Read Leaf VII",
   },
   {
     id: "unobserved",
@@ -75,8 +85,12 @@ export const influenceGroups: InfluenceGroup[] = [
     image: "/media/influences/unobserved.jpg",
     imageAlt:
       "Ink-and-gold engraving of a camera aimed down a haunted hallway, a pale figure in a doorway, and a dark shape crouched above the stairs",
-    leafSlug: "what-moves-when-you-look-away",
-    leafLabel: "Read Leaf VII",
+    leaves: [
+      {
+        slug: "what-moves-when-you-look-away",
+        label: "Leaf VII — found footage, withheld figures, and unseen movement",
+      },
+    ],
   },
   {
     id: "faces-scale",
@@ -86,8 +100,12 @@ export const influenceGroups: InfluenceGroup[] = [
     image: "/media/influences/faces-scale.jpg",
     imageAlt:
       "Ink-and-gold engraving of a lone figure standing in a flooded stone hall beneath a vast, swirling storm-face of clouds",
-    leafSlug: "what-moves-when-you-look-away",
-    leafLabel: "Read Leaf VII",
+    leaves: [
+      {
+        slug: "what-moves-when-you-look-away",
+        label: "Leaf VII — who may see, and helplessness before a superior intelligence",
+      },
+    ],
   },
   {
     id: "pitiable-spectacle",
@@ -103,7 +121,5 @@ export const influenceGroups: InfluenceGroup[] = [
     image: "/media/influences/pitiable-spectacle.jpg",
     imageAlt:
       "Ink-and-gold engraving of a chained, hooded figure huddled beside a candle while a masked figure with a knife stands over them in a ruined hall",
-    leafSlug: "cosmic-horror-the-sublime-and-pitiable-monsters",
-    leafLabel: "Read Leaf III",
   },
 ];

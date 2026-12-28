@@ -15,7 +15,7 @@ export function MarginaliaPage() {
       <DocumentTitle title="Marginalia — A Director’s Journal | Saint & Specter" />
       <header className="mx-auto max-w-3xl px-6 pt-12 pb-2 text-center sm:pt-16">
         <p className="tracked text-sm text-gold">Marginalia</p>
-        <h1 className="silver-text mt-3 font-display text-3xl tracking-[0.12em] uppercase sm:text-4xl">
+        <h1 className="silver-text mt-3 font-display text-2xl tracking-[0.08em] text-balance uppercase sm:text-4xl sm:tracking-[0.12em]">
           A Director’s Journal
         </h1>
         <div className="mt-4 flex items-center justify-center gap-3 text-gold">
@@ -28,9 +28,9 @@ export function MarginaliaPage() {
       <div className="mx-auto max-w-2xl space-y-3 px-6 pt-6 text-center font-body text-base leading-[1.75] text-muted">
         <p>Not everything belongs in a frame.</p>
         <p>
-          Marginalia is a director’s journal: essays on atmosphere, the Sublime,
-          living images, miniature cinema, and the films that taught me how to
-          look.
+          Marginalia is a director’s journal: essays on imagination, atmosphere,
+          the Sublime, monstrosity, living images, miniature cinema, and the
+          films that taught me how to look.
         </p>
         <p>
           These are notes from the margins: questions about creativity, visual
@@ -55,10 +55,10 @@ export function MarginaliaPage() {
                   </p>
                 </div>
                 <div>
-                  <h2 className="font-display text-xl tracking-[0.1em] text-ivory uppercase transition-colors group-hover:text-gold-bright sm:text-[1.5rem]">
+                  <h2 className="font-display text-xl tracking-[0.06em] text-ivory uppercase transition-colors group-hover:text-gold-bright sm:text-[1.5rem] sm:tracking-[0.1em]">
                     {essay.title}
                   </h2>
-                  <p className="mt-3 max-w-2xl font-body text-sm leading-relaxed text-muted">
+                  <p className="mt-3 max-w-2xl font-body text-base leading-relaxed text-muted">
                     {essay.subtitle}
                   </p>
                   <p className="tracked mt-3 text-xs text-silver">{essay.thematicTag}</p>
@@ -69,7 +69,7 @@ export function MarginaliaPage() {
                     <Star className="h-1.5 w-1.5" />
                     <span className="tracked text-xs">{essay.readingTime} MIN READ</span>
                     <Star className="h-1.5 w-1.5" />
-                    <span className="tracked text-xs text-gold-bright">
+                    <span className="tracked inline-flex min-h-11 items-center text-xs text-gold-bright">
                       Read Leaf →
                     </span>
                   </div>
@@ -90,6 +90,14 @@ export function MarginaliaPage() {
           <Star className="mx-auto h-2.5 w-2.5 text-gold" />
           <p className="tracked mt-5 text-xs text-muted">
             Seven leaves, set down as the work continues
+          </p>
+          <p className="mt-6">
+            <Link
+              to="/portfolio"
+              className="tracked inline-flex min-h-11 items-center text-sm text-gold-bright hover:text-gold"
+            >
+              Director’s Profile →
+            </Link>
           </p>
         </div>
       </section>

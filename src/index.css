@@ -65,6 +65,16 @@ body {
   color: transparent;
 }
 
+@media (forced-colors: active) {
+  .silver-text,
+  .gold-text {
+    color: CanvasText;
+    background: none;
+    -webkit-background-clip: border-box;
+    background-clip: border-box;
+  }
+}
+
 .rule-gold {
   display: block;
   height: 1px;

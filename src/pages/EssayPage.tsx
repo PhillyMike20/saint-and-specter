@@ -35,7 +35,7 @@ function EssayBody({ essay }: { essay: Essay }) {
           return (
             <h2
               key={index}
-              className="tracked pt-8 font-display text-base text-gold uppercase"
+              className="tracked pt-6 font-display text-base text-gold uppercase sm:pt-8"
             >
               {block.text}
             </h2>
@@ -60,7 +60,7 @@ function EssayBody({ essay }: { essay: Essay }) {
           return (
             <p
               key={index}
-              className="font-body text-[1.05rem] leading-[1.95] text-ivory italic"
+              className="font-body text-[1.05rem] leading-[1.75] text-ivory italic sm:leading-[1.9]"
             >
               {renderInline(block.text)}
             </p>
@@ -69,7 +69,7 @@ function EssayBody({ essay }: { essay: Essay }) {
         return (
             <p
               key={index}
-              className="font-body text-[1.05rem] leading-[1.95] text-ivory"
+              className="font-body text-[1.05rem] leading-[1.75] text-ivory sm:leading-[1.9]"
             >
             {renderInline(block.text)}
           </p>
@@ -100,13 +100,13 @@ export function EssayPage() {
   return (
     <main>
       <DocumentTitle title={`${essay.title} | Marginalia — Saint & Specter`} />
-      <header className="mx-auto max-w-2xl px-6 pt-16 text-center sm:pt-20">
+      <header className="mx-auto max-w-2xl px-6 pt-10 text-center sm:pt-20">
         <p className="tracked text-sm text-gold">Marginalia</p>
         <p className="tracked mt-4 text-xs text-muted">
           Leaf {romanNumeral(essay.essayNumber)}
           {` · ${essay.thematicTag}`}
         </p>
-        <h1 className="silver-text mt-6 font-display text-3xl leading-tight tracking-[0.1em] uppercase sm:text-4xl">
+        <h1 className="silver-text mt-6 font-display text-2xl leading-tight tracking-[0.06em] text-balance uppercase sm:text-4xl sm:tracking-[0.1em]">
           {essay.title}
         </h1>
         <p className="mx-auto mt-6 max-w-xl font-body text-base leading-relaxed text-muted">
@@ -123,7 +123,7 @@ export function EssayPage() {
       </header>
 
       {essay.featuredImage && (
-        <figure className="mx-auto mt-14 max-w-5xl px-6">
+        <figure className="mx-auto mt-8 max-w-5xl px-6 sm:mt-14">
           <img
             src={essay.featuredImage}
             alt={essay.featuredImageAlt ?? essay.title}
@@ -132,9 +132,9 @@ export function EssayPage() {
         </figure>
       )}
 
-      <Divider className="mx-auto mt-14 max-w-2xl px-6" />
+      <Divider className="mx-auto mt-8 max-w-2xl px-6 sm:mt-14" />
 
-      <article className="mx-auto max-w-[38rem] px-6 py-16">
+      <article className="mx-auto max-w-[38rem] px-6 py-10 sm:py-16">
         <EssayBody essay={essay} />
         {essay.closingThought && (
           <p className="mt-14 border-t border-line pt-10 text-center font-display text-lg text-gold italic">
@@ -168,12 +168,20 @@ export function EssayPage() {
         </div>
         <div className="mt-14 text-center">
           <Star className="mx-auto h-2 w-2 text-gold" />
-          <Link
-            to="/marginalia"
-            className="tracked mt-5 inline-block text-sm text-gold-bright hover:text-gold"
-          >
-            Return to Marginalia →
-          </Link>
+          <div className="mt-5 flex flex-col items-center gap-3 sm:flex-row sm:justify-center sm:gap-8">
+            <Link
+              to="/marginalia"
+              className="tracked inline-flex min-h-11 items-center text-sm text-gold-bright hover:text-gold"
+            >
+              Return to Marginalia →
+            </Link>
+            <Link
+              to="/portfolio"
+              className="tracked inline-flex min-h-11 items-center text-sm text-gold-bright hover:text-gold"
+            >
+              Director’s Profile →
+            </Link>
+          </div>
         </div>
       </nav>
     </main>
