@@ -1,5 +1,9 @@
 import { useEffect, useId, useRef, useState } from "react";
-import type { GalleryItem } from "../data/gallery";
+import { FanTreatmentBadge } from "./FanTreatmentBadge";
+import {
+  GALLERY_FAN_TREATMENT_NOTICE,
+  type GalleryItem,
+} from "../data/gallery";
 
 export function GalleryLightbox({
   item,
@@ -115,12 +119,22 @@ export function GalleryLightbox({
             className="max-h-[58vh] overflow-y-auto border border-line bg-obsidian-raised px-4 py-3 sm:max-h-[40vh] sm:px-6 sm:py-4"
           >
             <p className="tracked text-xs text-gold">{item.category}</p>
+            {item.fanTreatment ? (
+              <p className="mt-2">
+                <FanTreatmentBadge title={GALLERY_FAN_TREATMENT_NOTICE} />
+              </p>
+            ) : null}
             <h2
               id={titleId}
               className="mt-2 font-display text-xl tracking-[0.08em] text-ivory uppercase sm:mt-3 sm:text-2xl"
             >
               {item.title}
             </h2>
+            {item.fanTreatment ? (
+              <p className="mt-3 font-body text-sm leading-relaxed text-muted">
+                {GALLERY_FAN_TREATMENT_NOTICE}
+              </p>
+            ) : null}
             {item.note.trim() ? (
               <div className="mt-3 space-y-3">
                 {item.note.split(/\n{2,}/).map((paragraph, paragraphIndex) => (

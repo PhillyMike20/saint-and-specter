@@ -21,6 +21,7 @@ export interface GalleryItem {
   note: string;
   width: number;
   height: number;
+  fanTreatment?: boolean;
 }
 
 interface ArtworkRecord {
@@ -31,7 +32,11 @@ interface ArtworkRecord {
   alt: string;
   width: number;
   height: number;
+  fanTreatment?: boolean;
 }
+
+export const GALLERY_FAN_TREATMENT_NOTICE =
+  "Non-commercial fan treatment. Saint & Specter does not own or claim rights to the characters, places, and stories drawn from these works. All rights belong to their owners.";
 
 /**
  * AI-assisted artworks. Add a new object here, drop the file in
@@ -461,6 +466,226 @@ const artworks: ArtworkRecord[] = [
     width: 896,
     height: 1344,
   },
+  {
+    slug: "hound-of-god",
+    title: "Hound of God",
+    category: "Myth & Legend",
+    note: "🐺 Mythic Monday | The Hounds of God\n\nIn 1691, an elderly Livonian man named Thiess confessed to being a werewolf. Yet he claimed that he and his brethren served not the Devil, but God.",
+    alt: "A wolf-headed figure in a gold-embroidered cloak holding an iron staff and crucifix beside a moonlit forest pool, with wolves howling on the far bank",
+    width: 2048,
+    height: 2048,
+  },
+  {
+    slug: "the-twelve-nights",
+    title: "The Twelve Nights",
+    category: "Myth & Legend",
+    note: "Before the sleigh and the chimney, winter rode out with wolves, ravens, and a crown of holly.\n\nTonight begins the Twelve Nights — when the old legends say the Wild Hunt crosses the moonlit sky.\n\nMerry Christmas from the darker side of the season.",
+    alt: "A white-bearded rider in a holly crown and crimson cloak leading wolves, ravens, and a spectral hunt across a moonlit snowy mountain ridge",
+    width: 2048,
+    height: 1151,
+  },
+  {
+    slug: "good-tidings-of-great-joy",
+    title: "Good Tidings of Great Joy",
+    category: "Classical Literature",
+    note: "Old Masters Resurrected × Arthur Rackham\n\n✨ Good Tidings of Great Joy\n\nBeneath a star-strewn sky, a celestial messenger appears before a humble shepherd, announcing the birth of Christ—reimagined through the enchanting, otherworldly artistry of Arthur Rackham.\n\n“Fear not: for, behold, I bring you good tidings of great joy.” — Luke 2:10\n\nMerry Christmas Eve!",
+    alt: "An Arthur Rackham-style angel with jeweled wings appearing to a kneeling shepherd and his flock beneath a star-strewn sky and a distant hill town",
+    width: 896,
+    height: 1344,
+  },
+  {
+    slug: "saint-nicholas-and-krampus",
+    title: "Saint Nicholas and Krampus",
+    category: "Myth & Legend",
+    note: "One brings gifts. The other brings judgment.\n\nIn the shadows of Alpine folklore, Saint Nicholas does not travel alone. Beside him walks Krampus, the horned embodiment of winter’s darker traditions.\n\nTwo figures. Two destinies. One ancient winter’s tale.",
+    alt: "Saint Nicholas in a fur-trimmed red robe holding a crozier beside the horned Krampus with chains and bells, against a pale winter moon",
+    width: 1208,
+    height: 1302,
+  },
+  {
+    slug: "the-descent-into-hell",
+    title: "The Descent into Hell",
+    category: "Myth & Legend",
+    note: "Three nights a year, these werewolves descended into Hell, armed with iron rods, to battle witches and reclaim stolen harvests. Thiess insisted that their souls were destined for Heaven, not damnation.\n\nA fascinating piece of European folklore in which the monsters were not servants of darkness, but its sworn enemies.",
+    alt: "Werewolf warriors with iron rods storming a hellish cavern of demons, waterfalls, and a blazing gothic gate",
+    width: 1872,
+    height: 2048,
+  },
+  {
+    slug: "the-incarnation",
+    title: "The Incarnation",
+    category: "Myth & Legend",
+    note: "The Incarnation — When Eternity Entered Time\n\nOn a quiet night in Bethlehem, the infinite entered the finite, the Creator entered His creation, and the heavens rejoiced at the birth of a child.\n\n“And the Word was made flesh, and dwelt among us.” — John 1:14\n\nWishing you all a blessed Christmas Eve.",
+    alt: "Mary kneeling over the infant Christ in a humble stable as a spiral of angels rises toward a radiant star",
+    width: 896,
+    height: 1344,
+  },
+  {
+    slug: "the-unchained-wolf",
+    title: "The Unchained Wolf",
+    category: "Myth & Legend",
+    note: "A colossal wolf rises over the mountain host, iron chains bursting as the old hunger wakes.\n\nBelow, warriors scatter among waterfalls and broken stone, small as sparks before the storm.",
+    alt: "A colossal chained wolf roaring over a mountain battlefield as warriors flee among waterfalls and shattered rock",
+    width: 1199,
+    height: 1312,
+  },
+  {
+    slug: "the-tree-of-many-realms",
+    title: "The Tree of Many Realms",
+    category: "Allegory & Cosmic",
+    note: "A world tree joins many realms: gold halls above, fire and ice along the roots, and a hanged god keeping watch between them.\n\nTwo ravens sit the high branches as the waters fall from world to world.",
+    alt: "A world tree joining many realms, with a hanged bearded figure, two ravens, waterfalls, a golden city, a burning hall, and shadowed caverns below",
+    width: 1024,
+    height: 1536,
+  },
+  {
+    slug: "the-sword-in-the-lake",
+    title: "The Sword in the Lake",
+    category: "Myth & Legend",
+    note: "A knight stands in the shallows while a lady of the lake lifts a shining sword toward the moon.\n\nRuined towers keep their silence across the water, and the night holds its breath.",
+    alt: "A cloaked knight standing in a moonlit lake as a flower-crowned lady rises from the water to offer a glowing sword, with ruined towers beyond",
+    width: 1024,
+    height: 1536,
+  },
+  {
+    slug: "dragon-of-the-ruined-arches",
+    title: "Dragon of the Ruined Arches",
+    category: "Dark Fantasy",
+    note: "A dragon rears upon ruined arches, wings of dusk and fire unfurled beneath a swollen moon.\n\nA crimson banner hangs from the broken stone, as if the citadel still remembered its king.",
+    alt: "A silver-scaled dragon roaring atop ruined stone arches draped with a crimson gold-embroidered banner, beneath a full moon and distant waterfalls",
+    width: 1198,
+    height: 1312,
+  },
+  {
+    slug: "sauron-at-the-forge",
+    title: "Sauron at the Forge",
+    category: "Classical Literature",
+    note: "A beautiful deceiver. A fallen Maia. A Dark Lord whose shadow stretched across ages.\n\nSauron was never merely a monster.\n\nExplore my artistic visions of the One Ring and its master.\n\nWhich captures Tolkien's greatest villain best?",
+    alt: "A towering spiked-crowned dark lord raising a hammer over a glowing ring on an anvil, with tormented spirits, a volcanic mountain, and a fiery citadel beyond",
+    width: 1365,
+    height: 2048,
+    fanTreatment: true,
+  },
+  {
+    slug: "the-quickening",
+    title: "The Quickening",
+    category: "Myth & Legend",
+    note: "⚡ OLD MASTERS RESURRECTED\n\nHighlander: The Quickening × William Blake\n\n“There can be only one.”\n\nWhat if William Blake had envisioned the Gathering of the Immortals—and the divine fury of the Quickening?\n\nA huge thanks for reminding me of this legendary franchise!",
+    alt: "A long-haired Highland warrior in tartan holding a sword beneath a colossal eye and lightning, surrounded by gathered immortals and visionary spirits",
+    width: 1024,
+    height: 1536,
+    fanTreatment: true,
+  },
+  {
+    slug: "barad-dur",
+    title: "Barad-dûr",
+    category: "Classical Literature",
+    note: "Nine realms of beauty, darkness, and legend. A journey through Middle-earth. 🌄\n\nMordor.",
+    alt: "Barad-dûr rising from a black mountain in Mordor, its fiery eye burning above lava falls, smoke, and a winding road",
+    width: 2048,
+    height: 2048,
+    fanTreatment: true,
+  },
+  {
+    slug: "erebor",
+    title: "Erebor",
+    category: "Classical Literature",
+    note: "Nine realms of beauty, darkness, and legend. A journey through Middle-earth. 🌄\n\nErebor.",
+    alt: "The Lonely Mountain carved with colossal dwarf kings above a terraced city, waterfalls, a stone bridge, and a river valley",
+    width: 1122,
+    height: 1402,
+    fanTreatment: true,
+  },
+  {
+    slug: "thor-and-the-shadow",
+    title: "Thor and the Shadow",
+    category: "Dark Fantasy",
+    note: "MARVEL: BEYOND THE VEIL\n\nAn alternate reality in which the characters' extraordinary abilities originate from forbidden knowledge, ancient gods, eldritch entities and supernatural bargains rather than conventional superhero science.",
+    alt: "Thor in a red cloak holding Mjolnir on a rocky height, facing a tentacled shadow rising over a storm-lit golden city",
+    width: 2048,
+    height: 1153,
+    fanTreatment: true,
+  },
+  {
+    slug: "lothlorien",
+    title: "Lothlórien",
+    category: "Classical Literature",
+    note: "Nine realms of beauty, darkness, and legend. A journey through Middle-earth. 🌄\n\nLothlórien.",
+    alt: "A lantern-lit elven walkway through golden mallorn trees at night, with a cloaked figure overlooking a river and silver pavilions",
+    width: 1402,
+    height: 1122,
+    fanTreatment: true,
+  },
+  {
+    slug: "the-grimoire-of-doom",
+    title: "The Grimoire of Doom",
+    category: "Dark Fantasy",
+    note: "MARVEL: BEYOND THE VEIL\n\nAn alternate reality in which the characters' extraordinary abilities originate from forbidden knowledge, ancient gods, eldritch entities and supernatural bargains rather than conventional superhero science.",
+    alt: "Doctor Doom in a green hood and iron mask reading a glowing grimoire as screaming spirits rise, with a skull, candles, and tentacled eyes behind him",
+    width: 2048,
+    height: 1153,
+    fanTreatment: true,
+  },
+  {
+    slug: "khazad-dum",
+    title: "Khazad-dûm",
+    category: "Classical Literature",
+    note: "Nine realms of beauty, darkness, and legend. A journey through Middle-earth. 🌄\n\nKhazad-dûm.",
+    alt: "Dwarves crossing a lantern-lit bridge toward the carved halls of Khazad-dûm, with waterfalls and mountain light beyond",
+    width: 2048,
+    height: 1639,
+    fanTreatment: true,
+  },
+  {
+    slug: "the-shire",
+    title: "The Shire",
+    category: "Classical Literature",
+    note: "Nine realms of beauty, darkness, and legend. A journey through Middle-earth. 🌄\n\nThe Shire.",
+    alt: "Hobbit holes with round doors and grass roofs along a flowered stone path in the Shire, under warm afternoon light",
+    width: 2048,
+    height: 2048,
+    fanTreatment: true,
+  },
+  {
+    slug: "the-spirit-in-the-glass",
+    title: "The Spirit in the Glass",
+    category: "Dark Fantasy",
+    note: "MARVEL: BEYOND THE VEIL\n\nAn alternate reality in which the characters' extraordinary abilities originate from forbidden knowledge, ancient gods, eldritch entities and supernatural bargains rather than conventional superhero science.",
+    alt: "Tony Stark writing in a candlelit study while holding a red vial, beside an armored suit whose chest holds a screaming trapped spirit",
+    width: 2048,
+    height: 1154,
+    fanTreatment: true,
+  },
+  {
+    slug: "numenor",
+    title: "Númenor",
+    category: "Classical Literature",
+    note: "Nine realms of beauty, darkness, and legend. A journey through Middle-earth. 🌄\n\nNúmenor.",
+    alt: "Númenor as a white-and-gold harbor city of terraces, waterfalls, ships, and a mountain citadel above the sea",
+    width: 2048,
+    height: 1641,
+    fanTreatment: true,
+  },
+  {
+    slug: "the-sorcerer-and-the-deep",
+    title: "The Sorcerer and the Deep",
+    category: "Allegory & Cosmic",
+    note: "MARVEL: BEYOND THE VEIL\n\nAn alternate reality in which the characters' extraordinary abilities originate from forbidden knowledge, ancient gods, eldritch entities and supernatural bargains rather than conventional superhero science.",
+    alt: "A green-cloaked sorcerer flying over a stormy sea toward a colossal tentacled entity, with ruined columns on the rocks below",
+    width: 1672,
+    height: 941,
+    fanTreatment: true,
+  },
+  {
+    slug: "meduseld",
+    title: "Meduseld",
+    category: "Classical Literature",
+    note: "Nine realms of beauty, darkness, and legend. A journey through Middle-earth. 🌄\n\nRohan.",
+    alt: "Riders crossing a stone bridge toward Meduseld on a green hill in Rohan, with horse banners, a village, and mountains beyond",
+    width: 1024,
+    height: 819,
+    fanTreatment: true,
+  },
 ];
 
 export const galleryItems: GalleryItem[] = artworks.map((artwork) => ({
@@ -472,6 +697,7 @@ export const galleryItems: GalleryItem[] = artworks.map((artwork) => ({
   note: artwork.note,
   width: artwork.width,
   height: artwork.height,
+  fanTreatment: artwork.fanTreatment === true,
 }));
 
 export const galleryFilters: GalleryFilter[] = ["All", ...GALLERY_CATEGORIES];
