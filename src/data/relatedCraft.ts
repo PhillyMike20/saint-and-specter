@@ -14,7 +14,7 @@ const LEAF_I = leaf("the-image-before-the-image", "Leaf I · The Image Before th
 const LEAF_II = leaf("darkness-as-a-domain", "Leaf II · Darkness as a Domain");
 const LEAF_III = leaf(
   "cosmic-horror-the-sublime-and-pitiable-monsters",
-  "Leaf III · Cosmic Horror & The Sublime",
+  "Leaf III · Cosmic Horror & Monstrosity",
 );
 const LEAF_IV = leaf(
   "living-images-directing-ai-without-letting-it-direct-you",

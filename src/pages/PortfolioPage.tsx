@@ -87,6 +87,14 @@ export function PortfolioPage() {
               do not replace intention. The image before the image remains the
               director’s responsibility.
             </p>
+            <p>
+              <Link
+                to="/marginalia/the-image-before-the-image"
+                className="tracked inline-flex min-h-11 items-center text-sm text-gold-bright hover:text-gold"
+              >
+                Leaf I — The Image Before the Image →
+              </Link>
+            </p>
           </div>
         </div>
       </section>
@@ -109,7 +117,8 @@ export function PortfolioPage() {
           </h2>
           <p className="mx-auto mt-5 max-w-2xl font-body text-lg leading-relaxed text-muted">
             Five pillars of the studio’s craft. Open a principle for the full
-            depth, then follow the matching Marginalia leaf for the essay.
+            depth, then follow the Marginalia essays that take those ideas
+            further.
           </p>
         </header>
         <div className="mt-12">
@@ -252,20 +261,20 @@ export function PortfolioPage() {
             {cinematicStatement}
           </p>
           <p className="mx-auto mt-5 max-w-2xl font-body text-base leading-relaxed text-muted">
-            The order below is thematic, not a ranking. Mike Flanagan is
-            Michael’s explicitly named favorite horror director. The other works
-            are specific films and craft touchstones he has studied.
+            The order below is thematic, not a ranking. Mike Flanagan is my
+            favorite horror director. The other works are specific films and
+            craft touchstones I return to.
           </p>
           <p className="mt-6 flex flex-wrap items-center justify-center gap-4">
             <Link
               to="/marginalia/making-the-haunting-matter"
-              className="tracked text-sm text-gold-bright hover:text-gold"
+              className="tracked inline-flex min-h-11 items-center text-sm text-gold-bright hover:text-gold"
             >
               Leaf VI — Making the Haunting Matter →
             </Link>
             <Link
               to="/marginalia/what-moves-when-you-look-away"
-              className="tracked text-sm text-gold-bright hover:text-gold"
+              className="tracked inline-flex min-h-11 items-center text-sm text-gold-bright hover:text-gold"
             >
               Leaf VII — What Moves When You Look Away →
             </Link>
@@ -304,15 +313,19 @@ export function PortfolioPage() {
                   </li>
                 ))}
               </ul>
-              {group.leafSlug && group.leafLabel && (
-                <p className="mt-6">
-                  <Link
-                    to={`/marginalia/${group.leafSlug}`}
-                    className="tracked text-sm text-gold-bright hover:text-gold"
-                  >
-                    {group.leafLabel} →
-                  </Link>
-                </p>
+              {group.leaves && group.leaves.length > 0 && (
+                <ul className="mt-6 space-y-2">
+                  {group.leaves.map((leaf) => (
+                    <li key={leaf.slug}>
+                      <Link
+                        to={`/marginalia/${leaf.slug}`}
+                        className="tracked inline-flex min-h-11 items-center text-sm text-gold-bright hover:text-gold"
+                      >
+                        {leaf.label} →
+                      </Link>
+                    </li>
+                  ))}
+                </ul>
               )}
             </article>
           ))}

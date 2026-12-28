@@ -6,6 +6,7 @@ export function DirectorialPrinciples() {
   const [activeIndex, setActiveIndex] = useState(0);
   const [openMobileId, setOpenMobileId] = useState<string | null>(null);
   const tabRefs = useRef<Array<HTMLButtonElement | null>>([]);
+  const accordionRefs = useRef<Record<string, HTMLElement | null>>({});
   const baseId = useId();
 
   const focusTab = (index: number) => {
@@ -28,6 +29,21 @@ export function DirectorialPrinciples() {
       event.preventDefault();
       focusTab(directorialPrinciples.length - 1);
     }
+  };
+
+  const handleMobileToggle = (principleId: string) => {
+    setOpenMobileId((current) => {
+      const next = current === principleId ? null : principleId;
+      if (next) {
+        requestAnimationFrame(() => {
+          accordionRefs.current[next]?.scrollIntoView({
+            block: "nearest",
+            behavior: "smooth",
+          });
+        });
+      }
+      return next;
+    });
   };
 
   const active = directorialPrinciples[activeIndex];
@@ -83,19 +99,23 @@ export function DirectorialPrinciples() {
       <div className="space-y-3 md:hidden">
         {directorialPrinciples.map((principle) => {
           const expanded = openMobileId === principle.id;
+          const headerId = `${baseId}-accordion-header-${principle.id}`;
           const panelId = `${baseId}-accordion-${principle.id}`;
           return (
-            <article key={principle.id} className="border border-line bg-obsidian-raised">
+            <article
+              key={principle.id}
+              ref={(node) => {
+                accordionRefs.current[principle.id] = node;
+              }}
+              className="border border-line bg-obsidian-raised"
+            >
               <h3>
                 <button
                   type="button"
+                  id={headerId}
                   aria-expanded={expanded}
                   aria-controls={panelId}
-                  onClick={() =>
-                    setOpenMobileId((current) =>
-                      current === principle.id ? null : principle.id,
-                    )
-                  }
+                  onClick={() => handleMobileToggle(principle.id)}
                   className={`flex min-h-12 w-full items-center justify-between gap-4 px-5 py-4 text-left ${
                     expanded ? "bg-gold/20 text-gold-bright" : "text-ivory"
                   }`}
@@ -109,8 +129,20 @@ export function DirectorialPrinciples() {
                 </button>
               </h3>
               {expanded && (
-                <div id={panelId} className="border-t border-line px-5 py-6">
+                <div
+                  id={panelId}
+                  role="region"
+                  aria-labelledby={headerId}
+                  className="border-t border-line px-5 py-6"
+                >
                   <PrincipleBody principle={principle} />
+                  <button
+                    type="button"
+                    onClick={() => handleMobileToggle(principle.id)}
+                    className="tracked mt-8 inline-flex min-h-11 items-center text-sm text-gold-bright hover:text-gold"
+                  >
+                    Close principle
+                  </button>
                 </div>
               )}
             </article>
@@ -131,6 +163,11 @@ function PrincipleBody({
       <p className="font-serif text-xl leading-relaxed text-ivory italic">
         {principle.summary}
       </p>
+      {principle.lead && (
+        <p className="mt-5 font-body text-base leading-relaxed text-muted">
+          {principle.lead}
+        </p>
+      )}
       <div className="mt-8 space-y-7">
         {principle.points.map((point) => (
           <section key={point.heading}>
@@ -141,14 +178,18 @@ function PrincipleBody({
           </section>
         ))}
       </div>
-      <p className="mt-8">
-        <Link
-          to={`/marginalia/${principle.leafSlug}`}
-          className="tracked text-sm text-gold-bright hover:text-gold"
-        >
-          {principle.leafLabel} →
-        </Link>
-      </p>
+      <ul className="mt-8 space-y-3">
+        {principle.leaves.map((leaf) => (
+          <li key={leaf.slug}>
+            <Link
+              to={`/marginalia/${leaf.slug}`}
+              className="tracked inline-flex min-h-11 items-center text-sm text-gold-bright hover:text-gold"
+            >
+              {leaf.label} →
+            </Link>
+          </li>
+        ))}
+      </ul>
     </div>
   );
 }
