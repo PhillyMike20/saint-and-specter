@@ -348,7 +348,7 @@ export const laterLeaves: Essay[] = [
     content: [
       {
         type: "paragraph",
-        text: "I return to these films when I need to remember that cinema is a record of attention, and that attention can fail.",
+        text: "Cinema is a record of attention, and attention can fail. What draws me to certain films is the way they govern what the audience can see, know, and trust.",
       },
       { type: "heading", text: "Restricted Perception and Uncertainty" },
       {
