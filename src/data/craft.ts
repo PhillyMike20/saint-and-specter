@@ -88,15 +88,7 @@ export const craftNotes: CraftNote[] = [
     logline:
       "Even in the darkest reaches of Mirkwood, one Woodman refused to yield.",
     directorNote:
-      "This non-commercial fan treatment is a five-illustration arc from foreboding to danger, revelation, despair, and defiance, anchored on a vulnerable human perspective toward distant Dol Guldur. An unwanted 5:4 crop was caught and the keyframes were expanded to widescreen before animating. Narrators were auditioned, and Severin’s restrained delivery was chosen over a saga-like read.",
-    visualDirection:
-      "The forest is seen from a human scale. Dol Guldur remains distant, which is what makes the Shadow feel large.",
-    cinematography:
-      "Keyframes were restored to widescreen before animation so the forest and the distant fortress kept their intended breadth.",
-    sound:
-      "Severin’s restrained narration was chosen so the tale stayed intimate rather than declamatory.",
-    editing:
-      "Five illustrations, five turns of feeling: foreboding, danger, revelation, despair, defiance.",
+      "THE LAST WOODMAN OF MIRKWOOD — An Untold Tale of Middle-earth is an original AI-assisted cinematic short film inspired by J.R.R. Tolkien’s legendarium, exploring the corruption of Greenwood the Great under the Shadow of Dol Guldur through the imagined story of a solitary Woodman who refuses to surrender to the encroaching darkness. The project combines richly textured dark fantasy imagery, atmospheric woodland environments, consistent character design, and mythopoetic symbolism to evoke the beauty, melancholy, and moral imagination of Tolkien’s literary world. Serving as creative director and filmmaker, I conceived the original narrative, established the visual identity, supervised character and environmental design, directed shot composition and camera movement, refined visual continuity, selected the vocal performance, and assembled the final cinematic sequence. My collaboration with ChatGPT encompassed narrative development, cinematic storyboarding, image generation, prompt engineering, animation direction, narration development, and sound design, with particular attention to the film’s emotional progression from desolation and supernatural terror to spiritual remembrance and heroic defiance. The production employed ChatGPT and OpenAI’s image generation technology for visual development, Runway with Kling 3.0 Pro for cinematic animation, ElevenLabs for voice synthesis and original orchestral scoring, and CapCut for editing and final assembly, supplemented by custom atmospheric sound effects developed with ChatGPT. Rather than adapting a specific canonical episode, the resulting film offers an original imaginative extension of Middle-earth that seeks to honor Tolkien’s enduring themes of courage, spiritual resilience, remembrance, and the persistence of hope in the face of overwhelming darkness.",
   },
   {
     filmId: "2126543295140503657",
