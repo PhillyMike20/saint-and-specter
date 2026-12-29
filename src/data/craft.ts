@@ -176,15 +176,7 @@ export const craftNotes: CraftNote[] = [
     logline:
       "One more hunt: the Daywalker faces not another vampire, but the Devil himself.",
     directorNote:
-      "This fan-made tribute to Wesley Snipes’s Blade — the hunter named Malachi in production — is a comic-to-live-action translation. Character likeness, sunglasses continuity, and decisive physical action were prioritized. The antagonist was directed to coalesce out of darkness rather than generic smoke, and the final visual effect was timed mid-motion.",
-    visualDirection:
-      "Likeness, sunglasses, leather, and a gothic night. The Devil arrives as a gathering of darkness, not a stock smoke burst.",
-    cinematography:
-      "Action is staged as physical confrontation. The last effect is timed inside the motion rather than after it.",
-    sound:
-      "Spare mythic dialogue, rain, and a low score hold the last hunt.",
-    editing:
-      "Arrival, recognition, challenge, refusal. The tribute stays with the hunter’s decisiveness.",
+      "THE BLACK SUN is an AI-assisted cinematic fan tribute to Wesley Snipes’ Blade, imagining one more hunt for the iconic Daywalker in which the veteran vampire hunter confronts the incarnation of Satan himself. The film combines Gothic horror, biblical mythology, supernatural action, and dark industrial aesthetics within a photorealistic cinematic framework. Serving as creative director and filmmaker, I developed the narrative, established the visual identity, designed the characters and supernatural weaponry, directed shot composition and camera movement, refined dialogue and vocal performances, and choreographed the action sequences. My collaboration with ChatGPT encompassed cinematic storyboarding, character development, keyframe generation, prompt engineering, animation direction, and extensive iterative refinement of visual effects, character continuity, lip synchronization, and combat choreography. Particular attention was devoted to the instantaneous disintegration of the vampire congregation, the manifestation of Satan from living darkness, and the formation of his supernatural sword while advancing toward Blade. The production employed ChatGPT and OpenAI’s image generation technology for visual development, Runway with Kling 3.0 and Kling 4.0 for cinematic animation and supernatural action sequences, Seedance 2.0 and Seedance 2.5 for dialogue-driven performances and complex visual effects, Mirelo for supplemental sound design, ElevenLabs for original musical scoring, and CapCut for final editing and audiovisual assembly. The resulting film pays homage to the distinctive atmosphere, attitude, and supernatural action of the original Blade trilogy while introducing my own artistic interpretation of biblical horror and the eternal confrontation between humanity and the forces of darkness.",
   },
   {
     filmId: "2136552008333099431",
