@@ -160,15 +160,7 @@ export const craftNotes: CraftNote[] = [
     logline:
       "Lussi rides the winter sky; then a maiden crowned with candles walks into the dark.",
     directorNote:
-      "This juxtaposition of Christian and Norwegian folklore combines five contrasting visual styles — candlelit icon-like Saint Lucia, black-and-gold Symbolist Lussi, engraved sky hunt, and storybook stable — unified by Edward’s narration and a cohesive score.",
-    visualDirection:
-      "Five looks, one night: icon, Symbolist gold, engraving, and storybook, held together by light against winter dark.",
-    cinematography:
-      "Each style is allowed its own surface, while costume, candle, and winter weather keep the piece continuous.",
-    sound:
-      "Edward’s narration and one score bind the contrasting images into a single rite.",
-    editing:
-      "Dark procession, then the arrival of light. The styles change; the night does not.",
+      "Lucia’s Night is an AI-assisted mythological short film that juxtaposes the Scandinavian folklore of Lussi and the supernatural terrors of the longest night with the Christian tradition of Saint Lucia, transforming their symbolic opposition into a cinematic allegory of sacred light overcoming primordial darkness. The project draws upon five distinct artistic traditions—Byzantine mosaic, dark Symbolism, Gothic Romanticism, enchanted storybook illustration, and mystical visionary art—to create a visually diverse yet thematically unified narrative. Serving as creative director and filmmaker, I established the film’s artistic and thematic direction, selected its stylistic influences, developed its visual narrative, supervised character and environmental design, directed shot composition and animation, auditioned vocal performances, and refined the imagery, pacing, and musical atmosphere. My collaboration with ChatGPT encompassed conceptual development, cinematic storyboarding, image generation, prompt engineering, animation direction, iterative visual refinement, narration writing, and musical direction. The production employed ChatGPT and OpenAI’s image generation technology for visual development, Runway with Kling 3.0 for cinematic animation, and ElevenLabs for voice synthesis and orchestral scoring. Edward’s resonant British baritone provides narrative continuity with other Saint & Specter productions, while the musical direction blends haunting Nordic folk instrumentation, dramatic orchestration, and sacred choral textures to reinforce the transition from supernatural dread to spiritual transcendence. The resulting film embodies the central artistic philosophy of Saint & Specter, bringing Christian spirituality, ancient European folklore, and historical artistic traditions into dialogue through a cinematic exploration of the sacred and the strange, culminating in the enduring biblical affirmation that light shines in darkness.",
   },
   {
     filmId: "2133591086480183674",
