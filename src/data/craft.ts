@@ -11,6 +11,14 @@ export interface CraftNote {
 
 export const craftNotes: CraftNote[] = [
   {
+    filmId: "2138031370035482706",
+    identification: "Livonian folklore adaptation of the legend of Thiess of Kaltenbrun",
+    logline:
+      "Not all monsters serve the darkness. Some are its sworn enemies.",
+    directorNote:
+      "HOUNDS OF GOD is an AI-assisted cinematic adaptation of the seventeenth-century Livonian legend of Thiess of Kaltenbrun, an elderly man who claimed that he and his fellow werewolves served God rather than the Devil, descending into Hell to battle the forces of darkness and reclaim stolen harvests. The project combines photorealistic medieval fantasy, Gothic religious imagery, monumental infernal environments, and consistent character designs to reimagine this extraordinary piece of European folklore as an epic short film. Serving as creative director and filmmaker, I established the visual identity, developed the narrative structure and cinematic storyboard, supervised character and creature design, directed shot composition and camera movement, selected vocal performances, and meticulously refined visual continuity, transformation sequences, combat choreography, and environmental details. My collaboration with ChatGPT encompassed folklore adaptation, cinematic storyboarding, image generation, prompt engineering, animation direction, narration development, and iterative problem-solving, including experimentation with start and end keyframes to achieve a convincing werewolf transformation. The production employed ChatGPT and OpenAI’s image generation technology for visual development, Runway with Kling 3.0 Pro for cinematic animation, and ElevenLabs for voice synthesis and original orchestral scoring. Particular attention was devoted to the film’s visual and theological symbolism, juxtaposing the oppressive darkness of Satan’s infernal kingdom with the radiant imagery of divine providence, while using the brotherhood’s return to human form to emphasize humility, sacred duty, and spiritual triumph. The resulting film challenges conventional portrayals of the werewolf as an instrument of evil, presenting instead a mythic exploration of faith, courage, and the paradox of monstrous beings serving a righteous purpose.",
+  },
+  {
     filmId: "2102829713978786025",
     identification: "Fan-made Weird West AI short tribute",
     logline:
@@ -252,6 +260,14 @@ export interface DirectingShortlistItem {
 }
 
 export const directingShortlist: DirectingShortlistItem[] = [
+  {
+    filmId: "2138031370035482706",
+    stats: "429 views · 20 likes",
+    views: 429,
+    likes: 20,
+    reason:
+      "I adapted the seventeenth-century Livonian legend of Thiess of Kaltenbrun, whose brotherhood of werewolves served God rather than the Devil and descended into Hell to battle the forces of darkness. After I shared the legend, several viewers said it would make a great movie, so I brought it to life as a cinematic short. I directed the visual identity, the werewolf transformation from start and end keyframes, and the combat in Satan’s infernal kingdom, then used the brotherhood’s return to human form to close on humility and sacred duty. Not all monsters serve the darkness. Some are its sworn enemies.",
+  },
   {
     filmId: "2128297704686281001",
     stats: "27,107 views · 1,673 likes",

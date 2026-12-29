@@ -127,5 +127,8 @@ export function thematicFocus(film: Film): string {
   if (film.series === "Seasonal folklore") {
     return "Folk calendar, winter rite, and the return of light against the dark.";
   }
+  if (film.title.includes("Hounds of God")) {
+    return "Livonian werewolf folklore, faith against darkness, and monstrous beings serving a righteous purpose.";
+  }
   return "Myth, literature, faith, fantasy, and the supernatural rendered as cinema.";
 }
