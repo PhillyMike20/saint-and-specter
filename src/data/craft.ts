@@ -64,15 +64,7 @@ export const craftNotes: CraftNote[] = [
     logline:
       "A figure watches the sky darken, and a pullback reveals the dragon blotting out the sun.",
     directorNote:
-      "This non-commercial fan treatment is a three-shot scale reveal that reuses the Túrin living-image workflow. A figure watches the sky darken, the camera follows their gaze into apparent black sky, and a pullback reveals the dragon blotting out the sun. An early middle clip was rejected because the dragon felt too close overhead; vast distance was restored through layered clouds, haze, and human, city, and mountain scale.",
-    visualDirection:
-      "Scale is the subject. The dragon must feel immense because the world around it remains measurable.",
-    cinematography:
-      "The camera follows a human gaze, then pulls back so clouds, haze, city, and mountain restore distance.",
-    sound:
-      "Music and storm atmosphere support the reveal without crowding the silence before it.",
-    editing:
-      "Watch, look up, reveal. The middle shot was rebuilt so the dragon arrived as a horizon, not a close threat.",
+      "THE COMING OF ANCALAGON THE BLACK is an AI-assisted cinematic interpretation of J.R.R. Tolkien’s legendarium that seeks to capture the incomprehensible magnitude of the greatest winged dragon of the First Age. Rather than relying on combat or spectacle, the film employs atmospheric tension, environmental storytelling, and a carefully orchestrated three-shot sequence that progresses from an encroaching shadow to a partial glimpse of the creature overhead, culminating in a monumental revelation of Ancalagon’s immense form. Serving as creative director and filmmaker, I established the narrative concept, determined the visual aesthetic, directed shot composition and camera movement, and supervised the iterative refinement of environmental textures, atmospheric lighting, spatial relationships, and visual continuity. My collaboration with ChatGPT encompassed cinematic storyboarding, image generation, prompt engineering, animation direction, and iterative problem-solving, with particular attention to atmospheric perspective and the relationship between distance and perceived scale. The production employed ChatGPT and OpenAI’s image generation technology for visual development, Runway with Seedance 2.0 for cinematic animation in 1080p, and CapCut as the intended platform for final assembly and editing. The film’s central artistic objective is to communicate the sublime through the juxtaposition of human vulnerability and unimaginable magnitude, presenting Ancalagon not merely as an enormous dragon, but as an almost geographical presence whose passage transforms the heavens and plunges the world beneath him into darkness.",
   },
   {
     filmId: "2128590294073667894",
