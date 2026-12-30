@@ -40,15 +40,7 @@ export const craftNotes: CraftNote[] = [
     logline:
       "A dragon’s gaze, a black sword, and a victory that arrives too late to save anyone.",
     directorNote:
-      "This non-commercial fan treatment uses a three-clip living-image structure. Graduated movement lets the opening carry pressure, the second shot release it — revised to a quieter pass after the initial middle clip felt too dramatic — and the final shot linger on the aftermath with minimal atmospheric motion.",
-    visualDirection:
-      "The tragedy is held in faces, steel, and the dragon’s gaze. Movement increases only as far as the emotion requires.",
-    cinematography:
-      "Each still is brought to life with restrained motion so the illustrations remain the performance.",
-    sound:
-      "The score and atmosphere support the tragic arc without overtaking the images.",
-    editing:
-      "Pressure, release, aftermath. The middle clip was recut quieter so the ending could linger.",
+      "THE TRAGEDY OF TURIN AND GLAURUNG is an AI-assisted cinematic adaptation of one of the darkest narratives in J.R.R. Tolkien’s legendarium, reimagining three pivotal moments from the tragic history of Túrin Turambar as a sequence of animated fantasy paintings. The film depicts Glaurung’s hypnotic domination of Túrin during the sack of Nargothrond, the mortal wounding of the dragon with the black sword Gurthang, and the desolate aftermath of Túrin’s downfall. Serving as creative director and filmmaker, I established the visual identity, selected the narrative moments, directed character and creature design, developed shot compositions, and meticulously refined the atmospheric lighting, environmental movement, camera direction, and pacing of each scene. My collaboration with ChatGPT encompassed narrative development, cinematic storyboarding, image generation, prompt engineering, animation direction, and iterative refinement, with particular emphasis on preserving the painterly integrity of the original compositions and avoiding excessive or unnatural movement. The production employed ChatGPT and OpenAI’s image generation technology for visual development and Runway with Seedance 2.0 for cinematic animation. Through restrained character movement, monumental landscapes, atmospheric depth, and deliberate visual pacing, the resulting film adopts a living-painting aesthetic that prioritizes psychological tension and tragic inevitability over conventional action spectacle, seeking to capture the mythological grandeur, emotional gravity, and fatalism of Tolkien’s original narrative.",
   },
   {
     filmId: "2117715182382444720",
