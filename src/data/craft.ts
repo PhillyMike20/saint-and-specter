@@ -24,15 +24,15 @@ export const craftNotes: CraftNote[] = [
     logline:
       "An emerald gunslinger rides a frontier where six-shooters, strange lights, and a greater power collide.",
     directorNote:
-      "This fan-made Weird West tribute was built from nine cowboy Green Lantern clips into a narrated micro-Western rather than a powers montage. It opens on parched earth being healed and ends on a rider facing a distant city. A story continuity error appeared when the ring was already active in an earlier shot; the narration was revised to “Power like this don’t come free.” Music and speech were kept out of the Kling shot briefs so first-person narration and a Western score could set the edit’s pace.",
-    visualDirection:
-      "The film is staged as a Western first: dust, healing ground, a rider, and a far city. Power is treated as consequence, not spectacle.",
-    cinematography:
-      "Nine generated clips were directed toward landscape, repair, and a final facing-out composition rather than a catalog of abilities.",
-    sound:
-      "ElevenLabs first-person narration and a Western score carry the cut. Shot briefs excluded music and speech so picture and sound could be timed independently.",
-    editing:
-      "The assembly follows a micro-Western arc: wounded land, rising power, and a rider looking toward the next horizon.",
+      "GREEN LANTERN: THE LAST FRONTIER is an AI-assisted, fan-made cinematic short film that reimagines the iconic DC Comics superhero through the visual and thematic traditions of the American Western, blending gritty frontier realism, supernatural fantasy, and cosmic science fiction. The project transforms Green Lantern into a rugged, solitary gunslinger whose extraordinary abilities manifest through constructs inspired by Western iconography, including emerald revolvers, lassos, Gatling guns, spectral horses, and steam locomotives. Serving as creative director and filmmaker, I established the film’s distinctive visual identity, developed its central character, conceptualized action sequences and environments, directed shot composition and camera movement, determined the narrative structure and editorial pacing, and meticulously refined costume design, lighting, atmospheric effects, and visual continuity. My collaboration with ChatGPT encompassed conceptual development, cinematic storyboarding, character design, image generation, prompt engineering, animation direction, scriptwriting, and iterative visual and narrative refinement, including the development of a first-person narration that captures the weathered voice and frontier philosophy of a nineteenth-century gunslinger. The production employed ChatGPT and OpenAI’s image generation technology for visual development, Kling for cinematic image-to-video animation, and ElevenLabs for voice synthesis, complemented by a classic Western musical aesthetic. Through the juxtaposition of weathered frontier towns, monumental desert landscapes, extraterrestrial adversaries, and luminous emerald energy constructs, the film establishes a distinctive neo-Western interpretation of the Green Lantern mythology, exploring the enduring archetype of the lone gunslinger through themes of courage, willpower, duty, and humanity’s fascination with the unknown, culminating in the central idea that the frontier does not end at the horizon—it begins there.",
+  },
+  {
+    filmId: "2108674929574998153",
+    identification: "A thank-you film to Guillermo del Toro for Pan’s Labyrinth",
+    logline:
+      "When I first saw Pan’s Labyrinth in college, something changed in me.",
+    directorNote:
+      "FOR GUILLERMO is an AI-assisted autobiographical short film paying tribute to Guillermo del Toro and the profound influence that Pan’s Labyrinth had on my creative identity as a young college student. The film dramatizes the transformative experience of encountering del Toro’s cinematic imagination for the first time, depicting a solitary young man whose ordinary surroundings gradually dissolve into an extraordinary world of enchanted forests, ancient ruins, mysterious creatures, and magnificent fantasy kingdoms. Serving as creative director and filmmaker, I conceived the autobiographical narrative, established the visual aesthetic, directed character development, determined shot composition and camera movement, and shaped the film’s emotional progression from quiet introspection to wonder, recognition, and belonging. My collaboration with ChatGPT encompassed conceptual development, cinematic storyboarding, character design, prompt engineering, visual continuity, and the orchestration of seamless transitions between physical reality and fantasy. The production employed ChatGPT for narrative and cinematic development and Google Flow for AI-generated cinematic sequences, utilizing atmospheric lighting, restrained character performances, environmental transformations, and deliberate camera movements to evoke the visual language of dark fairy-tale cinema. The film incorporates Javier Navarrete’s haunting lullaby from the original Pan’s Labyrinth soundtrack, reinforcing its emotional and thematic connection to del Toro’s masterpiece. The resulting film is both a personal expression of gratitude and a meditation on the transformative power of cinema, celebrating the artist who helped me recognize the beauty in the strange, discover the extraordinary within the ordinary, and understand that I was not alone in the way I imagined the world.",
   },
   {
     filmId: "2115119699000205763",
@@ -40,15 +40,7 @@ export const craftNotes: CraftNote[] = [
     logline:
       "A dragon’s gaze, a black sword, and a victory that arrives too late to save anyone.",
     directorNote:
-      "This non-commercial fan treatment uses a three-clip living-image structure. Graduated movement lets the opening carry pressure, the second shot release it — revised to a quieter pass after the initial middle clip felt too dramatic — and the final shot linger on the aftermath with minimal atmospheric motion.",
-    visualDirection:
-      "The tragedy is held in faces, steel, and the dragon’s gaze. Movement increases only as far as the emotion requires.",
-    cinematography:
-      "Each still is brought to life with restrained motion so the illustrations remain the performance.",
-    sound:
-      "The score and atmosphere support the tragic arc without overtaking the images.",
-    editing:
-      "Pressure, release, aftermath. The middle clip was recut quieter so the ending could linger.",
+      "THE TRAGEDY OF TÚRIN AND GLAURUNG is an AI-assisted cinematic adaptation of one of the darkest narratives in J.R.R. Tolkien’s legendarium, reimagining three pivotal moments from the tragic history of Túrin Turambar as a sequence of animated fantasy paintings. The film depicts Glaurung’s hypnotic domination of Túrin during the sack of Nargothrond, the mortal wounding of the dragon with the black sword Gurthang, and the desolate aftermath of Túrin’s downfall. Serving as creative director and filmmaker, I established the visual identity, selected the narrative moments, directed character and creature design, developed shot compositions, and meticulously refined the atmospheric lighting, environmental movement, camera direction, and pacing of each scene. My collaboration with ChatGPT encompassed narrative development, cinematic storyboarding, image generation, prompt engineering, animation direction, and iterative refinement, with particular emphasis on preserving the painterly integrity of the original compositions and avoiding excessive or unnatural movement. The production employed ChatGPT and OpenAI’s image generation technology for visual development and Runway with Seedance 2.0 for cinematic animation. Through restrained character movement, monumental landscapes, atmospheric depth, and deliberate visual pacing, the resulting film adopts a living-painting aesthetic that prioritizes psychological tension and tragic inevitability over conventional action spectacle, seeking to capture the mythological grandeur, emotional gravity, and fatalism of Tolkien’s original narrative.",
   },
   {
     filmId: "2117715182382444720",
@@ -56,15 +48,7 @@ export const craftNotes: CraftNote[] = [
     logline:
       "Three beats of wonder beneath the stars at Cuiviénen, then an ominous shadow.",
     directorNote:
-      "This non-commercial fan treatment is a four-image widescreen sequence. A square second image was expanded without losing figures or ornament, putting three beats of wonder beneath the stars at Cuiviénen before the ominous shadow. The fourth shot was refined to preserve the distant rider’s scale, rejecting an invented rider and an unrequested foreground gesture so the motion feels alive without relocating the threat.",
-    visualDirection:
-      "Wonder comes first: stars, water, and awakening. The threat stays distant and correctly scaled.",
-    cinematography:
-      "The square plate was widened to widescreen while keeping the original figures and ornament intact.",
-    sound:
-      "Music carries the awakening, then yields as the shadow enters.",
-    editing:
-      "Three beats of wonder, then the turn. The last shot keeps the rider small and far.",
+      "THE AWAKENING OF THE ELVES is an AI-assisted cinematic adaptation of J.R.R. Tolkien’s legendarium that brings to life the awakening of the Firstborn beside the starlit waters of Cuiviénen, long before the rising of the Sun and Moon. The film unfolds through four interconnected scenes depicting the Elves’ first moments of consciousness, the emergence of language, the discovery of song, and the gathering shadows of Melkor, juxtaposing the innocence and wonder of the newly awakened Quendi with the distant threat of darkness. Serving as creative director and filmmaker, I conceived the narrative structure, established the visual identity, directed the composition and atmosphere of each scene, selected and refined the original artwork, and supervised the transformation of static illustrations into cinematic sequences. My collaboration with ChatGPT encompassed Tolkien lore research, visual concept development, AI image generation, cinematic storyboarding, prompt engineering, animation direction, and iterative creative problem-solving. Particular attention was devoted to preserving character consistency, the ethereal blue-and-silver palette, the celestial illumination of Varda’s stars, and the delicate interplay of movement and stillness. The production employed ChatGPT and OpenAI’s image generation technology for visual development and Runway’s Gen-4 Turbo image-to-video model for four five-second cinematic animations, with repeated refinements to control character gestures, environmental motion, camera movement, and unwanted visual additions. The resulting short film seeks to evoke the primordial beauty and mystery of Tolkien’s imagined world, transforming the first awakening of the Elves into an intimate meditation on consciousness, language, wonder, and the fragile innocence of a world not yet fully touched by evil.",
   },
   {
     filmId: "2115451142628941946",
@@ -72,15 +56,7 @@ export const craftNotes: CraftNote[] = [
     logline:
       "A figure watches the sky darken, and a pullback reveals the dragon blotting out the sun.",
     directorNote:
-      "This non-commercial fan treatment is a three-shot scale reveal that reuses the Túrin living-image workflow. A figure watches the sky darken, the camera follows their gaze into apparent black sky, and a pullback reveals the dragon blotting out the sun. An early middle clip was rejected because the dragon felt too close overhead; vast distance was restored through layered clouds, haze, and human, city, and mountain scale.",
-    visualDirection:
-      "Scale is the subject. The dragon must feel immense because the world around it remains measurable.",
-    cinematography:
-      "The camera follows a human gaze, then pulls back so clouds, haze, city, and mountain restore distance.",
-    sound:
-      "Music and storm atmosphere support the reveal without crowding the silence before it.",
-    editing:
-      "Watch, look up, reveal. The middle shot was rebuilt so the dragon arrived as a horizon, not a close threat.",
+      "THE COMING OF ANCALAGON THE BLACK is an AI-assisted cinematic interpretation of J.R.R. Tolkien’s legendarium that seeks to capture the incomprehensible magnitude of the greatest winged dragon of the First Age. Rather than relying on combat or spectacle, the film employs atmospheric tension, environmental storytelling, and a carefully orchestrated three-shot sequence that progresses from an encroaching shadow to a partial glimpse of the creature overhead, culminating in a monumental revelation of Ancalagon’s immense form. Serving as creative director and filmmaker, I established the narrative concept, determined the visual aesthetic, directed shot composition and camera movement, and supervised the iterative refinement of environmental textures, atmospheric lighting, spatial relationships, and visual continuity. My collaboration with ChatGPT encompassed cinematic storyboarding, image generation, prompt engineering, animation direction, and iterative problem-solving, with particular attention to atmospheric perspective and the relationship between distance and perceived scale. The production employed ChatGPT and OpenAI’s image generation technology for visual development, Runway with Seedance 2.0 for cinematic animation in 1080p, and CapCut for final assembly and editing. The film’s central artistic objective is to communicate the sublime through the juxtaposition of human vulnerability and unimaginable magnitude, presenting Ancalagon not merely as an enormous dragon, but as an almost geographical presence whose passage transforms the heavens and plunges the world beneath him into darkness.",
   },
   {
     filmId: "2128590294073667894",
@@ -88,15 +64,7 @@ export const craftNotes: CraftNote[] = [
     logline:
       "Even in the darkest reaches of Mirkwood, one Woodman refused to yield.",
     directorNote:
-      "This non-commercial fan treatment is a five-illustration arc from foreboding to danger, revelation, despair, and defiance, anchored on a vulnerable human perspective toward distant Dol Guldur. An unwanted 5:4 crop was caught and the keyframes were expanded to widescreen before animating. Narrators were auditioned, and Severin’s restrained delivery was chosen over a saga-like read.",
-    visualDirection:
-      "The forest is seen from a human scale. Dol Guldur remains distant, which is what makes the Shadow feel large.",
-    cinematography:
-      "Keyframes were restored to widescreen before animation so the forest and the distant fortress kept their intended breadth.",
-    sound:
-      "Severin’s restrained narration was chosen so the tale stayed intimate rather than declamatory.",
-    editing:
-      "Five illustrations, five turns of feeling: foreboding, danger, revelation, despair, defiance.",
+      "THE LAST WOODMAN OF MIRKWOOD — An Untold Tale of Middle-earth is an original AI-assisted cinematic short film inspired by J.R.R. Tolkien’s legendarium, exploring the corruption of Greenwood the Great under the Shadow of Dol Guldur through the imagined story of a solitary Woodman who refuses to surrender to the encroaching darkness. The project combines richly textured dark fantasy imagery, atmospheric woodland environments, consistent character design, and mythopoetic symbolism to evoke the beauty, melancholy, and moral imagination of Tolkien’s literary world. Serving as creative director and filmmaker, I conceived the original narrative, established the visual identity, supervised character and environmental design, directed shot composition and camera movement, refined visual continuity, selected the vocal performance, and assembled the final cinematic sequence. My collaboration with ChatGPT encompassed narrative development, cinematic storyboarding, image generation, prompt engineering, animation direction, narration development, and sound design, with particular attention to the film’s emotional progression from desolation and supernatural terror to spiritual remembrance and heroic defiance. The production employed ChatGPT and OpenAI’s image generation technology for visual development, Runway with Kling 3.0 Pro for cinematic animation, ElevenLabs for voice synthesis and original orchestral scoring, and CapCut for editing and final assembly, supplemented by custom atmospheric sound effects developed with ChatGPT. Rather than adapting a specific canonical episode, the resulting film offers an original imaginative extension of Middle-earth that seeks to honor Tolkien’s enduring themes of courage, spiritual resilience, remembrance, and the persistence of hope in the face of overwhelming darkness.",
   },
   {
     filmId: "2126543295140503657",
@@ -160,15 +128,7 @@ export const craftNotes: CraftNote[] = [
     logline:
       "Lussi rides the winter sky; then a maiden crowned with candles walks into the dark.",
     directorNote:
-      "This juxtaposition of Christian and Norwegian folklore combines five contrasting visual styles — candlelit icon-like Saint Lucia, black-and-gold Symbolist Lussi, engraved sky hunt, and storybook stable — unified by Edward’s narration and a cohesive score.",
-    visualDirection:
-      "Five looks, one night: icon, Symbolist gold, engraving, and storybook, held together by light against winter dark.",
-    cinematography:
-      "Each style is allowed its own surface, while costume, candle, and winter weather keep the piece continuous.",
-    sound:
-      "Edward’s narration and one score bind the contrasting images into a single rite.",
-    editing:
-      "Dark procession, then the arrival of light. The styles change; the night does not.",
+      "Lucia’s Night is an AI-assisted mythological short film that juxtaposes the Scandinavian folklore of Lussi and the supernatural terrors of the longest night with the Christian tradition of Saint Lucia, transforming their symbolic opposition into a cinematic allegory of sacred light overcoming primordial darkness. The project draws upon five distinct artistic traditions—Byzantine mosaic, dark Symbolism, Gothic Romanticism, enchanted storybook illustration, and mystical visionary art—to create a visually diverse yet thematically unified narrative. Serving as creative director and filmmaker, I established the film’s artistic and thematic direction, selected its stylistic influences, developed its visual narrative, supervised character and environmental design, directed shot composition and animation, auditioned vocal performances, and refined the imagery, pacing, and musical atmosphere. My collaboration with ChatGPT encompassed conceptual development, cinematic storyboarding, image generation, prompt engineering, animation direction, iterative visual refinement, narration writing, and musical direction. The production employed ChatGPT and OpenAI’s image generation technology for visual development, Runway with Kling 3.0 for cinematic animation, and ElevenLabs for voice synthesis and orchestral scoring. Edward’s resonant British baritone provides narrative continuity with other Saint & Specter productions, while the musical direction blends haunting Nordic folk instrumentation, dramatic orchestration, and sacred choral textures to reinforce the transition from supernatural dread to spiritual transcendence. The resulting film embodies the central artistic philosophy of Saint & Specter, bringing Christian spirituality, ancient European folklore, and historical artistic traditions into dialogue through a cinematic exploration of the sacred and the strange, culminating in the enduring biblical affirmation that light shines in darkness.",
   },
   {
     filmId: "2133591086480183674",
@@ -176,15 +136,7 @@ export const craftNotes: CraftNote[] = [
     logline:
       "One more hunt: the Daywalker faces not another vampire, but the Devil himself.",
     directorNote:
-      "This fan-made tribute to Wesley Snipes’s Blade — the hunter named Malachi in production — is a comic-to-live-action translation. Character likeness, sunglasses continuity, and decisive physical action were prioritized. The antagonist was directed to coalesce out of darkness rather than generic smoke, and the final visual effect was timed mid-motion.",
-    visualDirection:
-      "Likeness, sunglasses, leather, and a gothic night. The Devil arrives as a gathering of darkness, not a stock smoke burst.",
-    cinematography:
-      "Action is staged as physical confrontation. The last effect is timed inside the motion rather than after it.",
-    sound:
-      "Spare mythic dialogue, rain, and a low score hold the last hunt.",
-    editing:
-      "Arrival, recognition, challenge, refusal. The tribute stays with the hunter’s decisiveness.",
+      "THE BLACK SUN is an AI-assisted cinematic fan tribute to Wesley Snipes’ Blade, imagining one more hunt for the iconic Daywalker in which the veteran vampire hunter confronts the incarnation of Satan himself. The film combines Gothic horror, biblical mythology, supernatural action, and dark industrial aesthetics within a photorealistic cinematic framework. Serving as creative director and filmmaker, I developed the narrative, established the visual identity, designed the characters and supernatural weaponry, directed shot composition and camera movement, refined dialogue and vocal performances, and choreographed the action sequences. My collaboration with ChatGPT encompassed cinematic storyboarding, character development, keyframe generation, prompt engineering, animation direction, and extensive iterative refinement of visual effects, character continuity, lip synchronization, and combat choreography. Particular attention was devoted to the instantaneous disintegration of the vampire congregation, the manifestation of Satan from living darkness, and the formation of his supernatural sword while advancing toward Blade. The production employed ChatGPT and OpenAI’s image generation technology for visual development, Runway with Kling 3.0 and Kling 4.0 for cinematic animation and supernatural action sequences, Seedance 2.0 and Seedance 2.5 for dialogue-driven performances and complex visual effects, Mirelo for supplemental sound design, ElevenLabs for original musical scoring, and CapCut for final editing and audiovisual assembly. The resulting film pays homage to the distinctive atmosphere, attitude, and supernatural action of the original Blade trilogy while introducing my own artistic interpretation of biblical horror and the eternal confrontation between humanity and the forces of darkness.",
   },
   {
     filmId: "2136552008333099431",
