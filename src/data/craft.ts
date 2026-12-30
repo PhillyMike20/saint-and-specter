@@ -56,15 +56,7 @@ export const craftNotes: CraftNote[] = [
     logline:
       "Three beats of wonder beneath the stars at Cuiviénen, then an ominous shadow.",
     directorNote:
-      "This non-commercial fan treatment is a four-image widescreen sequence. A square second image was expanded without losing figures or ornament, putting three beats of wonder beneath the stars at Cuiviénen before the ominous shadow. The fourth shot was refined to preserve the distant rider’s scale, rejecting an invented rider and an unrequested foreground gesture so the motion feels alive without relocating the threat.",
-    visualDirection:
-      "Wonder comes first: stars, water, and awakening. The threat stays distant and correctly scaled.",
-    cinematography:
-      "The square plate was widened to widescreen while keeping the original figures and ornament intact.",
-    sound:
-      "Music carries the awakening, then yields as the shadow enters.",
-    editing:
-      "Three beats of wonder, then the turn. The last shot keeps the rider small and far.",
+      "THE AWAKENING OF THE ELVES is an AI-assisted cinematic adaptation of J.R.R. Tolkien’s legendarium that brings to life the awakening of the Firstborn beside the starlit waters of Cuiviénen, long before the rising of the Sun and Moon. The film unfolds through four interconnected scenes depicting the Elves’ first moments of consciousness, the emergence of language, the discovery of song, and the gathering shadows of Melkor, juxtaposing the innocence and wonder of the newly awakened Quendi with the distant threat of darkness. Serving as creative director and filmmaker, I conceived the narrative structure, established the visual identity, directed the composition and atmosphere of each scene, selected and refined the original artwork, and supervised the transformation of static illustrations into cinematic sequences. My collaboration with ChatGPT encompassed Tolkien lore research, visual concept development, AI image generation, cinematic storyboarding, prompt engineering, animation direction, and iterative creative problem-solving. Particular attention was devoted to preserving character consistency, the ethereal blue-and-silver palette, the celestial illumination of Varda’s stars, and the delicate interplay of movement and stillness. The production employed ChatGPT and OpenAI’s image generation technology for visual development and Runway’s Gen-4 Turbo image-to-video model for four five-second cinematic animations, with repeated refinements to control character gestures, environmental motion, camera movement, and unwanted visual additions. The resulting short film seeks to evoke the primordial beauty and mystery of Tolkien’s imagined world, transforming the first awakening of the Elves into an intimate meditation on consciousness, language, wonder, and the fragile innocence of a world not yet fully touched by evil.",
   },
   {
     filmId: "2115451142628941946",
