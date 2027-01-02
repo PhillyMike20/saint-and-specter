@@ -11,6 +11,22 @@ export interface CraftNote {
 
 export const craftNotes: CraftNote[] = [
   {
+    filmId: "2139383741457846466",
+    identification: "Original series: Lovecraftian reimagining of the Sasquatch legend",
+    logline:
+      "For centuries, men have spoken of a mysterious creature dwelling in the ancient wilderness.",
+    directorNote:
+      "The Sasquatch: Guardian of the Threshold, the fifth installment of Field Notes from Beyond the Veil, was developed from my original illustrated field notes, reimagining the Sasquatch as an ancient guardian of the boundaries between worlds rather than a conventional cryptid. I directed the narrative development, visual composition, character continuity, cinematography, and overall atmosphere, working collaboratively with ChatGPT to develop the storyboard, generate and refine keyframes, craft animation prompts, and write the narration. The visual sequences were animated in Runway using a combination of Kling 3.0 Pro and Kling 4.0, incorporating native environmental audio and previously produced footage. Several scenes underwent multiple iterations under my direction to improve character performances, architectural consistency, and cinematic continuity. I personally assembled, reordered, and edited the sequences in CapCut to strengthen the narrative arc and dramatic pacing. The narration was generated using ElevenLabs' Edward voice through Runway, while the original musical score was composed using ElevenLabs Music, blending Indigenous North American-inspired instrumentation, primordial mysticism, and cosmic horror. My overarching creative intention was to depart from the series' prevailing sense of existential dread and instead evoke reverence, ancient wisdom, and the possibility that benevolent forces stand between humanity and the unknown.",
+  },
+  {
+    filmId: "2138784937943662794",
+    identification: "Germanic and Scandinavian folklore",
+    logline:
+      "Between Christmas and Twelfth Night, the Wild Hunt rides.",
+    directorNote:
+      "The Passing of the Wild Hunt was conceived as an experiment in AI-assisted continuous-shot filmmaking, drawing upon Germanic and Scandinavian folklore. My creative vision centered on a circular visual narrative in which the camera journeys from the intimacy of a candlelit cottage into a moonlit winter wilderness, witnesses the supernatural procession of the Wild Hunt, and ultimately returns to its original composition. I directed the visual aesthetic, atmospheric lighting, camera choreography, pacing, and narrative progression, refining successive generations to address spatial continuity and environmental consistency. The production utilized ChatGPT for concept development, reference imagery, and prompt engineering; Runway with Kling 4.0 and Seedance 2.6 Flash for photorealistic animation, native video extension, and environmental audio; ElevenLabs for musical score development; and CapCut for manual editing and final assembly. Rather than relying on a single AI generation, I selectively combined footage from multiple iterations to create the illusion of an uninterrupted cinematic take, balancing the capabilities of generative technology with deliberate artistic direction and traditional editorial techniques.",
+  },
+  {
     filmId: "2138031370035482706",
     identification: "Livonian folklore adaptation of the legend of Thiess of Kaltenbrun",
     logline:

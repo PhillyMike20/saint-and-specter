@@ -1,5 +1,64 @@
 [
   {
+    "id": "2139383741457846466",
+    "title": "Field Notes from Beyond the Veil — Entry V: The Sasquatch: Guardian of the Threshold",
+    "series": "Field Notes from Beyond the Veil",
+    "entry": "Entry V",
+    "kind": "flagship",
+    "post_url": "https://x.com/SaintandSpecter/status/2139383741457846466",
+    "caption": "For centuries, men have spoken of a mysterious creature dwelling in the ancient wilderness.\n\nBut perhaps the forest is not its hiding place. Perhaps it is its post.\n\nFIELD NOTES FROM BEYOND THE VEIL\nEntry No. 005 — The Sasquatch: Guardian of the Threshold\n\nA cinematic reimagining of the Sasquatch legend through the lens of Lovecraftian cosmic horror, by Saint & Specter.\n\nSound on. 🔊",
+    "duration_seconds": 24.6,
+    "aspect": "1920x1080",
+    "orientation": "landscape",
+    "posted_at_et": "2027-01-02T10:30:00-05:00",
+    "posted_display_et": "Sat Jan 02, 2027 10:30 AM ET",
+    "metrics": {
+      "views": 61,
+      "likes": 3,
+      "bookmarks": 0,
+      "reposts": 0,
+      "replies": 1,
+      "quotes": 0
+    },
+    "thumbnail": "/media/films/2139383741457846466.jpg",
+    "status": "published",
+    "identification": "Original series: Lovecraftian reimagining of the Sasquatch legend",
+    "archivalArtifacts": [
+      {
+        "kind": "conceptArt",
+        "src": "/media/artifacts/field-notes-sasquatch-journal-page.jpg",
+        "alt": "Illustrated field notes journal page, The Sasquatch",
+        "title": "Original Fathomless Friday Journal Page — The Sasquatch",
+        "directorNote": "This illustrated journal page for The Sasquatch was posted as a Fathomless Friday entry on November 20, 2026. It was shown again on November 27, 2026 as the fifth of “the first five entries from a fictional journal belonging to an investigator of the inexplicable,” under the heading “Field Notes from Beyond the Veil,” which described it as “a metaphysical reimagining of the Sasquatch.”"
+      }
+    ]
+  },
+  {
+    "id": "2138784937943662794",
+    "title": "The Passing of the Wild Hunt",
+    "series": null,
+    "entry": null,
+    "kind": "cinematic short",
+    "post_url": "https://x.com/SaintandSpecter/status/2138784937943662794",
+    "caption": "Between Christmas and Twelfth Night, the Wild Hunt rides. In the old German lands, no one left washing on the line, lest the riders snatch it into the storm. And no one watched from the window for long.",
+    "duration_seconds": 29.4,
+    "aspect": "1920x1080",
+    "orientation": "landscape",
+    "posted_at_et": "2026-12-31T18:50:00-05:00",
+    "posted_display_et": "Thu Dec 31, 2026 6:50 PM ET",
+    "metrics": {
+      "views": 567,
+      "likes": 35,
+      "bookmarks": 9,
+      "reposts": 5,
+      "replies": 1,
+      "quotes": 3
+    },
+    "thumbnail": "/media/films/2138784937943662794.jpg",
+    "status": "published",
+    "identification": "Germanic and Scandinavian folklore"
+  },
+  {
     "id": "2138031370035482706",
     "title": "Hounds of God",
     "series": null,
