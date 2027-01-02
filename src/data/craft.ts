@@ -11,6 +11,14 @@ export interface CraftNote {
 
 export const craftNotes: CraftNote[] = [
   {
+    filmId: "2138784937943662794",
+    identification: "Germanic and Scandinavian folklore",
+    logline:
+      "Between Christmas and Twelfth Night, the Wild Hunt rides.",
+    directorNote:
+      "The Passing of the Wild Hunt was conceived as an experiment in AI-assisted continuous-shot filmmaking, drawing upon Germanic and Scandinavian folklore. My creative vision centered on a circular visual narrative in which the camera journeys from the intimacy of a candlelit cottage into a moonlit winter wilderness, witnesses the supernatural procession of the Wild Hunt, and ultimately returns to its original composition. I directed the visual aesthetic, atmospheric lighting, camera choreography, pacing, and narrative progression, refining successive generations to address spatial continuity and environmental consistency. The production utilized ChatGPT for concept development, reference imagery, and prompt engineering; Runway with Kling 4.0 and Seedance 2.6 Flash for photorealistic animation, native video extension, and environmental audio; ElevenLabs for musical score development; and CapCut for manual editing and final assembly. Rather than relying on a single AI generation, I selectively combined footage from multiple iterations to create the illusion of an uninterrupted cinematic take, balancing the capabilities of generative technology with deliberate artistic direction and traditional editorial techniques.",
+  },
+  {
     filmId: "2138031370035482706",
     identification: "Livonian folklore adaptation of the legend of Thiess of Kaltenbrun",
     logline:

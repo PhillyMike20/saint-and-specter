@@ -130,5 +130,8 @@ export function thematicFocus(film: Film): string {
   if (film.title.includes("Hounds of God")) {
     return "Livonian werewolf folklore, faith against darkness, and monstrous beings serving a righteous purpose.";
   }
+  if (film.title.includes("Wild Hunt")) {
+    return "Germanic and Scandinavian folklore, the winter Wild Hunt, and the nights between Christmas and Twelfth Night.";
+  }
   return "Myth, literature, faith, fantasy, and the supernatural rendered as cinema.";
 }
