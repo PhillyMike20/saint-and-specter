@@ -36,8 +36,12 @@ const relatedByFilmId: Record<string, RelatedCraft> = {
     leaves: [LEAF_V, LEAF_VI, LEAF_III],
     includeInfluences: true,
   },
-  // Field Notes introduction + Entries I–III
+  // Field Notes introduction + Entries I–III and V
   "2126543295140503657": {
+    leaves: [LEAF_II, LEAF_VII, LEAF_III],
+    includeInfluences: true,
+  },
+  "2139383741457846466": {
     leaves: [LEAF_II, LEAF_VII, LEAF_III],
     includeInfluences: true,
   },

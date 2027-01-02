@@ -22,6 +22,7 @@ export const flagshipSeries: FlagshipSeries[] = [
       { filmId: "2129355556972298546", label: "Entry II: The King in Yellow — The Forbidden Play" },
       { filmId: "2131456325938827716", label: "Entry III: Cthulhu — The Dreamer Beneath R'lyeh" },
       { filmId: "2134718061714522405", label: "Entry IV: The Colour Out of Space — The Last Remnant" },
+      { filmId: "2139383741457846466", label: "Entry V: The Sasquatch: Guardian of the Threshold" },
     ],
   },
   {
